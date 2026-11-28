@@ -1,6 +1,6 @@
 # Atlas of design styles
 
-248 styles in 8 families. Generated from `data/styles.json` by `scripts/build-atlas.mjs`; edit the data, not these pages.
+249 styles in 8 families. Generated from `data/styles.json` by `scripts/build-atlas.mjs`; edit the data, not these pages.
 
 ## [Historic styles](historic.md)
 
@@ -215,6 +215,7 @@
 | [Indian Truck Art](indian-roots.md#indian-truck-art) | 1920 – now (Traced to the arrival of imported trucks in the 1920s; strongest from the 1950s-90s. Cheap vinyl stickers and printing have reduced hand painting since the 2000s.) | exuberant, street-wise, protective; street food and casual dining |
 | [Hand-Painted Bollywood Posters and Hoardings](indian-roots.md#bollywood-hand-painted-poster) | 1924 – 2000 (Baburao Painter's Kalyan Khajina (1920s) is often called the first hand-painted Indian film poster; the overpainted style peaked in the 1970s-80s; vinyl and digital printing ended most hoarding painting by the 2000s. A few studios, such as Balkrishna Arts, survive.) | melodramatic, glamorous, nostalgic; film festivals and retrospectives |
 | [Bombay Progressive Artists' Group](indian-roots.md#bombay-progressive) | 1947 – 1956 (Founded in Bombay in 1947 (Caravan gives 15 December 1947); first show 1948 (some say 1949); effectively dispersed in the early-mid 1950s as Raza went to Paris and Souza to London.) | defiant, bold, raw; art and culture institutions |
+| [Indian Modernist Architecture](indian-roots.md#indian-modernist-architecture) | 1951 – now (from the planning of Chandigarh; continues in climate-led practice) | grounded, humane, monumental; architecture and museum exhibitions |
 | [Indian Design-School Modernism (NID and IDC era)](indian-roots.md#nid-indian-graphic-design) | 1961 – now (Grew after the National Institute of Design was established in Ahmedabad in 1961, following Charles and Ray Eames's 1958 India Report, with Gira and Gautam Sarabhai shaping its curriculum; IDC at IIT Bombay followed. The Indian rupee sign (2010), by D. Udaya Kumar while a student at IDC, IIT Bombay, is a later landmark. Air India's centaur (1948, chosen by J.R.D. Tata) predates NID and is a period reference, not an NID work. Doordarshan's swirl logo is often credited to NID; that attribution was not verified for this entry.) | confident, civic, modern; public-sector and institutional identity |
 | [Madhubani (Mithila) Painting](indian-roots.md#madhubani) | 1966 – now (Wall and floor painting in Mithila homes is far older and undated; the paper form spread after the 1966-68 Bihar drought, when the All India Handicrafts Board encouraged women to paint for sale. GI registered 2007.) | auspicious, festive, intimate; book illustration and covers |
 | [Amar Chitra Katha](indian-roots.md#amar-chitra-katha) | 1967 – now (Founded by Anant Pai with India Book House in 1967 (Outlook reports earlier Kannada titles in 1965); classic house style 1970s-80s; still publishing under ACK Media.) | heroic, didactic, nostalgic; children's education |

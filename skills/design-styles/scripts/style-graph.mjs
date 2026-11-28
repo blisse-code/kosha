@@ -129,7 +129,8 @@ const SYNONYMS = {
   food: ['restaurant', 'packaging', 'cafe', 'hospitality'], restaurant: ['food', 'hospitality', 'menu'], tea: ['packaging', 'craft', 'food'],
   government: ['public', 'civic', 'signage', 'wayfinding'], public: ['civic', 'government', 'signage', 'wayfinding'],
   launch: ['campaign', 'marketing', 'landing'], marketing: ['campaign', 'advertising', 'landing'], game: ['games', 'gaming', 'entertainment'],
-  india: ['indian'], indian: ['india'],
+  india: ['indian'], indian: ['india'], monsoon: ['india', 'indian', 'climate', 'tropical'], tropical: ['climate', 'monsoon'],
+  architecture: ['architectural', 'building', 'buildings', 'spaces', 'exhibition'], exhibition: ['museum', 'gallery', 'spaces'],
 };
 const expand = (ws) => new Set(ws.flatMap((w) => [w, ...(SYNONYMS[w] || [])]));
 
@@ -146,8 +147,11 @@ export function suggest(g, { forText = '', mood = [], axes = {}, avoid = [], lim
       const moodHit = moods.size ? [...moods].filter((m) => moodText.has(stem(m))).length / moods.size : 0;
       const axisFit = axisKeys.length ? 1 - Math.sqrt(axisKeys.reduce((sum, k) => sum + (s.axes[k] - axes[k]) ** 2, 0)) / Math.sqrt(axisKeys.length * 100) : 0.5;
       const avoidHit = words((s.avoid_for || []).join(' ')).some((w) => want.has(w));
-      const score = 100 * (0.45 * axisFit + 0.3 * moodHit + 0.25 * Math.min(1, purpose * 2)) - (avoidHit ? 25 : 0);
-      return { id: s.id, name: s.name, family: s.family, score: Math.round(Math.max(0, score)), why: { axisFit: +axisFit.toFixed(2), mood: +moodHit.toFixed(2), purpose: +purpose.toFixed(2), avoidHit } };
+      // A brief that names a place or culture favours styles from there.
+      const origin = new Set(words([...(s.origin?.places || []), s.family, s.name, ...(s.aka || [])].join(' ')));
+      const placeHit = [...want].some((w) => w.length > 3 && origin.has(w));
+      const score = 100 * (0.45 * axisFit + 0.3 * moodHit + 0.25 * Math.min(1, purpose * 2)) + (placeHit ? 12 : 0) - (avoidHit ? 25 : 0);
+      return { id: s.id, name: s.name, family: s.family, score: Math.round(Math.min(100, Math.max(0, score))), why: { axisFit: +axisFit.toFixed(2), mood: +moodHit.toFixed(2), purpose: +purpose.toFixed(2), placeHit, avoidHit } };
     })
     .sort((a, b) => b.score - a.score)
     .slice(0, limit);

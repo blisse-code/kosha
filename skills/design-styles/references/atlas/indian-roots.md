@@ -1,6 +1,6 @@
 # Indian roots
 
-44 styles, oldest first. Generated from `data/styles.json`; edit the data, not this page. [Back to the index](index.md).
+45 styles, oldest first. Generated from `data/styles.json`; edit the data, not this page. [Back to the index](index.md).
 
 <a id="dhokra"></a>
 ### Dhokra Metal Casting
@@ -2190,6 +2190,67 @@ Artists who, in the year of Independence, rejected both British academic realism
 | [Collage](techniques-type.md#collage) | fractured cubist planes with heavy black contour | cut-and-paste fragments and real paper | Cut painted planes into collage pieces and reassemble them into a figure; redraw the heavy black contour over the joins. | 50/50 |
 
 Sources: [Bombay Progressive Artists' Group (Tate art term)](https://www.tate.org.uk/art/art-terms/b/bombay-progressive-artists-group) · [The Bombay Progressives: Breaking New Ground at the Dawn of India's Independence (Google Arts & Culture)](https://artsandculture.google.com/story/bwWR2KjgTwIrJQ) · [The Legacy of the Progressive Artists Group and the Importance of Secularism in India (Frieze)](https://frieze.com/article/legacy-progressive-artists-group-and-importance-secularism-india)
+
+<a id="indian-modernist-architecture"></a>
+### Indian Modernist Architecture
+
+`indian-modernist-architecture` · movement · 1951 – now (from the planning of Chandigarh; continues in climate-led practice) · also Indian modernism in architecture, climate-responsive Indian modernism
+
+Modern architecture remade for Indian climate, materials and ways of living after independence: deep shade, courtyards, breezeways, monsoon roofs and exposed brick or concrete, from Chandigarh and Kahn's Ahmedabad to Doshi's and Correa's humane, climate-led buildings and Laurie Baker's low-cost brick.
+
+**Places:** Chandigarh; Ahmedabad; Mumbai; Thiruvananthapuram; Bengaluru  
+**People:** Le Corbusier; Pierre Jeanneret; Louis Kahn; Balkrishna Doshi; Charles Correa; Achyut Kanvinde; Laurie Baker; Raj Rewal  
+**Institutions:** CEPT University (Ahmedabad); Vastu-Shilpa Foundation  
+**Works to study:** Capitol Complex, Chandigarh (Le Corbusier); Indian Institute of Management, Ahmedabad (Louis Kahn with Doshi); Sangath studio and Aranya low-cost housing (Doshi); Kanchanjunga Apartments and Gandhi Smarak Sangrahalaya (Correa)
+
+**Principles:** Design for the sun, the monsoon and the breeze before the facade; Shade, layering and courtyards create cool, usable space; Honest local materials: exposed brick, concrete, stone, lime; Buildings as places to gather, with open-to-sky spaces; Build within the means of the people who will use it.
+
+**Signature moves:** Deep shade as the main design move: overhangs, verandahs and brise-soleil cast strong patterned shadow; Exposed brick and board-marked concrete left honest, with no cladding; Large geometric openings cut into heavy walls to frame light and view; Open-to-sky courtyards and stepped terraces that organise movement.
+
+**How to make it**
+
+1. Start from climate: mark sun paths, prevailing breeze and monsoon rain on the plan or the layout grid.
+2. Block out heavy planes and deep recesses so every opening sits in shade.
+3. Choose two honest materials (brick and concrete, or stone and lime) and show their texture at full scale.
+4. Cut a few strong geometric openings (circle, arch, slot) and use them as framing devices for light and content.
+5. Organise the composition around a void: a courtyard, a stepped terrace or an open-to-sky space.
+6. In print or screen, use a plain grotesque, a measured grid with generous margins, and photography of real light and people in the spaces.
+7. Finish by checking that shadow and texture never sit behind running text.
+
+**It never:** glass curtain walls with no shading; applied historic ornament; sealed, air-conditioned boxes with no courtyards; glossy, cladded surfaces that hide the material.
+
+**Starting colours:** `#F4EFE6` ground (lime-washed plaster) · `#2B2622` ink (deep shadow) · `#A4502F` accent (exposed brick) · `#8D8B85` secondary (board-marked concrete) · `#3E6B48` signal (monsoon green)  
+**Typefaces:** Univers for display (free: Inter Tight), plain, structural signage voice of the period; Mukta for body (free: Mukta), Devanagari and Latin in one family for bilingual panels  
+**Proportions and system:** Plan on a structural bay of 3 to 6 m; in layout, a 12-column grid with wide 1/12 margins; Openings sized as simple geometry (circle, square, 1:2 slot), never decorative shapes; Overhang depth at least half the opening height to keep it in shade
+
+| Palette | Type | Composition | Texture and material | Motifs | Motion |
+| --- | --- | --- | --- | --- | --- |
+| exposed brick red, raw concrete grey, laterite and sandstone, lime white, deep shadow, monsoon green | plain grotesque or slab for signage, hand-lettered Devanagari and Latin on site | heavy frames with deep recesses, stepped terraces and shaded verandahs, geometric openings (circles, arches, slots) cut into planes | board-marked concrete, brick jali screens, terracotta, stone | brise-soleil, large circular openings, vaulted roofs, courtyards and open-to-sky stairs | slow: light and shadow moving across walls; reveals that open into courtyards |
+
+**Axes:** ornament 2 · geometry 7 · temperature 7 · time 5 · hand 6 · volume 5 · density 4  
+**Mood:** grounded, humane, monumental, calm, rooted  
+**Best for:** architecture and museum exhibitions; cultural institutions and campuses; climate and sustainability brands; editorial design about cities and housing  
+**Avoid for:** playful consumer apps; luxury fashion; fast-moving social campaigns  
+**Prompt terms:** Indian modernist architecture, exposed brick and board-marked concrete, deep shaded verandah, circular openings in a brick wall, courtyard with monsoon light, Doshi-style vaulted roof, Chandigarh brise-soleil  
+**Clichés to avoid:** grey brutalist block with no shade or people; Chandigarh used only as a backdrop of empty concrete; monsoon rendered as grey rain and umbrellas  
+**Accessibility:** Deep shadow and textured photographs behind text drop contrast; place type on solid ground and give images real alt text describing space and light.  
+**Cultural note:** Credit architects and institutions by name; much of this work is public and civic, so present it as lived space, not as a set of abstract textures.  
+
+**Influenced by:** [Bauhaus](modern-movements.md#bauhaus), [Brutalism (architecture)](postwar-postmodern.md#brutalism-architecture), [Jali (Pierced Screen)](indian-roots.md#jali), [Dravida Temple Architecture](indian-roots.md#dravidian-temple), [Nagara Temple Architecture](indian-roots.md#nagara-temple)  
+**Influenced:** [Indian Design-School Modernism (NID and IDC era)](indian-roots.md#nid-indian-graphic-design)  
+**Related:** [Indian Modernism](indian-roots.md#indian-modernism), [Brutalism (architecture)](postwar-postmodern.md#brutalism-architecture), [Jali (Pierced Screen)](indian-roots.md#jali), [Shilpa Shastra and Vastu Canons](indian-roots.md#shilpa-shastra-vastu), [Mingei](world-traditions.md#mingei)  
+**Contrasts with:** [Indo-Saracenic Architecture](indian-roots.md#indo-saracenic), [Rococo](historic.md#rococo), [Y2K Aesthetic](digital-ui.md#y2k)  
+**Blends well with:** [Bauhaus Typography](techniques-type.md#bauhaus-typography), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Jali (Pierced Screen)](indian-roots.md#jali)
+
+**Blend treatments**
+
+| With | This style supplies | The other supplies | Treatment | Ratio |
+| --- | --- | --- | --- | --- |
+| [Bauhaus Typography](techniques-type.md#bauhaus-typography) | shaded, material-rich spaces and photography | a strict typographic system and hierarchy | structure from the Bauhaus type system on the page; surface and imagery from the architecture; keep type on solid ground | 60/40 with the architecture as anchor in exhibitions |
+| [Swiss Style / International Typographic Style](modern-movements.md#swiss-international) | warm material, light and shadow, a sense of place | grid, hierarchy and objective photography | Swiss grid and type own the layout; the architecture supplies imagery, palette and texture | 70/30 with Swiss as anchor in print and screen |
+| [Jali (Pierced Screen)](indian-roots.md#jali) | monumental planes and courtyards | pierced screens that filter light into pattern | use jali as built or projected light within the modernist frame, never as printed wallpaper | 80/20 with the architecture as anchor |
+
+Sources: [Balkrishna Doshi, 2018 Laureate, Pritzker Architecture Prize](https://www.pritzkerprize.com/laureates/balkrishna-doshi) · [Charles Correa (Wikipedia)](https://en.wikipedia.org/wiki/Charles_Correa) · [Laurie Baker (Wikipedia)](https://en.wikipedia.org/wiki/Laurie_Baker) · [The Architectural Work of Le Corbusier, including the Capitol Complex, Chandigarh (UNESCO World Heritage List)](https://whc.unesco.org/en/list/1321)
 
 <a id="nid-indian-graphic-design"></a>
 ### Indian Design-School Modernism (NID and IDC era)

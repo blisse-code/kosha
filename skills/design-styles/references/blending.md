@@ -79,7 +79,7 @@ These show the reasoning. Adapt them to the brief in front of you.
 
 **A developer tool launch.** Anchor: Brutalist web (raw structure, monospace, visible system). Accent: Swiss International type hierarchy. Seasoning: one Synthwave gradient in the launch film only. Leave out: neon everywhere, fake terminal typing effects.
 
-**A museum exhibition on monsoon architecture.** Anchor: Indian modernism (Doshi and Correa's climate-led forms, brick, shade, courtyards). Accent: Bauhaus typography (the exhibition's modernist lineage). Seasoning: Jali patterns as light and shadow in the space, built rather than printed. Leave out: monsoon clichés of grey rain and umbrellas.
+**A museum exhibition on monsoon architecture.** Anchor: Indian modernist architecture (Doshi's and Correa's climate-led forms, brick, shade, courtyards). Accent: Bauhaus typography (the exhibition's modernist lineage). Seasoning: Jali patterns as light and shadow in the space, built rather than printed. Leave out: monsoon clichés of grey rain and umbrellas.
 
 ## 8. Blend checklist
 
