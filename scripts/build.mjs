@@ -98,8 +98,15 @@ const md = (s) => s.replace(/\|/g, '\\|');
 function readme(cat) {
   const file = path.join(ROOT, 'README.md');
   let text = fs.readFileSync(file, 'utf8');
-  const total = `${cat.skills.length} skills in ${cat.layers.length} layers`;
-  text = replaceBlock(text, 'count', total, { inline: true });
+  text = replaceBlock(text, 'count', `${cat.skills.length} skills in ${cat.layers.length} layers`, { inline: true });
+  const pic = (name, alt, center) => {
+    const inner = `<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="docs/${name}-dark.svg">\n  <img src="docs/${name}-light.svg" width="100%" alt="${alt.replace(/"/g, '&quot;')}">\n</picture>`;
+    return center ? `<p align="center">\n${inner}\n</p>` : inner;
+  };
+  const layerList = cat.layers.map((l) => `${l.label} holds ${l.skills.join(', ')}`).join('. ');
+  text = replaceBlock(text, 'hero', pic('hero', `Kosha, कोश: a treasury, and a sheath that holds. ${cat.skills.length} agent skills in ${cat.layers.length} nested layers drawn as rings that touch at the base: ${cat.layers.map((l) => l.id).join(', ')}.`, true));
+  text = replaceBlock(text, 'layers', pic('layers', `${cat.layers.length} nested panels, one per layer, each listing its skills. ${layerList}.`));
+  text = replaceBlock(text, 'terminal', pic('terminal', `The output of npx kosha-skills list: ${cat.skills.length} skills grouped under ${cat.layers.map((l) => l.label).join(', ')}, each with the first sentence of its description.`));
   const tables = cat.layers.map((l) => {
     const rows = l.skills.map((n) => cat.skills.find((s) => s.name === n)).map((s) => `| [\`${s.name}\`](skills/${s.name}/SKILL.md) | ${md(short(s.description))} |`);
     return `#### ${l.label} · *${l.sanskrit}*\n\n${l.summary}\n\n| Skill | What it does |\n| --- | --- |\n${rows.join('\n')}`;
@@ -130,7 +137,7 @@ function notice(cat) {
 
 function plugin(cat) {
   const p = readJSON(path.join(ROOT, 'package.json'));
-  const desc = `${cat.skills.length} agent skills for designers and design leaders, in five layers: make, voice, proof, judgement and the system that holds them.`;
+  const desc = `${cat.skills.length} agent skills for running real design projects with AI, in ${cat.layers.length} layers: ${cat.layers.map((l) => l.id).join(', ')}.`;
   return {
     plugin: { name: 'kosha', version: p.version, description: desc, author: { name: 'Chiranjeet Banerjee', url: 'https://github.com/blisse-code' }, homepage: 'https://github.com/blisse-code/kosha', repository: 'https://github.com/blisse-code/kosha', license: 'MIT', keywords: p.keywords },
     market: { name: 'kosha', description: desc, owner: { name: 'Blisse Code', url: 'https://github.com/blisse-code' }, plugins: [{ name: 'kosha', source: './', description: desc }] },

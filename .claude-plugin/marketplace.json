@@ -1,6 +1,6 @@
 {
   "name": "kosha",
-  "description": "12 agent skills for designers and design leaders, in five layers: make, voice, proof, judgement and the system that holds them.",
+  "description": "15 agent skills for running real design projects with AI, in 5 layers: make, voice, think, judgement, system.",
   "owner": {
     "name": "Blisse Code",
     "url": "https://github.com/blisse-code"
@@ -9,7 +9,7 @@
     {
       "name": "kosha",
       "source": "./",
-      "description": "12 agent skills for designers and design leaders, in five layers: make, voice, proof, judgement and the system that holds them."
+      "description": "15 agent skills for running real design projects with AI, in 5 layers: make, voice, think, judgement, system."
     }
   ]
 }

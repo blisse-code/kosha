@@ -70,8 +70,8 @@ test('adding again reports current and changes nothing', () => {
 
 test('add --layer installs exactly that layer', () => {
   const { run, skills } = sandbox();
-  assert.equal(run('add', '--layer', 'proof').code, 0);
-  const want = catalog.layers.find((l) => l.id === 'proof').skills.sort();
+  assert.equal(run('add', '--layer', 'think').code, 0);
+  const want = catalog.layers.find((l) => l.id === 'think').skills.sort();
   assert.deepEqual(fs.readdirSync(skills).sort(), want);
 });
 

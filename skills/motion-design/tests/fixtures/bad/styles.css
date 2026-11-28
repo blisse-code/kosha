@@ -1,0 +1,22 @@
+.card { transition: all 0.3s ease; }
+.panel { transition: height 300ms ease, width 300ms ease; }
+.short { transition: 0.2s; }
+.drawer { transition: transform 300ms linear; }
+.slow { transition: opacity 1500ms ease-out; }
+.card:hover { transform: translateY(-4px) scale(1.03); }
+.blink { animation: strobe 0.2s steps(2) infinite; }
+@keyframes strobe { from { opacity: 1; } to { opacity: 0; } }
+.toast { animation: slide-in 300ms ease-in both; }
+@keyframes slide-in { from { transform: translateY(16px); } }
+.pop { animation: grow 200ms ease-out; }
+@keyframes grow { from { transform: scale(0); } to { transform: scale(1); } }
+.box { animation: widen 400ms ease-out; }
+@keyframes widen { from { width: 0; } to { width: 200px; } }
+.reveal { opacity: 0; }
+* { will-change: transform; }
+.a { view-transition-name: hero; }
+.b { view-transition-name: hero; }
+* { animation-duration: 0s !important; }
+.spinner { animation: spin 1s linear infinite; }
+@keyframes spin { to { transform: rotate(1turn); } }
+.mixed { transition: opacity .2s, all .3s; }

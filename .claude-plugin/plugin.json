@@ -1,7 +1,7 @@
 {
   "name": "kosha",
   "version": "1.0.0",
-  "description": "12 agent skills for designers and design leaders, in five layers: make, voice, proof, judgement and the system that holds them.",
+  "description": "15 agent skills for running real design projects with AI, in 5 layers: make, voice, think, judgement, system.",
   "author": {
     "name": "Chiranjeet Banerjee",
     "url": "https://github.com/blisse-code"
@@ -13,10 +13,22 @@
     "agent-skills",
     "claude-code",
     "claude-skills",
+    "claude",
+    "anthropic",
     "codex",
+    "skills",
+    "ai-agents",
     "design",
-    "design-leadership",
+    "motion-design",
+    "animation",
+    "web-animation",
+    "view-transitions",
+    "reduced-motion",
+    "accessibility",
+    "design-system",
+    "ux",
     "ai-design",
-    "skills"
+    "prompt-engineering",
+    "slop"
   ]
 }

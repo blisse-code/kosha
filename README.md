@@ -1,19 +1,21 @@
+<!-- kosha:hero:start -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/hero-dark.svg">
-    <img src="docs/hero-light.svg" width="100%" alt="Kosha, कोश: a treasury, and a sheath that holds. Five nested layers drawn as rings that touch at the base: make, voice, proof, judgement and system.">
-  </picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/hero-dark.svg">
+  <img src="docs/hero-light.svg" width="100%" alt="Kosha, कोश: a treasury, and a sheath that holds. 15 agent skills in 5 nested layers drawn as rings that touch at the base: make, voice, think, judgement, system.">
+</picture>
 </p>
+<!-- kosha:hero:end -->
 
-# Kosha
+# Kosha: agent skills for running real design projects with AI
 
-Kosha (कोश, *kośa*) is Sanskrit for a treasury, and for a sheath that holds something inside it. This one holds <!-- kosha:count:start -->12 skills in 5 layers<!-- kosha:count:end --> for designers and design leaders who work with AI agents. Each skill is a folder with a `SKILL.md` that Claude Code, Codex and other agents read and follow.
+Kosha (कोश, *kośa*) is Sanskrit for a treasury, and for a sheath that holds something inside it. This one holds <!-- kosha:count:start -->15 skills in 5 layers<!-- kosha:count:end --> that Claude Code, Codex and other AI agents use while doing project work: motion design, slides, logo marks, image direction, project storytelling, research, design reasoning, writing, quality gates and the harness that runs it all. Each skill is a folder with a `SKILL.md` the agent reads and follows, written to a senior practitioner's standard and checked before it ships.
 
 ```sh
 npx kosha-skills add --all
 ```
 
-That copies every skill into `~/.claude/skills`. Start a new Claude Code session and each skill loads when a task calls for it.
+That copies every skill into `~/.claude/skills`. Start a new Claude Code session and each skill loads when a task calls for it. No dependencies, no network calls after download, and nothing you already have is overwritten.
 
 [![CI](https://github.com/blisse-code/kosha/actions/workflows/ci.yml/badge.svg)](https://github.com/blisse-code/kosha/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/kosha-skills?color=8a5b12&label=npm)](https://www.npmjs.com/package/kosha-skills)
@@ -21,6 +23,7 @@ That copies every skill into `~/.claude/skills`. Start a new Claude Code session
 
 - [Install](#install)
 - [The five layers](#the-five-layers)
+- [Featured: motion-design](#featured-motion-design)
 - [How it works](#how-it-works)
 - [Commands](#commands)
 - [Adding a skill](#adding-a-skill)
@@ -42,8 +45,8 @@ The common cases:
 
 ```sh
 npx kosha-skills list                      # every skill, grouped by layer
-npx kosha-skills add slop-guard            # one skill
-npx kosha-skills add --layer proof         # a whole layer
+npx kosha-skills add motion-design         # one skill
+npx kosha-skills add --layer think         # a whole layer
 npx kosha-skills add --all --agent all     # everything, for Claude Code and Codex
 npx kosha-skills add bespoke --project     # into ./.claude/skills of the repo you are in
 ```
@@ -52,30 +55,37 @@ If you will use it often, install it once with `npm install -g kosha-skills` and
 
 Pick one way per machine. The plugin route keeps its own copy under Claude Code's plugin folder and names the skills `kosha:<skill>`, so the same skill installed both ways shows up twice.
 
+<!-- kosha:terminal:start -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/terminal-dark.svg">
-  <img src="docs/terminal-light.svg" width="100%" alt="The output of npx kosha-skills list: the skills grouped under Make, Voice, Proof, Judgement and System, each with the first sentence of its description.">
+  <img src="docs/terminal-light.svg" width="100%" alt="The output of npx kosha-skills list: 15 skills grouped under Make, Voice, Think, Judgement, System, each with the first sentence of its description.">
 </picture>
+<!-- kosha:terminal:end -->
 
 ## The five layers
 
-The Taittiriya Upanishad describes a person as five sheaths, each one inside the next: food, breath, mind, discernment and, at the centre, bliss. Kosha borrows that order for the work of a design leader with AI. On the outside is what you make. Inside it sits the voice it speaks in, then the record that proves your work, then the judgement that checks it, and at the centre the system that holds the rest.
+The Taittiriya Upanishad describes a person as five sheaths, each one inside the next: food, breath, mind, discernment and, at the centre, bliss. Kosha borrows that order for running a project with AI. On the outside is what you make. Inside it sits the voice it speaks in, then the thinking that shapes it, then the judgement that checks it, and at the centre the system that holds the rest.
 
+<!-- kosha:layers:start -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/layers-dark.svg">
-  <img src="docs/layers-light.svg" width="100%" alt="Five nested panels, one per layer, each listing its skills. Make holds presentation-design, geometric-logo-blueprint and linkedin-cover-copartner. Voice holds bespoke, leadership-storytelling and bespoke-cover-letter. Proof holds the four resume, case study and portfolio skills. Judgement holds slop-guard. System holds harness-atelier.">
+  <img src="docs/layers-light.svg" width="100%" alt="5 nested panels, one per layer, each listing its skills. Make holds motion-design, presentation-design, geometric-logo-blueprint, cinematic-image-craft, emotional-prompt-craft, creative-standard. Voice holds bespoke, project-storytelling, headline-craft, writing-standard. Think holds research-standard, design-standard. Judgement holds slop-guard, coding-standard. System holds harness-atelier.">
 </picture>
+<!-- kosha:layers:end -->
 
 <!-- kosha:skills:start -->
 #### Make · *annamaya*
 
-For the artefact people see: slides, logo marks, profile covers.
+For what people see: motion, slides, logo marks, images and the creative bar they are held to.
 
 | Skill | What it does |
 | --- | --- |
+| [`motion-design`](skills/motion-design/SKILL.md) | Design, build, review and fix motion in web and app interfaces, from a single button press to a full motion system. |
 | [`presentation-design`](skills/presentation-design/SKILL.md) | Generate exceptional, editorially-crafted presentation slides that break from AI-generated sameness. |
 | [`geometric-logo-blueprint`](skills/geometric-logo-blueprint/SKILL.md) | Design, revise, or audit a logo mark on a geometric blueprint (construction grid, circles, triangles, halved angles) that anyone can rebuild without measuring, then prove it with measured tests and a variation tournament. |
-| [`linkedin-cover-copartner`](skills/linkedin-cover-copartner/SKILL.md) | Co-design a LinkedIn profile cover / banner (1584x396) with the user as a creative partner, not a template machine. |
+| [`cinematic-image-craft`](skills/cinematic-image-craft/SKILL.md) | Transform any text-to-image prompt into an award-worthy, scroll-stopping, cinematically composed version. |
+| [`emotional-prompt-craft`](skills/emotional-prompt-craft/SKILL.md) | Transform any text-to-image or text-to-video prompt into an emotionally resonant version that evokes deep viewer connection. |
+| [`creative-standard`](skills/creative-standard/SKILL.md) | Enforce a senior-practitioner bar for creative craft on any creative deliverable including image prompts, video prompts, cinematic direction, brand content, campaign concepts, storytelling, naming, scripts, and art direction. |
 
 #### Voice · *prāṇamaya*
 
@@ -84,27 +94,27 @@ Keeps writing in a real person's voice.
 | Skill | What it does |
 | --- | --- |
 | [`bespoke`](skills/bespoke/SKILL.md) | Act as Bespoke, a content refiner that builds writing from a specific person's real voice instead of generic prose. |
-| [`leadership-storytelling`](skills/leadership-storytelling/SKILL.md) | Craft and rehearse the stories leaders tell, for career moments (interview story bank, "tell me about yourself", behavioral answers, portfolio panel talk tracks, career walking deck, 30-60-90 day plan, LinkedIn leadership POV posts) and for the job itself (vision story for a team, pitching design investment to executives, change or transformation narrative, delivering bad news, handling resistance). |
-| [`bespoke-cover-letter`](skills/bespoke-cover-letter/SKILL.md) | Write a bespoke cover letter for a specific job posting, synthesizing 8 writing and positioning skills against the user's profile, resume, and case studies. |
+| [`project-storytelling`](skills/project-storytelling/SKILL.md) | Shape the stories a project runs on, from the real evidence of the work. |
+| [`headline-craft`](skills/headline-craft/SKILL.md) | Write headlines, taglines, hook lines, subject lines, and opening lines that sound like an interesting human said them, not a brand or algorithm. |
+| [`writing-standard`](skills/writing-standard/SKILL.md) | Enforce a senior-practitioner bar for writing quality on any prose output. |
 
-#### Proof · *manomaya*
+#### Think · *manomaya*
 
-Turns a career into evidence: resumes, case studies, portfolios.
+Research that holds up, and design reasoning before any screen.
 
 | Skill | What it does |
 | --- | --- |
-| [`leadership-resume-architect`](skills/leadership-resume-architect/SKILL.md) | Build or rewrite a leadership-level resume or CV (Lead, Principal, Staff, Manager, Director, Head, VP, or Chief of UX, Design, Experience, Product Design, or any leadership role) that proves scope, people leadership, business impact, and judgment instead of listing duties. |
-| [`tailored-resume-generator`](skills/tailored-resume-generator/SKILL.md) | Analyzes a job description and tailors the user's resume or CV to it, maximizing ATS match and human-scan impact without inventing experience or metrics. |
-| [`ux-leadership-case-study`](skills/ux-leadership-case-study/SKILL.md) | Write UX and design leadership case studies that prove how the user led (decisions, trade-offs, alignment, team and org building, business impact) rather than what screens they made. |
-| [`principal-head-experience-ai-portfolio-architect`](skills/principal-head-experience-ai-portfolio-architect/SKILL.md) | Build portfolios for Principal Designer, Head of Experience Design, and Senior AI Consultant roles at frontier AI companies. |
+| [`research-standard`](skills/research-standard/SKILL.md) | Enforce a senior-practitioner bar for analytical rigor on any research, analysis, or insight-gathering task. |
+| [`design-standard`](skills/design-standard/SKILL.md) | Enforce a senior-practitioner bar for design judgment on any UX, UI, product design, or design-strategy task. |
 
 #### Judgement · *vijñānamaya*
 
-Checks AI-made work before anyone else sees it.
+Checks AI-made work, and the code behind it, before anyone else sees it.
 
 | Skill | What it does |
 | --- | --- |
 | [`slop-guard`](skills/slop-guard/SKILL.md) | Anti-slop rules for any AI-made work, split by context (websites, app and dashboard UI, decks, documents and reports, social and marketing copy, imagery, and code in JavaScript, TypeScript and Python), with a checker (check-slop.mjs) that needs no dependencies and a done checklist. |
+| [`coding-standard`](skills/coding-standard/SKILL.md) | Enforce a senior-practitioner bar for engineering discipline on any coding task. |
 
 #### System · *ānandamaya*
 
@@ -114,6 +124,25 @@ Builds the harness the other layers run inside.
 | --- | --- |
 | [`harness-atelier`](skills/harness-atelier/SKILL.md) | Build a complete, working AI harness for a designer or design team from scratch. |
 <!-- kosha:skills:end -->
+
+## Featured: motion-design
+
+`motion-design` gives an agent the judgement of a senior motion designer and the discipline of a front-end engineer, for web and native apps.
+
+- **A brief before code:** a one-line motion thesis, a personality bundle (precise, calm, lively or expressive), the ranked moments that earn motion, and the list of things that stay still.
+- **A token system:** durations, curves, springs and stagger as CSS custom properties and W3C design tokens, with spring conversions between duration-and-bounce and stiffness-and-damping.
+- **Fifteen pattern families:** feedback, hover, focus, disclosure, overlays, navigation, lists, loading, errors, success, scroll, text, charts, brand moments and ambient motion, each with numbers and a reduced-motion version.
+- **The modern platform:** View Transitions, scroll-driven animations, `@starting-style`, FLIP, WAAPI, Motion and GSAP, SwiftUI, UIKit and Jetpack Compose, gestures with velocity handoff, rubber-banding and haptics.
+- **Accessibility mapped to WCAG 2.2:** reduced motion that replaces rather than removes, vestibular triggers, flashing, pause controls, focus and announcements during transitions.
+- **Performance and review:** property costs, 120 Hz frame budgets, INP, a table of named failure shapes, a symptom table, and test recipes.
+- **A checker:** `scripts/motion-audit.mjs` reads CSS, HTML, JS, TS, JSX, Vue and Svelte, finds 17 kinds of motion defect with file and line, and changes nothing. No dependencies.
+
+```sh
+npx kosha-skills add motion-design
+node ~/.claude/skills/motion-design/scripts/motion-audit.mjs src/
+```
+
+The README pictures follow it too: every animation here plays once, finishes within five seconds, and rests on its final frame for anyone who has asked their system for reduced motion.
 
 ## How it works
 
@@ -229,17 +258,20 @@ Each skill keeps its own repo, and that is where its work happens. Kosha copies 
 <!-- kosha:provenance:start -->
 | Skill | Upstream | Commit | Licence |
 | --- | --- | --- | --- |
+| `motion-design` | kept in kosha | - | MIT |
 | `presentation-design` | [blisse-code/presentation-design-skill](https://github.com/blisse-code/presentation-design-skill) | `53224b1` | MIT |
 | `geometric-logo-blueprint` | [blisse-code/geometric-logo-blueprint](https://github.com/blisse-code/geometric-logo-blueprint) | `e6b16bf` | MIT |
-| `linkedin-cover-copartner` | [blisse-code/awesome-linkedin-cover-design-skill](https://github.com/blisse-code/awesome-linkedin-cover-design-skill) | `569ca2f` | MIT |
+| `cinematic-image-craft` | kept in kosha | - | MIT |
+| `emotional-prompt-craft` | kept in kosha | - | MIT |
+| `creative-standard` | kept in kosha | - | MIT |
 | `bespoke` | [blisse-code/bespoke](https://github.com/blisse-code/bespoke) | `92edcd7` | MIT |
-| `leadership-storytelling` | [blisse-code/leadership-career-skills](https://github.com/blisse-code/leadership-career-skills) | `4b6ff8f` | MIT |
-| `bespoke-cover-letter` | [blisse-code/leadership-career-skills](https://github.com/blisse-code/leadership-career-skills) | `4b6ff8f` | MIT |
-| `leadership-resume-architect` | [blisse-code/leadership-career-skills](https://github.com/blisse-code/leadership-career-skills) | `4b6ff8f` | MIT |
-| `tailored-resume-generator` | [blisse-code/leadership-career-skills](https://github.com/blisse-code/leadership-career-skills) | `4b6ff8f` | MIT |
-| `ux-leadership-case-study` | [blisse-code/leadership-career-skills](https://github.com/blisse-code/leadership-career-skills) | `4b6ff8f` | MIT |
-| `principal-head-experience-ai-portfolio-architect` | [blisse-code/leadership-career-skills](https://github.com/blisse-code/leadership-career-skills) | `4b6ff8f` | MIT |
+| `project-storytelling` | kept in kosha | - | MIT |
+| `headline-craft` | kept in kosha | - | MIT |
+| `writing-standard` | kept in kosha | - | MIT |
+| `research-standard` | kept in kosha | - | MIT |
+| `design-standard` | kept in kosha | - | MIT |
 | `slop-guard` | [blisse-code/slop-guard](https://github.com/blisse-code/slop-guard) | `6c7fd42` | Apache-2.0 |
+| `coding-standard` | kept in kosha | - | MIT |
 | `harness-atelier` | [blisse-code/harness-atelier](https://github.com/blisse-code/harness-atelier) | `910a5fa` | MIT |
 <!-- kosha:provenance:end -->
 

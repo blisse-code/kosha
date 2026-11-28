@@ -7,11 +7,14 @@
       "sanskrit": "annamaya",
       "devanagari": "अन्नमय",
       "gloss": "the outer sheath, the thing itself",
-      "summary": "For the artefact people see: slides, logo marks, profile covers.",
+      "summary": "For what people see: motion, slides, logo marks, images and the creative bar they are held to.",
       "skills": [
+        "motion-design",
         "presentation-design",
         "geometric-logo-blueprint",
-        "linkedin-cover-copartner"
+        "cinematic-image-craft",
+        "emotional-prompt-craft",
+        "creative-standard"
       ]
     },
     {
@@ -23,22 +26,21 @@
       "summary": "Keeps writing in a real person's voice.",
       "skills": [
         "bespoke",
-        "leadership-storytelling",
-        "bespoke-cover-letter"
+        "project-storytelling",
+        "headline-craft",
+        "writing-standard"
       ]
     },
     {
-      "id": "proof",
-      "label": "Proof",
+      "id": "think",
+      "label": "Think",
       "sanskrit": "manomaya",
       "devanagari": "मनोमय",
       "gloss": "the mind that arranges it",
-      "summary": "Turns a career into evidence: resumes, case studies, portfolios.",
+      "summary": "Research that holds up, and design reasoning before any screen.",
       "skills": [
-        "leadership-resume-architect",
-        "tailored-resume-generator",
-        "ux-leadership-case-study",
-        "principal-head-experience-ai-portfolio-architect"
+        "research-standard",
+        "design-standard"
       ]
     },
     {
@@ -47,9 +49,10 @@
       "sanskrit": "vijñānamaya",
       "devanagari": "विज्ञानमय",
       "gloss": "the discernment that tests it",
-      "summary": "Checks AI-made work before anyone else sees it.",
+      "summary": "Checks AI-made work, and the code behind it, before anyone else sees it.",
       "skills": [
-        "slop-guard"
+        "slop-guard",
+        "coding-standard"
       ]
     },
     {
@@ -65,6 +68,19 @@
     }
   ],
   "skills": [
+    {
+      "name": "motion-design",
+      "layer": "make",
+      "description": "Design, build, review and fix motion in web and app interfaces, from a single button press to a full motion system. Use whenever the work involves animation, transitions, micro-interactions, hover and press feedback, page or route transitions, the View Transitions API, scroll-driven or scroll-triggered effects, loading and skeleton states, list reordering, gestures (drag, swipe, sheets), springs, charts that animate, brand or hero motion, motion tokens, Lottie or Rive, or reduced-motion support. Also use when someone says motion \"feels cheap\", \"laggy\", \"janky\", \"too much\", \"robotic\" or \"off\", asks for an animation spec or handoff, or wants motion audited for accessibility or performance. Works with CSS, the Web Animations API, Motion, GSAP, SwiftUI, UIKit and Jetpack Compose. Ships a read-only checker, scripts/motion-audit.mjs, with no dependencies.",
+      "version": null,
+      "license": "MIT",
+      "holder": "2026 Chiranjeet Banerjee (Blisse Code)",
+      "source": null,
+      "files": 22,
+      "bytes": 110799,
+      "hash": "a167b5e8d2068ea5",
+      "dotfiles": {}
+    },
     {
       "name": "presentation-design",
       "layer": "make",
@@ -102,21 +118,42 @@
       "dotfiles": {}
     },
     {
-      "name": "linkedin-cover-copartner",
+      "name": "cinematic-image-craft",
       "layer": "make",
-      "description": "Co-design a LinkedIn profile cover / banner (1584x396) with the user as a creative partner, not a template machine. Use whenever someone asks to create, redesign, critique, or improve a LinkedIn banner, cover image, background photo, profile header, or \"billboard\" for their personal brand, including requests that mention hooks, taglines, CTAs, safe zones, profile-photo overlap, mobile cropping, glassmorphism, mockups, or AI image prompts for a banner. Also use for X/Twitter headers or YouTube channel art when the user wants the same guided process. The skill forces a structured intake (goal, audience, proof, offer, contact path, taste references, brand assets, real profile screenshots), synthesizes the user's inspirations, proposes options with scores, iterates one change at a time, and verifies every draft against measured desktop, mobile and side-panel views before delivery.",
+      "description": "Transform any text-to-image prompt into an award-worthy, scroll-stopping, cinematically composed version. Articulates camera angle, focal length, aperture, subject posture, expression, props, lighting direction and quality, color palette, film stock, composition grid (dynamic symmetry, golden ratio, centered, asymmetric), depth layers, and pattern interrupt mechanics for the 1.3-second scroll test. Use whenever the user asks for a cinematic prompt, award-worthy image, scroll-stopping visual, magazine cover, editorial shot, or any image that needs gallery-worthy presence on Midjourney v7/v8, Flux 1.1 or 2 Pro, Ideogram v3, GPT Image 2, Imagen, or similar models. Trigger phrases include \"cinematic version\", \"award worthy\", \"scroll stopping\", \"this looks flat\", \"feels like stock\", \"editorial\", \"magazine cover\", \"gallery worthy\", \"shoot this like Deakins\", or any brief pairing subject with mood. Built from Sony World Photography Awards, World Press Photo, and ASC cinematographer studies.",
       "version": null,
       "license": "MIT",
-      "holder": "2026 Chiranjeet Banerjee",
-      "source": {
-        "repo": "blisse-code/awesome-linkedin-cover-design-skill",
-        "path": "linkedin-cover-copartner",
-        "ref": "main",
-        "commit": "569ca2f7b7dcc4a5059ab6d0190e1720c3c3d2cb"
-      },
-      "files": 9,
-      "bytes": 27014,
-      "hash": "f975984d83d384bc",
+      "holder": "2026 Chiranjeet Banerjee (Blisse Code)",
+      "source": null,
+      "files": 14,
+      "bytes": 130276,
+      "hash": "ccef3d220cc840c0",
+      "dotfiles": {}
+    },
+    {
+      "name": "emotional-prompt-craft",
+      "layer": "make",
+      "description": "Transform any text-to-image or text-to-video prompt into an emotionally resonant version that evokes deep viewer connection. Layers in micro-expressions and FACS action units, gaze and posture, camera angle and lens, lighting and color, props and scene semantics, temporal dynamics for video, and storytelling subtext. Use whenever the user asks to write, rewrite, transform, or deepen a prompt for Midjourney, Ideogram, DALL-E, Stable Diffusion, Krea, Flux, Sora, Veo, Runway, Luma, Kling, Pika, Higgsfield, or any image or video model. Also trigger when the user describes a scene and the brief feels flat, generic, or like stock. Trigger phrases: \"make this better\", \"give it emotional weight\", \"cinematic prompt\", \"make it hit harder\", \"feel real\", \"deeper emotion\", \"this feels flat\", \"evocative version\", or any prompt pairing a subject with a feeling (a lonely woman, a tense moment, a quiet grief). Built on Russell's valence-arousal circumplex, Ekman's FACS, and current affective image generation research.",
+      "version": null,
+      "license": "MIT",
+      "holder": "2026 Chiranjeet Banerjee (Blisse Code)",
+      "source": null,
+      "files": 11,
+      "bytes": 108411,
+      "hash": "e008e6c42a9d8242",
+      "dotfiles": {}
+    },
+    {
+      "name": "creative-standard",
+      "layer": "make",
+      "description": "Enforce a senior-practitioner bar for creative craft on any creative deliverable including image prompts, video prompts, cinematic direction, brand content, campaign concepts, storytelling, naming, scripts, and art direction. Use whenever the user asks to create, concept, or improve creative work for Midjourney, Flux, Ideogram, Imagen, GPT Image, Seedance, Veo, Runway, Kling, or any generative model; write campaign content; develop brand or editorial concepts; or says \"make it cinematic\", \"scroll-stopping\", \"this feels flat\", \"creative direction\", or \"concept this\". Enforces intent-before-aesthetics, single-change iteration, specificity over adjectives, and honest craft critique instead of flattery.",
+      "version": null,
+      "license": "MIT",
+      "holder": "2026 Chiranjeet Banerjee (Blisse Code)",
+      "source": null,
+      "files": 2,
+      "bytes": 5942,
+      "hash": "9d816c42b074f37f",
       "dotfiles": {}
     },
     {
@@ -140,111 +177,68 @@
       }
     },
     {
-      "name": "leadership-storytelling",
+      "name": "project-storytelling",
       "layer": "voice",
-      "description": "Craft and rehearse the stories leaders tell, for career moments (interview story bank, \"tell me about yourself\", behavioral answers, portfolio panel talk tracks, career walking deck, 30-60-90 day plan, LinkedIn leadership POV posts) and for the job itself (vision story for a team, pitching design investment to executives, change or transformation narrative, delivering bad news, handling resistance). Use whenever the user is preparing for a leadership interview or panel, asks \"how do I tell this story\", wants STAR/CAR answers, a signature story, an elevator pitch, a keynote or all-hands narrative, a stakeholder pitch, or says their story \"sounds flat\", \"rambles\", or \"doesn't land\". Built on Ganz, Simmons, Denning, Duarte, Minto, and the Heath brothers. Strong fit for design and UX leaders; works for any leader. Never invents events or results.",
+      "description": "Shape the stories a project runs on, from the real evidence of the work. Use for a kickoff or vision story for the team, a design review or readout that needs a decision, a pitch for budget, scope or headcount to executives or a client, a status update that carries bad news, a change or rollout narrative, handling resistance in the room, critique norms, recognition, and the closing story of a project. Use whenever someone asks \"how do I tell this to the client\", \"how do I get the sponsor to agree\", \"how do I break this delay\", or says an update \"sounds flat\", \"rambles\" or \"doesn't land\". Built on Ganz, Simmons, Denning, Duarte, Minto, Kindra Hall and the Heath brothers. Never invents events, quotes or results.",
       "version": null,
       "license": "MIT",
-      "holder": "2026 Blisse Code",
-      "source": {
-        "repo": "blisse-code/leadership-career-skills",
-        "path": "plugins/leadership-career-skills/skills/leadership-storytelling",
-        "ref": "main",
-        "commit": "4b6ff8f24715dce3811d4299b3630af56e512f8a"
-      },
-      "files": 8,
-      "bytes": 39253,
-      "hash": "45424c4a264ba702",
+      "holder": "2026 Chiranjeet Banerjee (Blisse Code)",
+      "source": null,
+      "files": 5,
+      "bytes": 18347,
+      "hash": "d31d971df1d8ef8b",
       "dotfiles": {}
     },
     {
-      "name": "bespoke-cover-letter",
+      "name": "headline-craft",
       "layer": "voice",
-      "description": "Write a bespoke cover letter for a specific job posting, synthesizing 8 writing and positioning skills against the user's profile, resume, and case studies. Trigger on requests to write a cover letter, application letter, motivation letter, letter of interest, or job application, including Lead, Principal, Manager, Director, Head, VP, and executive design or UX leadership roles, where it proves mandate, business impact, and leadership leverage instead of listing duties. Also trigger when a job URL is paired with any writing request. Output as .docx.",
+      "description": "Write headlines, taglines, hook lines, subject lines, and opening lines that sound like an interesting human said them, not a brand or algorithm. Use this skill whenever the user asks to write a headline, tagline, hook, caption opener, subject line, social media hook, ad copy line, or any short-form attention line. Also trigger when the user says \"write me a hook,\" \"this headline sucks,\" \"make this punchier,\" \"needs a better opening,\" \"rewrite this title,\" \"caption hook,\" \"email subject line,\" or any request to make a short piece of text more compelling, memorable, or human-sounding. Trigger for LinkedIn post openers, Instagram caption hooks, newsletter subject lines, presentation titles, blog post headlines, ad headlines, and landing page hero copy. If the user is working on any content and the opening line or title feels flat, use this skill.",
       "version": null,
       "license": "MIT",
-      "holder": "2026 Blisse Code",
-      "source": {
-        "repo": "blisse-code/leadership-career-skills",
-        "path": "plugins/leadership-career-skills/skills/bespoke-cover-letter",
-        "ref": "main",
-        "commit": "4b6ff8f24715dce3811d4299b3630af56e512f8a"
-      },
+      "holder": "2026 Chiranjeet Banerjee (Blisse Code)",
+      "source": null,
       "files": 2,
-      "bytes": 17918,
-      "hash": "337f93123f637ae1",
+      "bytes": 9442,
+      "hash": "9c9cb8a5f3fd18fb",
       "dotfiles": {}
     },
     {
-      "name": "leadership-resume-architect",
-      "layer": "proof",
-      "description": "Build or rewrite a leadership-level resume or CV (Lead, Principal, Staff, Manager, Director, Head, VP, or Chief of UX, Design, Experience, Product Design, or any leadership role) that proves scope, people leadership, business impact, and judgment instead of listing duties. Use whenever the user asks to write, rebuild, tailor, audit, or critique a resume or CV for a senior, lead, principal, manager, director, head, VP, or executive role, wants a master resume, wants to move from IC to leadership, says \"make my resume look senior\", or pastes a leadership job description with their background. Also use for LinkedIn About/Experience rewrites that must match a leadership resume. Enforces no invented metrics, ATS-safe format, country conventions, and outputs .docx plus an evidence log.",
+      "name": "writing-standard",
+      "layer": "voice",
+      "description": "Enforce a senior-practitioner bar for writing quality on any prose output. Use this skill whenever writing, rewriting, editing, or polishing any text deliverable including essays, articles, posts, newsletters, emails, proposals, documentation, reports, release notes, scripts, or captions. Also trigger when the user says \"write\", \"draft\", \"rewrite\", \"tighten\", \"make this better\", \"sounds like AI\", \"too polished\", or shares any draft for improvement. Applies a pre-flight intent check, a mid-draft quality gate, and a post-draft audit against AI-marker vocabulary, rhythm monotony, hedging, and structural bloat. If any text longer than two sentences is being produced for a human reader, run this skill.",
       "version": null,
       "license": "MIT",
-      "holder": "2026 Blisse Code",
-      "source": {
-        "repo": "blisse-code/leadership-career-skills",
-        "path": "plugins/leadership-career-skills/skills/leadership-resume-architect",
-        "ref": "main",
-        "commit": "4b6ff8f24715dce3811d4299b3630af56e512f8a"
-      },
-      "files": 10,
-      "bytes": 60713,
-      "hash": "757f1876d8fde78a",
+      "holder": "2026 Chiranjeet Banerjee (Blisse Code)",
+      "source": null,
+      "files": 2,
+      "bytes": 6034,
+      "hash": "5df116bc24f13824",
       "dotfiles": {}
     },
     {
-      "name": "tailored-resume-generator",
-      "layer": "proof",
-      "description": "Analyzes a job description and tailors the user's resume or CV to it, maximizing ATS match and human-scan impact without inventing experience or metrics. Use whenever the user pastes or links a job posting and wants their resume customized, asks to \"tailor\", \"optimize\", \"match\", or \"ATS-proof\" a resume, wants multiple versions for different roles, is changing careers, or asks why their resume isn't getting callbacks. For Lead, Principal, Manager, Director, Head, VP, or executive targets, hand off to leadership-resume-architect if installed (it carries the leadership-specific rules); this skill covers everything else and the tailoring mechanics.",
+      "name": "research-standard",
+      "layer": "think",
+      "description": "Enforce a senior-practitioner bar for analytical rigor on any research, analysis, or insight-gathering task. Use whenever the user asks for research, market analysis, competitive analysis or teardown, trend reports, user research synthesis, data interpretation, benchmarking, feasibility assessment, literature review, \"what does the evidence say\", \"find out\", \"analyze\", \"compare\", \"is this true\", \"synthesize\", or any task where conclusions will inform a decision. Enforces source-quality hierarchy, claim-evidence traceability, explicit confidence labeling, devil's-advocate stress testing, and separation of observation from interpretation from recommendation. If the output will be used to decide anything, run this skill.",
       "version": null,
       "license": "MIT",
-      "holder": "2026 Blisse Code",
-      "source": {
-        "repo": "blisse-code/leadership-career-skills",
-        "path": "plugins/leadership-career-skills/skills/tailored-resume-generator",
-        "ref": "main",
-        "commit": "4b6ff8f24715dce3811d4299b3630af56e512f8a"
-      },
-      "files": 4,
-      "bytes": 22478,
-      "hash": "e2cd1e3a4fee3be3",
+      "holder": "2026 Chiranjeet Banerjee (Blisse Code)",
+      "source": null,
+      "files": 2,
+      "bytes": 6159,
+      "hash": "2585597f0d36911b",
       "dotfiles": {}
     },
     {
-      "name": "ux-leadership-case-study",
-      "layer": "proof",
-      "description": "Write UX and design leadership case studies that prove how the user led (decisions, trade-offs, alignment, team and org building, business impact) rather than what screens they made. Use whenever the user wants a case study, portfolio project write-up, leadership proof file, decision map, or portfolio presentation for a Lead, Principal, Staff, Manager, Director, Head, VP, or CDO design/UX/experience role, or says \"show my leadership\", \"turn this project into a case study\", \"I led this but it reads like IC work\", \"make this case study senior\", or wants to present work to an interview panel of executives. Also use for agency/client work, design system, transformation, team-building, DesignOps, and AI-adoption stories. Outputs long-form case study, 30-second skim, deck outline, and evidence table; never invents metrics.",
+      "name": "design-standard",
+      "layer": "think",
+      "description": "Enforce a senior-practitioner bar for design judgment on any UX, UI, product design, or design-strategy task. Use whenever the user asks to design a screen, flow, component, design system, information architecture, wireframe, prototype, landing page, or app; critique or review a design; write a design rationale, proposal, or handoff spec; or make prioritization and design-direction decisions. Trigger on \"design\", \"UX\", \"UI\", \"flow\", \"IA\", \"wireframe\", \"mockup\", \"prototype\", \"critique\", \"heuristics\", \"design system\", \"redesign\", or any Figma-related task. Enforces mental-model-first sequencing (model, then IA, then flows, then screens), evidence-backed rationale, and a tokens-to-components-to-patterns systems mindset.",
       "version": null,
       "license": "MIT",
-      "holder": "2026 Blisse Code",
-      "source": {
-        "repo": "blisse-code/leadership-career-skills",
-        "path": "plugins/leadership-career-skills/skills/ux-leadership-case-study",
-        "ref": "main",
-        "commit": "4b6ff8f24715dce3811d4299b3630af56e512f8a"
-      },
-      "files": 8,
-      "bytes": 41634,
-      "hash": "b50342d15b58c111",
-      "dotfiles": {}
-    },
-    {
-      "name": "principal-head-experience-ai-portfolio-architect",
-      "layer": "proof",
-      "description": "Build portfolios for Principal Designer, Head of Experience Design, and Senior AI Consultant roles at frontier AI companies. Use when user asks to build a portfolio, write case studies, position as Principal Designer, Head of Experience Design, design leadership portfolio, AI governance case study, agentic AI workflow portfolio, AI integration for revenue, analytics-led design outcomes, skeptical portfolio review, leadership proof file, decision maps, portfolio panel presentation, or \"make this impossible to shoot down\". Enforces evidence, clarity, and judgment. Rejects generic hero narratives. Shows constraints, politics, tradeoffs, failures, and reversals.",
-      "version": null,
-      "license": "MIT",
-      "holder": "2026 Blisse Code",
-      "source": {
-        "repo": "blisse-code/leadership-career-skills",
-        "path": "plugins/leadership-career-skills/skills/principal-head-experience-ai-portfolio-architect",
-        "ref": "main",
-        "commit": "4b6ff8f24715dce3811d4299b3630af56e512f8a"
-      },
-      "files": 17,
-      "bytes": 147281,
-      "hash": "a84527dbce65718e",
+      "holder": "2026 Chiranjeet Banerjee (Blisse Code)",
+      "source": null,
+      "files": 2,
+      "bytes": 6150,
+      "hash": "1e901b678e77b8cc",
       "dotfiles": {}
     },
     {
@@ -266,6 +260,19 @@
       "dotfiles": {
         ".gitignore": "node_modules/\n.DS_Store\n"
       }
+    },
+    {
+      "name": "coding-standard",
+      "layer": "judgement",
+      "description": "Enforce a senior-practitioner bar for engineering discipline on any coding task. Use whenever writing, reviewing, debugging, refactoring, or deploying code of any kind including React, Vite, Three.js, Node, Python, API routes, Vercel edge functions, n8n code nodes, scripts, or prototypes. Trigger on \"build\", \"code\", \"fix\", \"debug\", \"deploy\", \"refactor\", \"component\", \"function\", \"API\", \"error\", \"it's not working\", or any request that will produce more than ten lines of code. Enforces plan-before-code, security-by-default, verification-before-claiming-done, and honest reporting of what was and was not tested. Especially important when the person cannot review the code themselves.",
+      "version": null,
+      "license": "MIT",
+      "holder": "2026 Chiranjeet Banerjee (Blisse Code)",
+      "source": null,
+      "files": 2,
+      "bytes": 5962,
+      "hash": "c9c4da518ae31736",
+      "dotfiles": {}
     },
     {
       "name": "harness-atelier",

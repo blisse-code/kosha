@@ -4,6 +4,16 @@ Kosha follows [semantic versioning](https://semver.org). A skill updated upstrea
 
 ## Unreleased
 
+Kosha now holds only skills used while running a project. This is a breaking change: some skills from 1.x are no longer included. If you installed them with kosha, `kosha status` lists them as "no longer in kosha" and `kosha remove <name>` removes them; nothing is deleted without that command.
+
+- New: `motion-design`, a complete motion skill for web and native apps, with a read-only checker (`scripts/motion-audit.mjs`, 17 rules) and its own tests.
+- New: `project-storytelling`, for kickoffs, readouts, sponsor pitches, bad news and project closes.
+- New: `design-standard`, `research-standard`, `coding-standard`, `writing-standard`, `creative-standard`, `cinematic-image-craft`, `emotional-prompt-craft` and `headline-craft`.
+- The third layer is now Think (research and design reasoning).
+- The README diagrams redraw from the new catalogue; their motion plays once and stays under five seconds.
+- Releases publish through npm trusted publishing, with no stored token.
+- Added a security policy, a code of conduct, issue forms and a pull request checklist.
+
 ## 1.0.0 (2026-11-28)
 
 - First release: 12 skills in five layers, gathered from seven repos and pinned to their commits.

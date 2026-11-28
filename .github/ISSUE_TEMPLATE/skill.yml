@@ -1,0 +1,18 @@
+name: Improve a skill
+description: A rule that is wrong, missing or unclear in one of the skills
+labels: [skill]
+body:
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Skill
+      options: [motion-design, presentation-design, geometric-logo-blueprint, cinematic-image-craft, emotional-prompt-craft, creative-standard, bespoke, project-storytelling, headline-craft, writing-standard, research-standard, design-standard, slop-guard, coding-standard, harness-atelier, other]
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change, and the evidence for it
+      description: A source, a screenshot, or a before and after of what the agent produced.
+    validations:
+      required: true

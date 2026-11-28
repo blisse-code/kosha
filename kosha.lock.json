@@ -6,12 +6,6 @@
       "ref": "main",
       "commit": "92edcd70b121d13d52fbf6ed2cc1b813205e86ed"
     },
-    "bespoke-cover-letter": {
-      "repo": "blisse-code/leadership-career-skills",
-      "path": "plugins/leadership-career-skills/skills/bespoke-cover-letter",
-      "ref": "main",
-      "commit": "4b6ff8f24715dce3811d4299b3630af56e512f8a"
-    },
     "geometric-logo-blueprint": {
       "repo": "blisse-code/geometric-logo-blueprint",
       "path": "geometric-logo-blueprint",
@@ -24,53 +18,17 @@
       "ref": "main",
       "commit": "910a5fa71bae75498976ad849bd33ca73fbcb886"
     },
-    "leadership-resume-architect": {
-      "repo": "blisse-code/leadership-career-skills",
-      "path": "plugins/leadership-career-skills/skills/leadership-resume-architect",
-      "ref": "main",
-      "commit": "4b6ff8f24715dce3811d4299b3630af56e512f8a"
-    },
-    "leadership-storytelling": {
-      "repo": "blisse-code/leadership-career-skills",
-      "path": "plugins/leadership-career-skills/skills/leadership-storytelling",
-      "ref": "main",
-      "commit": "4b6ff8f24715dce3811d4299b3630af56e512f8a"
-    },
-    "linkedin-cover-copartner": {
-      "repo": "blisse-code/awesome-linkedin-cover-design-skill",
-      "path": "linkedin-cover-copartner",
-      "ref": "main",
-      "commit": "569ca2f7b7dcc4a5059ab6d0190e1720c3c3d2cb"
-    },
     "presentation-design": {
       "repo": "blisse-code/presentation-design-skill",
       "path": "skill",
       "ref": "main",
       "commit": "53224b199cbe14ea179fd8a4f1f87c73f5f81f90"
     },
-    "principal-head-experience-ai-portfolio-architect": {
-      "repo": "blisse-code/leadership-career-skills",
-      "path": "plugins/leadership-career-skills/skills/principal-head-experience-ai-portfolio-architect",
-      "ref": "main",
-      "commit": "4b6ff8f24715dce3811d4299b3630af56e512f8a"
-    },
     "slop-guard": {
       "repo": "blisse-code/slop-guard",
       "path": ".",
       "ref": "main",
       "commit": "6c7fd426e59275bd71aa18027b5455f23909ccfb"
-    },
-    "tailored-resume-generator": {
-      "repo": "blisse-code/leadership-career-skills",
-      "path": "plugins/leadership-career-skills/skills/tailored-resume-generator",
-      "ref": "main",
-      "commit": "4b6ff8f24715dce3811d4299b3630af56e512f8a"
-    },
-    "ux-leadership-case-study": {
-      "repo": "blisse-code/leadership-career-skills",
-      "path": "plugins/leadership-career-skills/skills/ux-leadership-case-study",
-      "ref": "main",
-      "commit": "4b6ff8f24715dce3811d4299b3630af56e512f8a"
     }
   }
 }
