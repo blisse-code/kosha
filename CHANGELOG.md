@@ -4,6 +4,8 @@ Kosha follows [semantic versioning](https://semver.org). A skill updated upstrea
 
 ## Unreleased
 
+## 2.0.0 (2026-11-28)
+
 Kosha now holds only skills used while running a project. This is a breaking change: some skills from 1.x are no longer included. If you installed them with kosha, `kosha status` lists them as "no longer in kosha" and `kosha remove <name>` removes them; nothing is deleted without that command.
 
 - New: `motion-design`, a complete motion skill for web and native apps, with a read-only checker (`scripts/motion-audit.mjs`, 17 rules) and its own tests.
