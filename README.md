@@ -218,7 +218,7 @@ npm version minor          # checks, rebuilds, dates the changelog, commits and 
 git push --follow-tags
 ```
 
-The release workflow checks that the tag matches `package.json`, runs everything CI runs, creates the GitHub release from that changelog section and publishes to npm with provenance.
+The release workflow checks that the tag matches `package.json`, runs everything CI runs, creates the GitHub release from that changelog section and publishes to npm through npm's trusted publishing, so no token is stored anywhere and every version carries a provenance record of the build that made it.
 
 Every Monday the sync workflow copies each upstream skill again. When one has changed, it rebuilds and opens a pull request, so an update upstream reaches kosha after one review.
 

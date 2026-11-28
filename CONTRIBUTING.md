@@ -48,7 +48,7 @@ Check them in a browser at their finished state and while they move, in both lig
 
 ## Release
 
-See [Releases and versions](README.md#releases-and-versions). In short: write the notes under `## Unreleased`, run `npm version patch|minor|major`, then `git push --follow-tags`. The release workflow does the rest. It needs an `NPM_TOKEN` secret with publish rights to `kosha-skills`; without it, the GitHub release is still made and npm publish is skipped with a warning.
+See [Releases and versions](README.md#releases-and-versions). In short: write the notes under `## Unreleased`, run `npm version patch|minor|major`, then `git push --follow-tags`. The release workflow does the rest. It publishes through npm trusted publishing: the `kosha-skills` package on npm trusts `release.yml` in this repo, so no token is stored. A fork or a renamed workflow cannot publish.
 
 ## Errors
 

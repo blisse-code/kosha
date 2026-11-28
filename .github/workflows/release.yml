@@ -38,19 +38,16 @@ jobs:
           else
             gh release create "$GITHUB_REF_NAME" --title "Kosha $GITHUB_REF_NAME" --notes-file notes.md --verify-tag
           fi
-      - name: Publish to npm
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+      - name: npm that supports trusted publishing (11.5.1 or later)
+        run: npm install -g npm@^11.5.1
+      - name: Publish to npm through trusted publishing
         run: |
           version="$(node -p "require('./package.json').version")"
           if npm view "kosha-skills@$version" version >/dev/null 2>&1; then
             echo "kosha-skills@$version is already on npm."
-          elif [ -z "$NODE_AUTH_TOKEN" ]; then
-            echo "::error::NPM_TOKEN is not set, so kosha-skills@$version was not published. Add it under Settings, Secrets and variables, Actions, then re-run this job."
-            exit 1
           else
             case "$version" in
-              *-*) npm publish --provenance --access public --tag next ;;
-              *) npm publish --provenance --access public ;;
+              *-*) npm publish --access public --tag next ;;
+              *) npm publish --access public ;;
             esac
           fi
