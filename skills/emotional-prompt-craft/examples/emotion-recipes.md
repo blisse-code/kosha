@@ -16,7 +16,7 @@ These are not templates to copy verbatim. They are calibration anchors. The actu
 - **Frame**: medium close-up to medium shot, slight low angle or eye-level, 85mm at f/2, locked-off.
 - **Light**: soft north window light or overcast daylight from one side, cool, falling off to shadow on the far side. Late afternoon often best.
 - **Color**: muted cool with one warm note. Avoid full desaturation, which reads as filtered. Use natural muting.
-- **Environment**: domestic interior, slightly disordered (mail not opened, dishes from one not two, item belonging to the lost person visible).
+- **Environment**: domestic interior, slightly disordered (letters left unopened, dishes from one not two, item belonging to the lost person visible).
 - **Anchor object**: something specifically theirs that the grieving person is keeping close.
 - **Off-screen**: the lost person (always).
 - **Time**: late October to early December, mid-morning or late afternoon. Late November is the most emotionally legible.

@@ -36,7 +36,7 @@ Residues to use:
 
 - **The half-done**: half-finished meal, half-packed suitcase, half-written letter, half-drunk wine.
 - **The not-yet**: phone face-down before the call back, coat still on, hand on doorknob.
-- **The just-after**: tissue in fist, opened mail, cleared dishes for one, smudged makeup.
+- **The just-after**: tissue in fist, an opened letter, cleared dishes for one, smudged makeup.
 - **The forgotten**: cigarette burned down with no draws taken, music still playing, light on in an empty room.
 - **The held**: a single object kept close (a child's drawing, a wedding ring, a worn book).
 
@@ -130,6 +130,6 @@ Story-binding questions answered privately:
 3. *What just happened in the last five minutes?* She finished eating. She did not turn the TV on.
 4. *What does she most fear someone seeing?* That she set the table for two out of habit.
 
-Story-bound prompt: "A woman in her late thirties in a small kitchen, late evening. The remains of a single dinner on the table. Across from her place setting, a second placemat, empty, still set. She is sitting with one hand on her wine glass, the other in her lap. She is looking at the empty placemat, not at the wine. The window behind her shows wet pavement and a streetlight. Three weeks of mail unopened on the counter behind her. The radio is off. Warm overhead light from a single fixture, no other lights on in the apartment."
+Story-bound prompt: "A woman in her late thirties in a small kitchen, late evening. The remains of a single dinner on the table. Across from her place setting, a second placemat, empty, still set. She is sitting with one hand on her wine glass, the other in her lap. She is looking at the empty placemat, not at the wine. The window behind her shows wet pavement and a streetlight. Three weeks of letters unopened on the counter behind her. The radio is off. Warm overhead light from a single fixture, no other lights on in the apartment."
 
 The four story answers each became a visible residue. The viewer constructs the story.

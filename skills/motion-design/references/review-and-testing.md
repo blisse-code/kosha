@@ -81,6 +81,6 @@ Split it in two, and never merge them:
 
 **Checked here:** each item with its verdict and the evidence (audit output, frame strip, trace, file and line).
 
-**Still to verify:** each item that needs a person or a device, with the exact step and the pass condition. For example: "Open the sheet on a mid-range Android phone with CPU throttling off; pass if no frame in the drag exceeds 16.7 ms in the trace."
+**Still to verify:** each item that needs a person or a device, with the exact step and the condition it must meet. For example: "Open the sheet on a mid-range Android phone with CPU throttling off: it succeeds when no frame in the drag exceeds 16.7 ms in the trace."
 
 An item that was not checked is listed as not checked. If a promised motion cannot be made to work properly, ship the static version and say so.

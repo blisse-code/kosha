@@ -139,7 +139,7 @@ function plugin(cat) {
   const p = readJSON(path.join(ROOT, 'package.json'));
   const desc = `${cat.skills.length} agent skills for running real design projects with AI, in ${cat.layers.length} layers: ${cat.layers.map((l) => l.id).join(', ')}.`;
   return {
-    plugin: { name: 'kosha', displayName: 'Kosha', version: p.version, description: desc, author: { name: 'Chiranjeet Banerjee', url: 'https://github.com/blisse-code' }, homepage: 'https://github.com/blisse-code/kosha', repository: 'https://github.com/blisse-code/kosha', documentationUrl: 'https://github.com/blisse-code/kosha#readme', supportUrl: 'https://github.com/blisse-code/kosha/issues', privacyPolicyUrl: 'https://github.com/blisse-code/kosha/blob/main/PRIVACY.md', license: 'MIT', keywords: p.keywords },
+    plugin: { name: 'kosha', displayName: 'Kosha', version: p.version, description: desc, author: { name: 'Chiranjeet Banerjee', url: 'https://github.com/blisse-code' }, homepage: 'https://github.com/blisse-code/kosha', repository: 'https://github.com/blisse-code/kosha', supportUrl: 'https://github.com/blisse-code/kosha/issues', privacyPolicyUrl: 'https://github.com/blisse-code/kosha/blob/main/PRIVACY.md', license: 'MIT', keywords: p.keywords },
     market: { name: 'kosha', description: desc, owner: { name: 'Blisse Code', url: 'https://github.com/blisse-code' }, plugins: [{ name: 'kosha', source: './', description: desc }] },
   };
 }
