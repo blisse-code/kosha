@@ -12,7 +12,7 @@ const OUT = path.resolve(process.argv[2] || path.join(ROOT, 'dist', 'directory')
 const ALLOWED = new Set(['.md', '.txt', '.json', '.yaml', '.yml', '.png', '.jpg', '.jpeg', '.gif', '.webp']);
 const BARE = new Set(['LICENSE', 'NOTICE']);
 // A 2 MB JSON file was refused as uninspectable; a 0.73 MB one passed. Stay under 1 MB.
-const MAX_BYTES = 1_000_000;
+const MAX_BYTES = 110_000;
 // Files of 10,944 lines were refused too (10,673 passed). Keep well under that.
 const MAX_LINES = 5_000;
 const BANNED_NAMES = /^(claude\.md|claude\.local\.md|agents\.md|package\.json|package-lock\.json|pnpm-workspace\.yaml|requirements\.txt|yarn\.lock|\.kosha\.json)$/i;
@@ -89,7 +89,7 @@ if (fs.existsSync(stylesSrc)) {
 // The validator also gave up on the 284 KB indian-roots atlas page, so each family page over ATLAS_PART bytes
 // ships as parts (<family>-1.md, <family>-2.md, …) split between style entries, and every link is pointed at the
 // part that holds its anchor. The build checks that the parts hold every line of the original page.
-const ATLAS_PART = 100_000;
+const ATLAS_PART = 90_000;
 const atlasDir = path.join(OUT, 'skills', 'design-styles', 'references', 'atlas');
 if (fs.existsSync(atlasDir)) {
   const where = {}; // "family.md#anchor" or "family.md" -> part file
@@ -140,6 +140,63 @@ if (fs.existsSync(atlasDir)) {
     })(path.join(OUT, 'skills', 'design-styles'));
     if (missing.length) { console.error(`error KOSHA_E_DIRECTORY: ${missing.length} broken atlas link(s):\n  ${[...new Set(missing)].slice(0, 10).join('\n  ')}`); process.exit(1); }
   }
+}
+
+// The validator then gave up on typefaces.json (0.73 MB), which had passed before: it seems to give up on whichever
+// large file it meets, so the type library ships as parts by name range (data/typefaces/a-c.json, …), each under
+// PART_BYTES, in the original order. The build checks that the parts rebuild the original exactly.
+const PART_BYTES = 90_000;
+const typeSrc = path.join(OUT, 'skills', 'type-pairing', 'data', 'typefaces.json');
+if (fs.existsSync(typeSrc)) {
+  const faces = readJSON(typeSrc);
+  const dir = path.join(OUT, 'skills', 'type-pairing', 'data', 'typefaces');
+  fs.mkdirSync(dir, { recursive: true });
+  const line = (f) => ' ' + JSON.stringify(f);
+  const chunks = [];
+  for (const f of faces) {
+    const last = chunks[chunks.length - 1];
+    if (last && last.bytes + Buffer.byteLength(line(f)) + 2 <= PART_BYTES) { last.items.push(f); last.bytes += Buffer.byteLength(line(f)) + 2; } else chunks.push({ items: [f], bytes: Buffer.byteLength(line(f)) + 4 });
+  }
+  const initial = (f) => ((f.family || f.name || '').trim()[0] || '_').toLowerCase().replace(/[^a-z0-9]/, '_');
+  const names = [];
+  for (const c of chunks) {
+    let n = `${initial(c.items[0])}-${initial(c.items[c.items.length - 1])}`;
+    for (let i = 2; names.includes(n); i++) n = `${n.replace(/-\d+$/, '')}-${i}`;
+    names.push(n);
+    fs.writeFileSync(path.join(dir, `${n}.json`), '[\n' + c.items.map(line).join(',\n') + '\n]\n');
+  }
+  const rebuilt = names.flatMap((n) => readJSON(path.join(dir, `${n}.json`)));
+  if (JSON.stringify(rebuilt) !== JSON.stringify(faces)) { console.error('error KOSHA_E_DIRECTORY: the typeface parts do not rebuild data/typefaces.json exactly'); process.exit(1); }
+  fs.rmSync(typeSrc);
+  fs.writeFileSync(path.join(dir, 'README.md'), `# Typeface library\n\nIn this edition the ${faces.length} families are split into ${names.length} files by family name, in alphabetical order, so each file stays small enough to inspect: ${names.map((n) => `\`${n}.json\``).join(', ')}. Each file is a list of typeface records in the same shape as the full edition's single \`data/typefaces.json\`; read in this order they are exactly that file.\n`);
+  (function rewrite(d) {
+    for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+      const p = path.join(d, e.name);
+      if (e.isDirectory()) { rewrite(p); continue; }
+      if (!/\.md$/.test(e.name) || p.startsWith(dir)) continue;
+      const t = fs.readFileSync(p, 'utf8');
+      const n = t.replace(/data\/typefaces\.json/g, 'data/typefaces/ (one file per name range, see its README.md)');
+      if (n !== t) fs.writeFileSync(p, n);
+    }
+  })(path.join(OUT, 'skills'));
+}
+
+// slop-guard's RULES.md (136 KB) becomes a short index plus one page per context, split at its "## " headings.
+const rulesMd = path.join(OUT, 'skills', 'slop-guard', 'RULES.md');
+if (fs.existsSync(rulesMd) && Buffer.byteLength(fs.readFileSync(rulesMd, 'utf8')) > PART_BYTES) {
+  const t = fs.readFileSync(rulesMd, 'utf8');
+  const first = t.indexOf('\n## ');
+  const head = t.slice(0, first + 1);
+  const sections = t.slice(first + 1).split(/(?=^## )/m);
+  const links = [];
+  for (const s of sections) {
+    const ctx = s.match(/^## ([a-z]+)/)[1];
+    fs.writeFileSync(path.join(OUT, 'skills', 'slop-guard', `RULES-${ctx}.md`), `${head.split('\n')[0]}\n\n[Back to the index](RULES.md).\n\n${s}`);
+    links.push(`- [${s.split('\n')[0].replace(/^## /, '')}](RULES-${ctx}.md)`);
+  }
+  const back = sections.map((s) => fs.readFileSync(path.join(OUT, 'skills', 'slop-guard', `RULES-${s.match(/^## ([a-z]+)/)[1]}.md`), 'utf8').split('[Back to the index](RULES.md).\n\n')[1]).join('');
+  if (head + back !== t) { console.error('error KOSHA_E_DIRECTORY: the RULES.md pages do not hold the whole file'); process.exit(1); }
+  fs.writeFileSync(rulesMd, `${head}\nIn this edition the rules are on one page per context:\n\n${links.join('\n')}\n`);
 }
 
 // A skill that lost scripts says so, so the agent knows where the tool lives.
