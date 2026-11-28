@@ -228,7 +228,10 @@ export async function run(argv) {
   throw new WeaveError('WEAVE_E_ARG', `Unknown command "${cmd}".`, HELP);
 }
 
-if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
+// Run as a CLI only when this file is the entry point. Compare real paths: skills folders are often symlinks
+// (and macOS temp folders sit behind /var -> /private/var), so plain path comparison would silently skip the CLI.
+const isEntry = () => { try { return Boolean(process.argv[1]) && fs.realpathSync(process.argv[1]) === fs.realpathSync(fileURLToPath(import.meta.url)); } catch { return false; } };
+if (isEntry()) {
   run(process.argv.slice(2)).then((o) => process.stdout.write(o + '\n')).catch((err) => {
     // Every failure leaves with a stable code; an unexpected one is WEAVE_E_INTERNAL, never a raw stack trace.
     const e = typeof err?.code === 'string' && /_E_/.test(err.code) ? err : new WeaveError('WEAVE_E_INTERNAL', 'brand-weave failed unexpectedly.', `${err?.name || 'Error'}: ${err?.message || err}`);

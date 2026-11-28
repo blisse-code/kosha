@@ -695,7 +695,10 @@ export async function run(argv) {
   }
 }
 
-if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
+// Run as a CLI only when this file is the entry point. Compare real paths: skills folders are often symlinks
+// (and macOS temp folders sit behind /var -> /private/var), so plain path comparison would silently skip the CLI.
+const isEntry = () => { try { return Boolean(process.argv[1]) && fs.realpathSync(process.argv[1]) === fs.realpathSync(fileURLToPath(import.meta.url)); } catch { return false; } };
+if (isEntry()) {
   run(process.argv.slice(2)).then((out) => process.stdout.write(out + '\n')).catch((err) => {
     if (err.code && /_E_/.test(err.code)) {
       process.stderr.write(process.argv.includes('--json') ? JSON.stringify({ error: { code: err.code, message: err.message, detail: err.detail } }) + '\n' : `error ${err.code}: ${err.message}\n  ${err.detail || ''}\n`);

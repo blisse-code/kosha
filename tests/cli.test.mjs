@@ -277,3 +277,19 @@ test('a description continued on the next lines is read in full', () => {
   assert.equal(frontmatter('---\nname: a\ndescription:\n  first line\n  second line\n---\n').description, 'first line second line');
   assert.equal(frontmatter('---\nname: a\ndescription: starts here\n  and goes on\n---\n').description, 'starts here and goes on');
 });
+
+test('every skill CLI runs when reached through a symlinked folder', () => {
+  const linkRoot = fs.mkdtempSync(path.join(os.tmpdir(), 'kosha-link-'));
+  const link = path.join(linkRoot, 'skills');
+  fs.symlinkSync(path.join(ROOT, 'skills'), link);
+  for (const [script, args, expect] of [
+    ['color-palette/scripts/palette.mjs', ['check', '#000000', '#FFFFFF'], /21:1/],
+    ['design-system/scripts/ds.mjs', ['contexts'], /fintech/],
+    ['type-pairing/scripts/type-pair.mjs', ['scale', '--base', '16'], /16/],
+    ['design-styles/scripts/brand-weave.mjs', ['help'], /brand-weave/],
+    ['design-styles/scripts/brand-read.mjs', ['--help'], /brand-read/],
+  ]) {
+    const out = spawnSync(process.execPath, [path.join(link, script), ...args], { encoding: 'utf8' }).stdout;
+    assert.match(out, expect, `${script} printed nothing through a symlink`);
+  }
+});
