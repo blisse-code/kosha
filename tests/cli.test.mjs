@@ -181,7 +181,9 @@ test('errors carry a code, a description and a next step', () => {
   assert.match(run('nope').err, /Unknown command/);
   assert.match(run('add', '--layer', 'nope').err, /KOSHA_E_UNKNOWN_LAYER/);
   const json = run('info', 'nope', '--json');
-  assert.equal(JSON.parse(json.err).error.code, 'KOSHA_E_UNKNOWN_SKILL');
+  const line = json.err.split('\n').find((l) => l.startsWith('{"error"'));
+  assert.ok(line, `no JSON error line in stderr:\n${json.err}`);
+  assert.equal(JSON.parse(line).error.code, 'KOSHA_E_UNKNOWN_SKILL');
 });
 
 test('info prints the source commit and licence', () => {
