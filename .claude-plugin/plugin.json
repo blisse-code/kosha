@@ -1,0 +1,37 @@
+{
+  "name": "kosha",
+  "displayName": "Kosha",
+  "version": "2.2.1",
+  "description": "19 agent skills for running real design projects with AI, in 5 layers: make, voice, think, judgement, system.",
+  "author": {
+    "name": "Chiranjeet Banerjee",
+    "url": "https://github.com/blisse-code"
+  },
+  "homepage": "https://github.com/blisse-code/kosha",
+  "repository": "https://github.com/blisse-code/kosha",
+  "supportUrl": "https://github.com/blisse-code/kosha/issues",
+  "privacyPolicyUrl": "https://github.com/blisse-code/kosha/blob/main/PRIVACY.md",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "claude",
+    "anthropic",
+    "codex",
+    "skills",
+    "ai-agents",
+    "design",
+    "motion-design",
+    "animation",
+    "web-animation",
+    "view-transitions",
+    "reduced-motion",
+    "accessibility",
+    "design-system",
+    "ux",
+    "ai-design",
+    "prompt-engineering",
+    "slop"
+  ]
+}
