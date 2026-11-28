@@ -1,7 +1,7 @@
 {
   "name": "kosha-skills",
   "version": "2.1.1",
-  "description": "Kosha (कोश): agent skills for running real design projects with AI. Motion design, slides, logos, image direction, storytelling, research, design and code standards, quality gates and harness building, for Claude Code, Codex and any agent that reads SKILL.md.",
+  "description": "Kosha (\u0915\u094b\u0936): agent skills for running real design projects with AI. Motion design, slides, logos, image direction, storytelling, research, design and code standards, quality gates and harness building, for Claude Code, Codex and any agent that reads SKILL.md.",
   "type": "module",
   "bin": {
     "kosha": "bin/kosha.mjs",
@@ -26,7 +26,7 @@
     "build": "node scripts/build.mjs",
     "check": "node scripts/build.mjs --check",
     "fonts": "node scripts/fonts.mjs",
-    "test": "node --test tests/cli.test.mjs skills/motion-design/tests/motion-audit.test.mjs skills/design-styles/tests/style-graph.test.mjs",
+    "test": "node --test tests/cli.test.mjs skills/motion-design/tests/motion-audit.test.mjs skills/design-styles/tests/style-graph.test.mjs skills/design-styles/tests/brand.test.mjs skills/color-palette/tests/palette.test.mjs skills/type-pairing/tests/type-pair.test.mjs skills/design-system/tests/ds.test.mjs",
     "slop": "node skills/slop-guard/check-slop.mjs README.md CONTRIBUTING.md CHANGELOG.md --context doc --genre docs",
     "preversion": "npm run check && npm test",
     "version": "node scripts/build.mjs && node scripts/changelog.mjs && git add -A catalog.json README.md NOTICE .claude-plugin docs CHANGELOG.md",

@@ -129,9 +129,18 @@ const SYNONYMS = {
   food: ['restaurant', 'packaging', 'cafe', 'hospitality'], restaurant: ['food', 'hospitality', 'menu'], tea: ['packaging', 'craft', 'food'],
   government: ['public', 'civic', 'signage', 'wayfinding'], public: ['civic', 'government', 'signage', 'wayfinding'],
   launch: ['campaign', 'marketing', 'landing'], marketing: ['campaign', 'advertising', 'landing'], game: ['games', 'gaming', 'entertainment'],
+  // Demonyms point at the places the atlas records in origin.places.
+  mexican: ['mexico'], turkish: ['turkey', 'iznik', 'istanbul', 'ottoman'], japanese: ['japan', 'kyoto', 'tokyo', 'edo'],
+  chinese: ['china'], thai: ['thailand', 'bangkok', 'ayutthaya', 'rattanakosin', 'siam'], vietnamese: ['vietnam', 'hanoi'], ethiopian: ['ethiopia'],
+  brazilian: ['brazil'], persian: ['iran', 'persia'], korean: ['korea'], indonesian: ['indonesia', 'java', 'bali'],
+  javanese: ['java'], balinese: ['bali'], cambodian: ['cambodia', 'angkor'], khmer: ['cambodia', 'angkor'], moroccan: ['morocco'],
+  nigerian: ['nigeria'], ghanaian: ['ghana'], peruvian: ['peru'], scandinavian: ['denmark', 'sweden', 'norway', 'finland'],
+  italian: ['italy'], french: ['france', 'paris'], german: ['germany'], dutch: ['netherlands'], russian: ['russia'],
+  egyptian: ['egypt'], greek: ['greece'], mayan: ['maya'], aztec: ['mexico'],
   india: ['indian'], indian: ['india'], monsoon: ['india', 'indian', 'climate', 'tropical'], tropical: ['climate', 'monsoon'],
   architecture: ['architectural', 'building', 'buildings', 'spaces', 'exhibition'], exhibition: ['museum', 'gallery', 'spaces'],
 };
+const GENERIC = new Set(['brand', 'brands', 'branding', 'design', 'designs', 'product', 'products', 'using', 'work', 'with', 'for', 'new']);
 const expand = (ws) => new Set(ws.flatMap((w) => [w, ...(SYNONYMS[w] || [])]));
 
 export function suggest(g, { forText = '', mood = [], axes = {}, avoid = [], limit = 10 }) {
@@ -146,11 +155,13 @@ export function suggest(g, { forText = '', mood = [], axes = {}, avoid = [], lim
       const moodText = new Set(words([...(s.mood || []), s.summary, ...(s.principles || []), ...(s.best_for || [])].join(' ')).map(stem));
       const moodHit = moods.size ? [...moods].filter((m) => moodText.has(stem(m))).length / moods.size : 0;
       const axisFit = axisKeys.length ? 1 - Math.sqrt(axisKeys.reduce((sum, k) => sum + (s.axes[k] - axes[k]) ** 2, 0)) / Math.sqrt(axisKeys.length * 100) : 0.5;
-      const avoidHit = words((s.avoid_for || []).join(' ')).some((w) => want.has(w));
       // A brief that names a place or culture favours styles from there.
       const origin = new Set(words([...(s.origin?.places || []), s.family, s.name, ...(s.aka || [])].join(' ')));
+      // An avoid line counts only on a specific word: generic words (brand, design) and place names do not trigger it,
+      // so "a Thai spa brand" is not caught by "fast-food Thai cliches by non-Thai brands".
+      const avoidHit = words((s.avoid_for || []).join(' ')).some((w) => want.has(w) && !GENERIC.has(w) && !origin.has(w) && !SYNONYMS[w]);
       const placeHit = [...want].some((w) => w.length > 3 && origin.has(w));
-      const score = 100 * (0.45 * axisFit + 0.3 * moodHit + 0.25 * Math.min(1, purpose * 2)) + (placeHit ? 12 : 0) - (avoidHit ? 25 : 0);
+      const score = 100 * (0.45 * axisFit + 0.3 * moodHit + 0.25 * Math.min(1, purpose * 2)) + (placeHit ? 20 : 0) - (avoidHit ? 25 : 0);
       return { id: s.id, name: s.name, family: s.family, score: Math.round(Math.min(100, Math.max(0, score))), why: { axisFit: +axisFit.toFixed(2), mood: +moodHit.toFixed(2), purpose: +purpose.toFixed(2), placeHit, avoidHit } };
     })
     .sort((a, b) => b.score - a.score)

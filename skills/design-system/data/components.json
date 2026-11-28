@@ -1,0 +1,3833 @@
+[
+ {
+  "id": "button",
+  "name": "Button",
+  "category": "action",
+  "purpose": "Starts an action on the current page or in the current flow.",
+  "aka": [
+   "Button (most systems)",
+   "CTA"
+  ],
+  "anatomy": [
+   "container",
+   "label",
+   "optional leading icon",
+   "optional trailing icon",
+   "optional spinner"
+  ],
+  "variants": [
+   "primary (one per view)",
+   "secondary",
+   "tertiary or ghost",
+   "destructive",
+   "sizes sm, md, lg"
+  ],
+  "states": [
+   "rest",
+   "hover",
+   "focus-visible",
+   "active (pressed)",
+   "disabled",
+   "loading"
+  ],
+  "a11y": {
+   "pattern": "https://www.w3.org/WAI/ARIA/apg/patterns/button/",
+   "role": "button",
+   "keyboard": [
+    "Enter and Space activate"
+   ]
+  },
+  "content": [
+   "Label is a verb or verb phrase that says what happens: 'Save changes', not 'OK'",
+   "Sentence case",
+   "No full stop"
+  ],
+  "tokens": [
+   "color.accent-button",
+   "color.on-accent",
+   "radius.control",
+   "size.control-sm",
+   "size.control-md",
+   "size.control-lg",
+   "space.inset-control",
+   "focus.width",
+   "focus.offset",
+   "focus.color"
+  ],
+  "do": [
+   "One primary button per view or dialog",
+   "Keep the label visible while loading; add a spinner and aria-busy"
+  ],
+  "dont": [
+   "Using a button to navigate to another page (use a link)",
+   "Disabling a button without saying why nearby"
+  ],
+  "related": [
+   "icon-button",
+   "link",
+   "menu"
+  ]
+ },
+ {
+  "id": "icon-button",
+  "name": "Icon button",
+  "category": "action",
+  "purpose": "A compact action shown as an icon alone, for toolbars and dense rows.",
+  "aka": [
+   "IconButton",
+   "Action icon"
+  ],
+  "anatomy": [
+   "container",
+   "icon",
+   "tooltip with the name"
+  ],
+  "variants": [
+   "default",
+   "subtle",
+   "sizes sm, md, lg"
+  ],
+  "states": [
+   "rest",
+   "hover",
+   "focus-visible",
+   "active (pressed)",
+   "disabled"
+  ],
+  "a11y": {
+   "pattern": "https://www.w3.org/WAI/ARIA/apg/patterns/button/",
+   "role": "button",
+   "keyboard": [
+    "Enter and Space activate"
+   ]
+  },
+  "content": [
+   "Every icon button has an accessible name (aria-label) and a tooltip with the same words"
+  ],
+  "tokens": [
+   "size.control-sm",
+   "size.control-md",
+   "size.control-lg",
+   "radius.control",
+   "focus.width",
+   "focus.offset",
+   "focus.color"
+  ],
+  "do": [
+   "Use only icons people already recognise; otherwise add a text label"
+  ],
+  "dont": [
+   "A touch target under 24 by 24 CSS pixels (WCAG 2.5.8); aim for 44"
+  ],
+  "related": [
+   "button",
+   "tooltip",
+   "toolbar"
+  ]
+ },
+ {
+  "id": "link",
+  "name": "Link",
+  "category": "navigation",
+  "purpose": "Takes the reader to another page, a place on the page, or a resource.",
+  "aka": [
+   "Anchor",
+   "Text link"
+  ],
+  "anatomy": [
+   "text",
+   "underline",
+   "optional external-link icon"
+  ],
+  "variants": [
+   "inline",
+   "standalone",
+   "subtle (only where context makes it obvious)"
+  ],
+  "states": [
+   "rest",
+   "hover",
+   "focus-visible",
+   "visited (optional)"
+  ],
+  "a11y": {
+   "pattern": "https://www.w3.org/WAI/ARIA/apg/patterns/link/",
+   "role": "link",
+   "keyboard": [
+    "Enter follows the link"
+   ]
+  },
+  "content": [
+   "Link text says where it goes; never 'click here'",
+   "Say if it opens a file or a new tab"
+  ],
+  "tokens": [
+   "color.accent-ink",
+   "focus.width",
+   "focus.offset",
+   "focus.color"
+  ],
+  "do": [
+   "Underline inline links in body text, so they do not rely on colour alone (WCAG 1.4.1)"
+  ],
+  "dont": [
+   "Styling a link as a button when it navigates, or a button as a link when it acts"
+  ],
+  "related": [
+   "button",
+   "breadcrumbs"
+  ]
+ },
+ {
+  "id": "text-field",
+  "name": "Text field",
+  "category": "input",
+  "purpose": "Lets people enter a short line of text.",
+  "aka": [
+   "Input",
+   "TextInput",
+   "TextField"
+  ],
+  "anatomy": [
+   "label",
+   "input",
+   "hint text",
+   "error message",
+   "optional prefix or suffix (unit, icon)",
+   "optional character count"
+  ],
+  "variants": [
+   "default",
+   "with prefix or suffix",
+   "password with show/hide",
+   "sizes"
+  ],
+  "states": [
+   "empty",
+   "filled",
+   "focus",
+   "error with message",
+   "disabled",
+   "read-only"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "textbox",
+   "keyboard": [
+    "Standard text editing; Tab moves focus"
+   ]
+  },
+  "content": [
+   "A visible label above the field, never a placeholder alone",
+   "Hint says the format before people type",
+   "Error says what is wrong and how to fix it: 'Enter a date like 27 3 2026'"
+  ],
+  "tokens": [
+   "color.surface",
+   "color.muted",
+   "color.ink",
+   "color.danger",
+   "radius.control",
+   "size.control-sm",
+   "size.control-md",
+   "size.control-lg",
+   "focus.width",
+   "focus.offset",
+   "focus.color"
+  ],
+  "do": [
+   "Use the right input type and autocomplete attribute",
+   "Tie hint and error text to the input with aria-describedby"
+  ],
+  "dont": [
+   "Placeholder as the only label",
+   "Validating while people are still typing the first time"
+  ],
+  "related": [
+   "textarea",
+   "select",
+   "combobox",
+   "error-summary"
+  ]
+ },
+ {
+  "id": "textarea",
+  "name": "Text area",
+  "category": "input",
+  "purpose": "Lets people enter longer text over several lines.",
+  "aka": [
+   "Multiline text field"
+  ],
+  "anatomy": [
+   "label",
+   "textarea",
+   "hint",
+   "error",
+   "optional character count"
+  ],
+  "variants": [
+   "fixed height",
+   "auto-grow"
+  ],
+  "states": [
+   "empty",
+   "filled",
+   "focus",
+   "error with message",
+   "disabled",
+   "read-only"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "textbox (aria-multiline)",
+   "keyboard": [
+    "Standard editing; Tab leaves the field"
+   ]
+  },
+  "content": [
+   "Say how much is expected, in words or characters"
+  ],
+  "tokens": [
+   "color.surface",
+   "color.line",
+   "color.ink",
+   "radius.control"
+  ],
+  "do": [
+   "Pair with character-count when there is a limit"
+  ],
+  "dont": [
+   "Hiding the limit until people pass it"
+  ],
+  "related": [
+   "text-field",
+   "character-count"
+  ]
+ },
+ {
+  "id": "select",
+  "name": "Select",
+  "category": "input",
+  "purpose": "Chooses one option from a short list.",
+  "aka": [
+   "Dropdown",
+   "Picker",
+   "native select"
+  ],
+  "anatomy": [
+   "label",
+   "trigger showing the value",
+   "chevron",
+   "list of options",
+   "hint",
+   "error"
+  ],
+  "variants": [
+   "native (preferred on mobile)",
+   "custom listbox"
+  ],
+  "states": [
+   "empty",
+   "filled",
+   "focus",
+   "error with message",
+   "disabled",
+   "read-only",
+   "open"
+  ],
+  "a11y": {
+   "pattern": "https://www.w3.org/WAI/ARIA/apg/patterns/combobox/",
+   "role": "combobox (select-only) with a listbox popup, or the native select element",
+   "keyboard": [
+    "Space or Enter opens; arrows move; type-ahead; Esc closes"
+   ]
+  },
+  "content": [
+   "Options sorted in a meaningful order, not by internal id"
+  ],
+  "tokens": [
+   "color.surface",
+   "color.line",
+   "color.ink",
+   "radius.control",
+   "elevation.overlay"
+  ],
+  "do": [
+   "Use native select unless the list needs rich options",
+   "Seven or fewer options can be radio buttons instead"
+  ],
+  "dont": [
+   "Select for two options (use radio or switch)",
+   "Select for long searchable lists (use combobox)"
+  ],
+  "related": [
+   "combobox",
+   "radio-group",
+   "menu"
+  ]
+ },
+ {
+  "id": "combobox",
+  "name": "Combobox",
+  "category": "input",
+  "purpose": "Lets people type to filter a list and choose an option, or enter a free value.",
+  "aka": [
+   "Autocomplete",
+   "Typeahead",
+   "Searchable select"
+  ],
+  "anatomy": [
+   "label",
+   "input",
+   "toggle button",
+   "listbox popup",
+   "option",
+   "empty result message"
+  ],
+  "variants": [
+   "single",
+   "multiple with tags",
+   "free text allowed or not"
+  ],
+  "states": [
+   "empty",
+   "filled",
+   "focus",
+   "error with message",
+   "disabled",
+   "read-only",
+   "open",
+   "loading results"
+  ],
+  "a11y": {
+   "pattern": "https://www.w3.org/WAI/ARIA/apg/patterns/combobox/",
+   "role": "combobox",
+   "keyboard": [
+    "Down Arrow (or Alt+Down) opens the list; Up Arrow moves to the last option",
+    "Enter selects; Esc closes, then clears",
+    "Alt+Up closes the list and keeps the value"
+   ]
+  },
+  "content": [
+   "Show what to type and what happens with no match"
+  ],
+  "tokens": [
+   "color.surface",
+   "color.line",
+   "elevation.overlay",
+   "radius.control"
+  ],
+  "do": [
+   "Announce the number of results through a live region"
+  ],
+  "dont": [
+   "Moving focus into the list while people type"
+  ],
+  "related": [
+   "select",
+   "search",
+   "tag"
+  ]
+ },
+ {
+  "id": "checkbox",
+  "name": "Checkbox",
+  "category": "input",
+  "purpose": "Turns one option on or off, or chooses several from a list.",
+  "aka": [
+   "Check box"
+  ],
+  "anatomy": [
+   "box",
+   "check or dash mark",
+   "label",
+   "optional hint"
+  ],
+  "variants": [
+   "single",
+   "group with legend"
+  ],
+  "states": [
+   "unchecked",
+   "checked",
+   "indeterminate",
+   "focus-visible",
+   "disabled",
+   "error"
+  ],
+  "a11y": {
+   "pattern": "https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/",
+   "role": "checkbox",
+   "keyboard": [
+    "Space toggles"
+   ]
+  },
+  "content": [
+   "Label says what checking it means; avoid negatives"
+  ],
+  "tokens": [
+   "color.accent-ui",
+   "color.on-accent",
+   "color.line",
+   "radius.small",
+   "focus.width",
+   "focus.offset",
+   "focus.color"
+  ],
+  "do": [
+   "Group related checkboxes in a fieldset with a legend",
+   "Make the label part of the click target"
+  ],
+  "dont": [
+   "Using a checkbox for an action that takes effect immediately (use a switch)"
+  ],
+  "related": [
+   "switch",
+   "radio-group"
+  ]
+ },
+ {
+  "id": "radio-group",
+  "name": "Radio group",
+  "category": "input",
+  "purpose": "Chooses exactly one option from a small visible set.",
+  "aka": [
+   "Radio buttons",
+   "Choice list"
+  ],
+  "anatomy": [
+   "fieldset",
+   "legend",
+   "radio",
+   "label",
+   "optional hint per option"
+  ],
+  "variants": [
+   "vertical (default)",
+   "horizontal for two or three short options",
+   "card-style options"
+  ],
+  "states": [
+   "unselected",
+   "selected",
+   "focus-visible",
+   "disabled",
+   "error"
+  ],
+  "a11y": {
+   "pattern": "https://www.w3.org/WAI/ARIA/apg/patterns/radio/",
+   "role": "radiogroup",
+   "keyboard": [
+    "Tab into the group; arrows move and select"
+   ]
+  },
+  "content": [
+   "Legend is the question; options are the answers"
+  ],
+  "tokens": [
+   "color.accent-ui",
+   "color.line",
+   "focus.width",
+   "focus.offset",
+   "focus.color"
+  ],
+  "do": [
+   "Preselect only when one answer is safe and common"
+  ],
+  "dont": [
+   "More than about seven options (use select or combobox)"
+  ],
+  "related": [
+   "checkbox",
+   "select",
+   "segmented-control"
+  ]
+ },
+ {
+  "id": "switch",
+  "name": "Switch",
+  "category": "input",
+  "purpose": "Turns a setting on or off immediately.",
+  "aka": [
+   "Toggle"
+  ],
+  "anatomy": [
+   "track",
+   "thumb",
+   "label",
+   "optional state text"
+  ],
+  "variants": [
+   "default",
+   "with on and off text"
+  ],
+  "states": [
+   "off",
+   "on",
+   "focus-visible",
+   "disabled",
+   "loading"
+  ],
+  "a11y": {
+   "pattern": "https://www.w3.org/WAI/ARIA/apg/patterns/switch/",
+   "role": "switch",
+   "keyboard": [
+    "Space toggles (Enter optional)"
+   ]
+  },
+  "content": [
+   "Label names the setting, not the action: 'Email notifications'"
+  ],
+  "tokens": [
+   "color.accent-ui",
+   "color.line",
+   "color.surface",
+   "motion.hover"
+  ],
+  "do": [
+   "Apply the change at once and show it took effect"
+  ],
+  "dont": [
+   "A switch inside a form that only applies on submit (use a checkbox)"
+  ],
+  "related": [
+   "checkbox"
+  ]
+ },
+ {
+  "id": "segmented-control",
+  "name": "Segmented control",
+  "category": "input",
+  "purpose": "Switches between two to five views or modes of the same content.",
+  "aka": [
+   "Toggle button group",
+   "Button group"
+  ],
+  "anatomy": [
+   "container",
+   "segments",
+   "selected indicator"
+  ],
+  "variants": [
+   "text",
+   "icon with label"
+  ],
+  "states": [
+   "selected",
+   "unselected",
+   "focus-visible",
+   "disabled"
+  ],
+  "a11y": {
+   "pattern": "https://www.w3.org/WAI/ARIA/apg/patterns/radio/",
+   "role": "radiogroup (or tabs if it swaps panels)",
+   "keyboard": [
+    "Arrows move between segments"
+   ]
+  },
+  "content": [
+   "Short, parallel labels"
+  ],
+  "tokens": [
+   "color.surface",
+   "color.accent-ui",
+   "radius.control"
+  ],
+  "do": [
+   "Keep segments equal width when labels allow"
+  ],
+  "dont": [
+   "Using it for navigation between pages"
+  ],
+  "related": [
+   "tabs",
+   "radio-group"
+  ]
+ },
+ {
+  "id": "slider",
+  "name": "Slider",
+  "category": "input",
+  "purpose": "Chooses a value or range along a continuous scale.",
+  "aka": [
+   "Range"
+  ],
+  "anatomy": [
+   "track",
+   "filled track",
+   "thumb",
+   "value label",
+   "min and max labels"
+  ],
+  "variants": [
+   "single",
+   "range",
+   "stepped"
+  ],
+  "states": [
+   "rest",
+   "hover",
+   "focus-visible",
+   "dragging",
+   "disabled"
+  ],
+  "a11y": {
+   "pattern": "https://www.w3.org/WAI/ARIA/apg/patterns/slider/",
+   "role": "slider",
+   "keyboard": [
+    "Arrows step; Page Up/Down step larger; Home and End jump"
+   ]
+  },
+  "content": [
+   "Show the current value in units"
+  ],
+  "tokens": [
+   "color.accent-ui",
+   "color.line",
+   "focus.width",
+   "focus.offset",
+   "focus.color"
+  ],
+  "do": [
+   "Offer a text field when precise values matter"
+  ],
+  "dont": [
+   "Sliders for values people know exactly (use a text field)"
+  ],
+  "related": [
+   "text-field"
+  ]
+ },
+ {
+  "id": "date-picker",
+  "name": "Date picker",
+  "category": "input",
+  "purpose": "Chooses a date or range with a calendar, alongside typing it.",
+  "aka": [
+   "Calendar",
+   "DatePicker"
+  ],
+  "anatomy": [
+   "label",
+   "text input",
+   "calendar button",
+   "calendar dialog",
+   "month navigation",
+   "day grid"
+  ],
+  "variants": [
+   "single",
+   "range",
+   "with presets"
+  ],
+  "states": [
+   "empty",
+   "filled",
+   "focus",
+   "error with message",
+   "disabled",
+   "read-only",
+   "open"
+  ],
+  "a11y": {
+   "pattern": "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/",
+   "role": "dialog with grid",
+   "keyboard": [
+    "Arrows move by day; Page Up/Down by month; Enter selects; Esc closes"
+   ]
+  },
+  "content": [
+   "Show the expected format; accept common formats"
+  ],
+  "tokens": [
+   "color.surface",
+   "elevation.overlay",
+   "color.accent-ui"
+  ],
+  "do": [
+   "Always allow typing the date",
+   "Use the locale’s first day of week"
+  ],
+  "dont": [
+   "Calendar-only input for birthdays (use date-input)"
+  ],
+  "related": [
+   "date-input",
+   "popover"
+  ]
+ },
+ {
+  "id": "date-input",
+  "name": "Date input",
+  "category": "input",
+  "purpose": "Enters a known date, such as a birthday, as separate day, month and year fields.",
+  "aka": [
+   "Memorable date"
+  ],
+  "anatomy": [
+   "legend",
+   "day field",
+   "month field",
+   "year field",
+   "hint",
+   "error"
+  ],
+  "variants": [
+   "default"
+  ],
+  "states": [
+   "empty",
+   "filled",
+   "focus",
+   "error with message",
+   "disabled",
+   "read-only"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "group of textboxes",
+   "keyboard": [
+    "Tab between fields"
+   ]
+  },
+  "content": [
+   "Hint shows an example: 'For example, 27 3 2007'"
+  ],
+  "tokens": [
+   "color.line",
+   "color.surface",
+   "color.danger"
+  ],
+  "do": [
+   "Use numeric input mode"
+  ],
+  "dont": [
+   "Dropdowns for day, month and year"
+  ],
+  "related": [
+   "date-picker",
+   "text-field"
+  ]
+ },
+ {
+  "id": "otp-input",
+  "name": "One-time code input",
+  "category": "input",
+  "purpose": "Enters a short verification code sent by text or email.",
+  "aka": [
+   "PIN input",
+   "Verification code"
+  ],
+  "anatomy": [
+   "label",
+   "single input or segmented boxes",
+   "resend link with timer",
+   "error"
+  ],
+  "variants": [
+   "4 or 6 digits"
+  ],
+  "states": [
+   "empty",
+   "filled",
+   "focus",
+   "error with message",
+   "disabled",
+   "read-only",
+   "verifying"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "textbox",
+   "keyboard": [
+    "Paste fills every box"
+   ]
+  },
+  "content": [
+   "Say where the code was sent and how long it lasts"
+  ],
+  "tokens": [
+   "color.surface",
+   "color.line",
+   "color.danger",
+   "radius.control"
+  ],
+  "do": [
+   "Use autocomplete='one-time-code' and a single underlying input"
+  ],
+  "dont": [
+   "Blocking paste"
+  ],
+  "related": [
+   "text-field"
+  ]
+ },
+ {
+  "id": "file-upload",
+  "name": "File upload",
+  "category": "input",
+  "purpose": "Adds one or more files.",
+  "aka": [
+   "Dropzone",
+   "File input"
+  ],
+  "anatomy": [
+   "label",
+   "button",
+   "drop area",
+   "file list with progress",
+   "remove action",
+   "error"
+  ],
+  "variants": [
+   "single",
+   "multiple",
+   "drag and drop"
+  ],
+  "states": [
+   "empty",
+   "dragging over",
+   "uploading",
+   "done",
+   "error"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "button plus native file input",
+   "keyboard": [
+    "Enter or Space opens the file dialog"
+   ]
+  },
+  "content": [
+   "State the accepted types and maximum size before people choose"
+  ],
+  "tokens": [
+   "color.line",
+   "color.surface",
+   "color.accent-ui",
+   "color.danger"
+  ],
+  "do": [
+   "Keep a real button; drag and drop is an extra"
+  ],
+  "dont": [
+   "Drag and drop as the only way"
+  ],
+  "related": [
+   "progress"
+  ]
+ },
+ {
+  "id": "search",
+  "name": "Search",
+  "category": "input",
+  "purpose": "Finds content across a site or a list.",
+  "aka": [
+   "Search field",
+   "Searchbar"
+  ],
+  "anatomy": [
+   "search landmark",
+   "input with label",
+   "submit or clear button",
+   "suggestions"
+  ],
+  "variants": [
+   "global",
+   "in-page filter",
+   "with suggestions"
+  ],
+  "states": [
+   "empty",
+   "typing",
+   "suggestions open",
+   "no results",
+   "loading"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "search landmark with a labelled input",
+   "keyboard": [
+    "Enter submits; Esc clears"
+   ]
+  },
+  "content": [
+   "Placeholder can hint scope, but keep a label"
+  ],
+  "tokens": [
+   "color.surface",
+   "color.line",
+   "radius.control"
+  ],
+  "do": [
+   "Show what was searched for on the results page"
+  ],
+  "dont": [
+   "Hiding search behind an icon on wide screens"
+  ],
+  "related": [
+   "combobox"
+  ]
+ },
+ {
+  "id": "tabs",
+  "name": "Tabs",
+  "category": "navigation",
+  "purpose": "Switches between related panels in the same place.",
+  "aka": [
+   "Tab bar",
+   "Tablist"
+  ],
+  "anatomy": [
+   "tablist",
+   "tab",
+   "selected indicator",
+   "panel"
+  ],
+  "variants": [
+   "line",
+   "contained",
+   "vertical"
+  ],
+  "states": [
+   "selected",
+   "unselected",
+   "hover",
+   "focus-visible",
+   "disabled"
+  ],
+  "a11y": {
+   "pattern": "https://www.w3.org/WAI/ARIA/apg/patterns/tabs/",
+   "role": "tablist, tab, tabpanel",
+   "keyboard": [
+    "Arrows move between tabs; Home and End go to the first and last",
+    "Automatic activation (the panel changes on focus) when panels load instantly; manual activation (Enter or Space) when they are slow",
+    "Tab moves into the panel"
+   ]
+  },
+  "content": [
+   "One or two words per tab"
+  ],
+  "tokens": [
+   "color.accent-ui",
+   "color.line",
+   "color.ink",
+   "color.muted",
+   "motion.hover"
+  ],
+  "do": [
+   "Keep tabs to one row; use a select on small screens if they overflow"
+  ],
+  "dont": [
+   "Tabs for steps in a sequence (use a stepper)",
+   "Tabs that navigate to other pages without saying so"
+  ],
+  "related": [
+   "segmented-control",
+   "stepper"
+  ]
+ },
+ {
+  "id": "menu",
+  "name": "Menu",
+  "category": "action",
+  "purpose": "Offers a list of actions or options from a button.",
+  "aka": [
+   "Dropdown menu",
+   "Action menu",
+   "Overflow menu"
+  ],
+  "anatomy": [
+   "trigger button",
+   "menu popup",
+   "menu items",
+   "separators",
+   "optional icons and shortcuts"
+  ],
+  "variants": [
+   "actions",
+   "with checkable items",
+   "nested (use sparingly)"
+  ],
+  "states": [
+   "closed",
+   "open",
+   "item hover",
+   "item focus",
+   "item disabled"
+  ],
+  "a11y": {
+   "pattern": "https://www.w3.org/WAI/ARIA/apg/patterns/menu-button/",
+   "role": "menu, menuitem",
+   "keyboard": [
+    "Enter, Space or Down Arrow opens and focuses the first item; Up Arrow opens on the last item",
+    "Arrows move; Home and End jump; typing a letter moves to the next item starting with it",
+    "Esc closes and returns focus to the button"
+   ]
+  },
+  "content": [
+   "Items are verbs"
+  ],
+  "tokens": [
+   "color.surface",
+   "elevation.overlay",
+   "radius.overlay",
+   "color.ink",
+   "color.danger"
+  ],
+  "do": [
+   "Return focus to the trigger on close"
+  ],
+  "dont": [
+   "Putting navigation links in an ARIA menu"
+  ],
+  "related": [
+   "select",
+   "popover",
+   "command-palette"
+  ]
+ },
+ {
+  "id": "breadcrumbs",
+  "name": "Breadcrumbs",
+  "category": "navigation",
+  "purpose": "Shows where a page sits in the hierarchy and links up it.",
+  "aka": [
+   "Breadcrumb trail"
+  ],
+  "anatomy": [
+   "nav landmark",
+   "ordered list",
+   "links",
+   "current page"
+  ],
+  "variants": [
+   "default",
+   "collapsed middle on small screens"
+  ],
+  "states": [
+   "default"
+  ],
+  "a11y": {
+   "pattern": "https://www.w3.org/WAI/ARIA/apg/patterns/breadcrumb/",
+   "role": "navigation with aria-current on the last item",
+   "keyboard": [
+    "Standard link navigation"
+   ]
+  },
+  "content": [
+   "Use page titles as they appear"
+  ],
+  "tokens": [
+   "color.muted",
+   "color.ink",
+   "color.accent-ink"
+  ],
+  "do": [
+   "Mark the current page with aria-current=\"page\""
+  ],
+  "dont": [
+   "Breadcrumbs for history (use back)"
+  ],
+  "related": [
+   "top-bar",
+   "side-navigation"
+  ]
+ },
+ {
+  "id": "pagination",
+  "name": "Pagination",
+  "category": "navigation",
+  "purpose": "Moves through pages of a long list.",
+  "aka": [
+   "Pager"
+  ],
+  "anatomy": [
+   "nav landmark",
+   "previous and next",
+   "page numbers",
+   "current page"
+  ],
+  "variants": [
+   "numbered",
+   "previous and next only",
+   "load more"
+  ],
+  "states": [
+   "default",
+   "current",
+   "disabled ends"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "navigation with aria-current",
+   "keyboard": [
+    "Standard link navigation"
+   ]
+  },
+  "content": [
+   "Say where people are: 'Page 3 of 12'"
+  ],
+  "tokens": [
+   "color.accent-ui",
+   "color.ink",
+   "color.muted"
+  ],
+  "do": [
+   "Keep the list position when people go back"
+  ],
+  "dont": [
+   "Infinite scroll with a footer people cannot reach"
+  ],
+  "related": [
+   "table",
+   "data-grid"
+  ]
+ },
+ {
+  "id": "side-navigation",
+  "name": "Side navigation",
+  "category": "navigation",
+  "purpose": "Lists the main sections of an app or docs site.",
+  "aka": [
+   "Sidebar",
+   "Nav rail",
+   "Left nav"
+  ],
+  "anatomy": [
+   "nav landmark",
+   "sections",
+   "items with optional icons",
+   "current item",
+   "collapse control"
+  ],
+  "variants": [
+   "expanded",
+   "rail (icons only)",
+   "with nested groups"
+  ],
+  "states": [
+   "default",
+   "current",
+   "hover",
+   "focus-visible",
+   "collapsed"
+  ],
+  "a11y": {
+   "pattern": "https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/",
+   "role": "navigation, aria-current",
+   "keyboard": [
+    "Tab through links; disclosure buttons for groups"
+   ]
+  },
+  "content": [
+   "Nouns for sections"
+  ],
+  "tokens": [
+   "color.surface",
+   "color.ink",
+   "color.muted",
+   "color.accent-ui"
+  ],
+  "do": [
+   "Mark the current page; keep the order stable"
+  ],
+  "dont": [
+   "More than two levels of nesting"
+  ],
+  "related": [
+   "top-bar",
+   "tree-view"
+  ]
+ },
+ {
+  "id": "top-bar",
+  "name": "Top bar",
+  "category": "navigation",
+  "purpose": "Holds the product name, primary navigation and global actions.",
+  "aka": [
+   "Header",
+   "App bar",
+   "Navbar",
+   "Masthead"
+  ],
+  "anatomy": [
+   "banner landmark",
+   "logo",
+   "primary links",
+   "search",
+   "account menu",
+   "mobile menu button"
+  ],
+  "variants": [
+   "default",
+   "transparent over hero",
+   "sticky"
+  ],
+  "states": [
+   "default",
+   "scrolled"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "banner landmark with a navigation inside",
+   "keyboard": [
+    "Skip link reaches main content first"
+   ]
+  },
+  "content": [
+   "Short nouns for links"
+  ],
+  "tokens": [
+   "color.surface",
+   "color.ink",
+   "color.line",
+   "elevation.raised"
+  ],
+  "do": [
+   "Add a skip link before it"
+  ],
+  "dont": [
+   "More than about seven top-level links"
+  ],
+  "related": [
+   "side-navigation",
+   "skip-link"
+  ]
+ },
+ {
+  "id": "bottom-navigation",
+  "name": "Bottom navigation",
+  "category": "navigation",
+  "purpose": "Switches between three to five top-level areas of a mobile app.",
+  "aka": [
+   "Tab bar (iOS)",
+   "Navigation bar (Material)"
+  ],
+  "anatomy": [
+   "bar",
+   "items with icon and label",
+   "selected indicator",
+   "optional badge"
+  ],
+  "variants": [
+   "labels always shown"
+  ],
+  "states": [
+   "selected",
+   "unselected",
+   "pressed"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "navigation",
+   "keyboard": [
+    "Standard link or tab behaviour"
+   ]
+  },
+  "content": [
+   "Always show labels"
+  ],
+  "tokens": [
+   "color.surface",
+   "color.accent-ui",
+   "color.muted",
+   "elevation.raised"
+  ],
+  "do": [
+   "Keep the same items on every top-level screen"
+  ],
+  "dont": [
+   "Using it for actions"
+  ],
+  "related": [
+   "top-bar",
+   "tabs"
+  ]
+ },
+ {
+  "id": "command-palette",
+  "name": "Command palette",
+  "category": "navigation",
+  "purpose": "Finds and runs any command or page by typing.",
+  "aka": [
+   "Command menu",
+   "Cmd-K"
+  ],
+  "anatomy": [
+   "modal dialog",
+   "search input",
+   "grouped results",
+   "shortcut hints"
+  ],
+  "variants": [
+   "global",
+   "scoped"
+  ],
+  "states": [
+   "closed",
+   "open",
+   "no results",
+   "loading"
+  ],
+  "a11y": {
+   "pattern": "https://www.w3.org/WAI/ARIA/apg/patterns/combobox/",
+   "role": "dialog containing a combobox",
+   "keyboard": [
+    "A shortcut opens; arrows move; Enter runs; Esc closes"
+   ]
+  },
+  "content": [
+   "Results read as actions or destinations"
+  ],
+  "tokens": [
+   "color.surface",
+   "elevation.modal",
+   "radius.overlay"
+  ],
+  "do": [
+   "Show recent and suggested commands when empty"
+  ],
+  "dont": [
+   "Making it the only way to reach a feature"
+  ],
+  "related": [
+   "menu",
+   "search",
+   "kbd"
+  ]
+ },
+ {
+  "id": "stepper",
+  "name": "Stepper",
+  "category": "navigation",
+  "purpose": "Shows progress through a short, ordered sequence of steps.",
+  "aka": [
+   "Progress steps",
+   "Wizard steps"
+  ],
+  "anatomy": [
+   "list of steps",
+   "current step",
+   "completed marks",
+   "step labels"
+  ],
+  "variants": [
+   "horizontal",
+   "vertical"
+  ],
+  "states": [
+   "complete",
+   "current",
+   "upcoming",
+   "error"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "list with aria-current=\"step\"",
+   "keyboard": [
+    "Steps are not focusable unless they navigate"
+   ]
+  },
+  "content": [
+   "Say the step: 'Step 2 of 4: Delivery'"
+  ],
+  "tokens": [
+   "color.accent-ui",
+   "color.muted",
+   "color.success"
+  ],
+  "do": [
+   "Keep to three to seven steps"
+  ],
+  "dont": [
+   "A stepper for parallel sections (use tabs)"
+  ],
+  "related": [
+   "progress",
+   "tabs"
+  ]
+ },
+ {
+  "id": "card",
+  "name": "Card",
+  "category": "layout",
+  "purpose": "Groups a piece of content and its actions as one unit.",
+  "aka": [
+   "Tile",
+   "Panel"
+  ],
+  "anatomy": [
+   "container",
+   "media (optional)",
+   "heading",
+   "body",
+   "meta",
+   "actions"
+  ],
+  "variants": [
+   "flat with border",
+   "raised",
+   "interactive (whole card is a link)"
+  ],
+  "states": [
+   "rest",
+   "hover (interactive)",
+   "focus-visible",
+   "selected"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "article or listitem; one link for the whole card",
+   "keyboard": [
+    "If the whole card links, it is one tab stop"
+   ]
+  },
+  "content": [
+   "Heading first; keep cards in a set the same shape"
+  ],
+  "tokens": [
+   "color.surface",
+   "color.line",
+   "radius.card",
+   "elevation.raised",
+   "space.inset-card"
+  ],
+  "do": [
+   "Use a heading element inside so screen-reader users can scan"
+  ],
+  "dont": [
+   "Nesting cards in cards",
+   "Several separate links inside a whole-card link"
+  ],
+  "related": [
+   "list"
+  ]
+ },
+ {
+  "id": "list",
+  "name": "List",
+  "category": "data",
+  "purpose": "Shows a series of related items.",
+  "aka": [
+   "List view",
+   "Item list"
+  ],
+  "anatomy": [
+   "list",
+   "items",
+   "leading media or icon",
+   "primary and secondary text",
+   "trailing meta or action"
+  ],
+  "variants": [
+   "plain",
+   "with dividers",
+   "interactive",
+   "with selection"
+  ],
+  "states": [
+   "rest",
+   "hover",
+   "focus-visible",
+   "selected",
+   "disabled"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "list and listitem (or listbox if selectable)",
+   "keyboard": [
+    "Tab or arrows, depending on selection"
+   ]
+  },
+  "content": [
+   "Primary text first, then the detail"
+  ],
+  "tokens": [
+   "color.ink",
+   "color.muted",
+   "color.line",
+   "space.stack-md"
+  ],
+  "do": [
+   "Use real list markup"
+  ],
+  "dont": [
+   "Divs pretending to be a list"
+  ],
+  "related": [
+   "table",
+   "card"
+  ]
+ },
+ {
+  "id": "table",
+  "name": "Table",
+  "category": "data",
+  "purpose": "Shows records with the same fields so people can compare them.",
+  "aka": [
+   "Data table (simple)"
+  ],
+  "anatomy": [
+   "caption",
+   "header row",
+   "rows",
+   "cells",
+   "optional sort controls",
+   "optional row actions"
+  ],
+  "variants": [
+   "plain",
+   "striped",
+   "with sticky header",
+   "responsive (stacked on small screens)"
+  ],
+  "states": [
+   "default",
+   "row hover",
+   "sorted column",
+   "selected row",
+   "empty",
+   "loading"
+  ],
+  "a11y": {
+   "pattern": "https://www.w3.org/WAI/ARIA/apg/patterns/table/",
+   "role": "table with th scope",
+   "keyboard": [
+    "Standard reading; sort buttons in headers"
+   ]
+  },
+  "content": [
+   "Caption says what the table shows; units in headers",
+   "Set numbers with tabular figures (font-variant-numeric: tabular-nums) so columns line up."
+  ],
+  "tokens": [
+   "color.line",
+   "color.surface",
+   "color.ink",
+   "color.muted"
+  ],
+  "do": [
+   "Right-align numbers and use tabular figures"
+  ],
+  "dont": [
+   "Using a table for layout"
+  ],
+  "related": [
+   "data-grid",
+   "list"
+  ]
+ },
+ {
+  "id": "data-grid",
+  "name": "Data grid",
+  "category": "data",
+  "purpose": "Lets people sort, filter, select, edit and act on many records.",
+  "aka": [
+   "DataTable",
+   "Grid"
+  ],
+  "anatomy": [
+   "toolbar (search, filters, views)",
+   "header with sort and resize",
+   "rows with selection",
+   "cells",
+   "bulk action bar",
+   "pagination or virtual scroll"
+  ],
+  "variants": [
+   "read-only",
+   "editable",
+   "with grouping"
+  ],
+  "states": [
+   "default",
+   "loading",
+   "empty",
+   "selected rows",
+   "editing cell",
+   "error cell"
+  ],
+  "a11y": {
+   "pattern": "https://www.w3.org/WAI/ARIA/apg/patterns/grid/",
+   "role": "grid",
+   "keyboard": [
+    "Arrows move between cells; Home and End go to the row ends; Ctrl+Home and Ctrl+End to the first and last cell",
+    "Page Up and Page Down scroll by a page",
+    "Enter or F2 edits a cell; Esc cancels the edit"
+   ]
+  },
+  "content": [
+   "Column names short and specific; show units",
+   "Set numbers with tabular figures (font-variant-numeric: tabular-nums) so columns line up."
+  ],
+  "tokens": [
+   "color.line",
+   "color.surface",
+   "color.accent-ui",
+   "size.control-*"
+  ],
+  "do": [
+   "Persist column and filter choices",
+   "Offer density modes"
+  ],
+  "dont": [
+   "Making every cell a tab stop (use the grid pattern)"
+  ],
+  "related": [
+   "table",
+   "pagination"
+  ]
+ },
+ {
+  "id": "tree-view",
+  "name": "Tree view",
+  "category": "data",
+  "purpose": "Shows a nested hierarchy that people expand and collapse.",
+  "aka": [
+   "Tree",
+   "Outline"
+  ],
+  "anatomy": [
+   "tree",
+   "items",
+   "expand toggles",
+   "optional icons and checkboxes"
+  ],
+  "variants": [
+   "single select",
+   "multi select"
+  ],
+  "states": [
+   "expanded",
+   "collapsed",
+   "selected",
+   "focused"
+  ],
+  "a11y": {
+   "pattern": "https://www.w3.org/WAI/ARIA/apg/patterns/treeview/",
+   "role": "tree, treeitem",
+   "keyboard": [
+    "Arrows move and expand; Home and End jump"
+   ]
+  },
+  "content": [
+   "Names that make sense out of context"
+  ],
+  "tokens": [
+   "color.ink",
+   "color.muted",
+   "color.accent-ui"
+  ],
+  "do": [
+   "Remember expanded state"
+  ],
+  "dont": [
+   "Deep trees on mobile"
+  ],
+  "related": [
+   "side-navigation"
+  ]
+ },
+ {
+  "id": "chart",
+  "name": "Chart",
+  "category": "data",
+  "purpose": "Shows the shape of numbers over time, across categories or as parts of a whole.",
+  "aka": [
+   "Data visualisation"
+  ],
+  "anatomy": [
+   "title",
+   "axes",
+   "marks",
+   "legend or direct labels",
+   "tooltip",
+   "data table alternative"
+  ],
+  "variants": [
+   "line",
+   "bar",
+   "area",
+   "scatter",
+   "donut (sparingly)",
+   "sparkline"
+  ],
+  "states": [
+   "default",
+   "hover",
+   "focus on a mark",
+   "empty",
+   "loading",
+   "error"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "img with a text summary, or an accessible data table",
+   "keyboard": [
+    "Keyboard access to data points where interaction matters"
+   ]
+  },
+  "content": [
+   "Title states the takeaway; label series directly",
+   "Set numbers with tabular figures (font-variant-numeric: tabular-nums) so columns line up."
+  ],
+  "tokens": [
+   "color.dataviz.categorical-*",
+   "color.dataviz.sequential-*",
+   "color.line",
+   "color.muted"
+  ],
+  "do": [
+   "Check series colours with palette cvd; add shapes or patterns"
+  ],
+  "dont": [
+   "Pie charts with many slices",
+   "3D charts"
+  ],
+  "related": [
+   "table"
+  ]
+ },
+ {
+  "id": "badge",
+  "name": "Badge",
+  "category": "feedback",
+  "purpose": "Shows a short status or count on something else.",
+  "aka": [
+   "Pill",
+   "Label",
+   "Status"
+  ],
+  "anatomy": [
+   "container",
+   "text or number",
+   "optional dot or icon"
+  ],
+  "variants": [
+   "neutral",
+   "info",
+   "success",
+   "warning",
+   "danger",
+   "count"
+  ],
+  "states": [
+   "default"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "text; status changes announced elsewhere",
+   "keyboard": [
+    "Not focusable"
+   ]
+  },
+  "content": [
+   "One or two words"
+  ],
+  "tokens": [
+   "radius.round",
+   "color.success-tint",
+   "color.warning-tint",
+   "color.danger-tint",
+   "color.info-tint",
+   "color.ink"
+  ],
+  "do": [
+   "Pair colour with the word"
+  ],
+  "dont": [
+   "Badges that look like buttons"
+  ],
+  "related": [
+   "tag",
+   "chip"
+  ]
+ },
+ {
+  "id": "tag",
+  "name": "Tag",
+  "category": "data",
+  "purpose": "Labels an item with a category, often removable.",
+  "aka": [
+   "Chip (input)",
+   "Token",
+   "Label"
+  ],
+  "anatomy": [
+   "container",
+   "text",
+   "optional remove button"
+  ],
+  "variants": [
+   "static",
+   "removable",
+   "selectable"
+  ],
+  "states": [
+   "default",
+   "hover",
+   "focus-visible",
+   "selected"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "list of tags; remove buttons named \"Remove <tag>\"",
+   "keyboard": [
+    "Remove button is focusable"
+   ]
+  },
+  "content": [
+   "Short nouns"
+  ],
+  "tokens": [
+   "radius.round",
+   "color.surface",
+   "color.line",
+   "color.ink"
+  ],
+  "do": [
+   "Name each remove button"
+  ],
+  "dont": [
+   "Using tags as the only filter control"
+  ],
+  "related": [
+   "badge",
+   "chip",
+   "combobox"
+  ]
+ },
+ {
+  "id": "chip",
+  "name": "Chip",
+  "category": "input",
+  "purpose": "A compact control for filters, choices or quick actions.",
+  "aka": [
+   "Filter chip",
+   "Choice chip"
+  ],
+  "anatomy": [
+   "container",
+   "label",
+   "optional icon",
+   "optional check"
+  ],
+  "variants": [
+   "filter",
+   "choice",
+   "action",
+   "input"
+  ],
+  "states": [
+   "selected",
+   "unselected",
+   "hover",
+   "focus-visible",
+   "disabled"
+  ],
+  "a11y": {
+   "pattern": "https://www.w3.org/WAI/ARIA/apg/patterns/button/",
+   "role": "button with aria-pressed, or checkbox",
+   "keyboard": [
+    "Space or Enter toggles a filter chip; Tab moves between chips"
+   ]
+  },
+  "content": [
+   "One to three words"
+  ],
+  "tokens": [
+   "radius.round",
+   "color.accent-ui",
+   "color.line"
+  ],
+  "do": [
+   "Show the selected state with more than colour"
+  ],
+  "dont": [
+   "A row of chips wider than the screen with no scroll hint"
+  ],
+  "related": [
+   "tag",
+   "segmented-control"
+  ]
+ },
+ {
+  "id": "avatar",
+  "name": "Avatar",
+  "category": "media",
+  "purpose": "Represents a person or organisation with a photo, initials or icon.",
+  "aka": [
+   "Profile image",
+   "User picture"
+  ],
+  "anatomy": [
+   "image or initials",
+   "optional status dot"
+  ],
+  "variants": [
+   "image",
+   "initials",
+   "icon",
+   "group (stacked)"
+  ],
+  "states": [
+   "default",
+   "loading"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "img with the person’s name as alt, or decorative if the name is next to it",
+   "keyboard": [
+    "Not focusable unless it opens something"
+   ]
+  },
+  "content": [
+   "Initials from the person’s own name order"
+  ],
+  "tokens": [
+   "radius.round",
+   "color.surface",
+   "color.ink"
+  ],
+  "do": [
+   "Generate initial colours from the palette, with contrast"
+  ],
+  "dont": [
+   "Status shown by colour alone"
+  ],
+  "related": [
+   "badge"
+  ]
+ },
+ {
+  "id": "toast",
+  "name": "Toast",
+  "category": "feedback",
+  "purpose": "Confirms that something happened, briefly, without interrupting.",
+  "aka": [
+   "Snackbar (Material)",
+   "Flag (Atlassian)",
+   "Notification"
+  ],
+  "anatomy": [
+   "container",
+   "message",
+   "optional action (Undo)",
+   "close button"
+  ],
+  "variants": [
+   "neutral",
+   "success",
+   "error (prefer a banner for errors that need action)"
+  ],
+  "states": [
+   "entering",
+   "visible",
+   "paused (on hover and focus)",
+   "exiting"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "status (polite live region); use an alert only for urgent errors",
+   "keyboard": [
+    "Focus does not move to it; actions reachable by keyboard"
+   ]
+  },
+  "content": [
+   "Past tense: 'Message sent'",
+   "A toast with an action (Undo) stays until it is dismissed, or offers a way to extend the time (WCAG 2.2.1)"
+  ],
+  "tokens": [
+   "color.surface-inverse",
+   "color.on-inverse",
+   "color.ink",
+   "elevation.overlay",
+   "motion.change"
+  ],
+  "do": [
+   "Auto-dismiss only toasts without actions, after at least 5 seconds, and pause on hover and focus"
+  ],
+  "dont": [
+   "Putting critical errors or the only copy of information in a toast"
+  ],
+  "related": [
+   "banner",
+   "modal-dialog"
+  ]
+ },
+ {
+  "id": "banner",
+  "name": "Banner",
+  "category": "feedback",
+  "purpose": "Shows a message about a page or the whole product that stays until dealt with.",
+  "aka": [
+   "Alert",
+   "Callout",
+   "Notification banner",
+   "Inline message"
+  ],
+  "anatomy": [
+   "container",
+   "icon",
+   "title",
+   "message",
+   "optional actions",
+   "optional dismiss"
+  ],
+  "variants": [
+   "info",
+   "success",
+   "warning",
+   "danger"
+  ],
+  "states": [
+   "visible",
+   "dismissed"
+  ],
+  "a11y": {
+   "pattern": "https://www.w3.org/WAI/ARIA/apg/patterns/alert/",
+   "role": "status or alert, depending on urgency",
+   "keyboard": [
+    "Dismiss button reachable"
+   ]
+  },
+  "content": [
+   "Say what happened and what to do next"
+  ],
+  "tokens": [
+   "color.success-tint",
+   "color.warning-tint",
+   "color.danger-tint",
+   "color.info-tint",
+   "color.ink",
+   "radius.card"
+  ],
+  "do": [
+   "Place it next to the thing it is about"
+  ],
+  "dont": [
+   "Several banners stacked on one page"
+  ],
+  "related": [
+   "toast",
+   "notification-banner",
+   "callout"
+  ]
+ },
+ {
+  "id": "notification-banner",
+  "name": "Notification banner",
+  "category": "feedback",
+  "purpose": "Tells people about something important on a service page, such as a deadline or a result.",
+  "aka": [
+   "Important notice"
+  ],
+  "anatomy": [
+   "container",
+   "title",
+   "content",
+   "optional link"
+  ],
+  "variants": [
+   "important",
+   "success"
+  ],
+  "states": [
+   "visible"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "region with a heading; role=alert for success after an action",
+   "keyboard": [
+    "Focus moves to it after a form submit if it reports the result"
+   ]
+  },
+  "content": [
+   "One clear message"
+  ],
+  "tokens": [
+   "color.info-tint",
+   "color.success-tint",
+   "color.ink"
+  ],
+  "do": [
+   "Use rarely so it keeps its force"
+  ],
+  "dont": [
+   "More than one per page"
+  ],
+  "related": [
+   "banner",
+   "error-summary"
+  ]
+ },
+ {
+  "id": "error-summary",
+  "name": "Error summary",
+  "category": "feedback",
+  "purpose": "Lists every error in a form at the top, linked to each field.",
+  "aka": [
+   "Validation summary"
+  ],
+  "anatomy": [
+   "container",
+   "heading",
+   "list of links to fields"
+  ],
+  "variants": [
+   "default"
+  ],
+  "states": [
+   "visible after submit"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "alert region that receives focus",
+   "keyboard": [
+    "Focus moves to the summary after a failed submit; links jump to the fields"
+   ]
+  },
+  "content": [
+   "Same words as the error message at each field"
+  ],
+  "tokens": [
+   "color.danger",
+   "color.ink",
+   "color.surface"
+  ],
+  "do": [
+   "Move focus to it on submit"
+  ],
+  "dont": [
+   "Errors only at the top or only at the fields: do both"
+  ],
+  "related": [
+   "text-field",
+   "banner"
+  ]
+ },
+ {
+  "id": "progress",
+  "name": "Progress",
+  "category": "feedback",
+  "purpose": "Shows how far a task has got, or that something is working.",
+  "aka": [
+   "Progress bar",
+   "Spinner",
+   "Loader"
+  ],
+  "anatomy": [
+   "track",
+   "fill",
+   "optional label and percentage"
+  ],
+  "variants": [
+   "determinate bar",
+   "indeterminate bar",
+   "spinner (small areas only)"
+  ],
+  "states": [
+   "in progress",
+   "complete",
+   "error"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "progressbar with aria-valuenow",
+   "keyboard": [
+    "Not focusable"
+   ]
+  },
+  "content": [
+   "Say what is happening: \"Uploading 3 of 5 files\""
+  ],
+  "tokens": [
+   "color.accent-ui",
+   "color.line",
+   "motion.change"
+  ],
+  "do": [
+   "Use determinate progress when the total is known"
+  ],
+  "dont": [
+   "Spinners on whole pages (use skeletons)"
+  ],
+  "related": [
+   "skeleton",
+   "stepper"
+  ]
+ },
+ {
+  "id": "skeleton",
+  "name": "Skeleton",
+  "category": "feedback",
+  "purpose": "Holds the layout of content while it loads.",
+  "aka": [
+   "Placeholder",
+   "Shimmer"
+  ],
+  "anatomy": [
+   "blocks shaped like the coming content"
+  ],
+  "variants": [
+   "text lines",
+   "media",
+   "card"
+  ],
+  "states": [
+   "loading"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "aria-busy on the region; skeleton hidden from assistive technology",
+   "keyboard": [
+    "Not focusable"
+   ]
+  },
+  "content": [],
+  "tokens": [
+   "color.surface",
+   "color.line",
+   "motion.change"
+  ],
+  "do": [
+   "Match the real layout so nothing jumps"
+  ],
+  "dont": [
+   "Skeletons for content that loads in under about 300 ms"
+  ],
+  "related": [
+   "progress",
+   "empty-state"
+  ]
+ },
+ {
+  "id": "empty-state",
+  "name": "Empty state",
+  "category": "feedback",
+  "purpose": "Explains why there is nothing here yet and what to do next.",
+  "aka": [
+   "Zero state",
+   "Blank slate"
+  ],
+  "anatomy": [
+   "illustration or icon (optional)",
+   "title",
+   "message",
+   "primary action"
+  ],
+  "variants": [
+   "first use",
+   "no results",
+   "cleared",
+   "error"
+  ],
+  "states": [
+   "default"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "region with a heading",
+   "keyboard": [
+    "The action is a normal button or link"
+   ]
+  },
+  "content": [
+   "Say what will appear here and how to add the first one"
+  ],
+  "tokens": [
+   "color.muted",
+   "color.ink",
+   "space.stack-md"
+  ],
+  "do": [
+   "Different copy for first use and for no results"
+  ],
+  "dont": [
+   "A blank area or an error code with no next step"
+  ],
+  "related": [
+   "skeleton",
+   "banner"
+  ]
+ },
+ {
+  "id": "tooltip",
+  "name": "Tooltip",
+  "category": "overlay",
+  "purpose": "Names an icon or adds a short hint on hover and focus.",
+  "aka": [
+   "Hint"
+  ],
+  "anatomy": [
+   "trigger",
+   "bubble",
+   "optional arrow"
+  ],
+  "variants": [
+   "default"
+  ],
+  "states": [
+   "hidden",
+   "visible"
+  ],
+  "a11y": {
+   "pattern": "https://www.w3.org/WAI/ARIA/apg/patterns/tooltip/",
+   "role": "tooltip, referenced by aria-describedby or as the name",
+   "keyboard": [
+    "Shows on focus; Esc hides"
+   ]
+  },
+  "content": [
+   "A few words; never essential information"
+  ],
+  "tokens": [
+   "color.surface-inverse",
+   "color.on-inverse",
+   "color.ink",
+   "radius.small",
+   "motion.hover"
+  ],
+  "do": [
+   "Show on keyboard focus as well as hover (WCAG 1.4.13)"
+  ],
+  "dont": [
+   "Interactive content inside a tooltip (use a popover)"
+  ],
+  "related": [
+   "popover",
+   "icon-button"
+  ]
+ },
+ {
+  "id": "popover",
+  "name": "Popover",
+  "category": "overlay",
+  "purpose": "Shows extra content or controls anchored to a trigger, without blocking the page.",
+  "aka": [
+   "Popup",
+   "Flyout"
+  ],
+  "anatomy": [
+   "trigger",
+   "panel",
+   "optional arrow",
+   "optional close"
+  ],
+  "variants": [
+   "default",
+   "with form controls"
+  ],
+  "states": [
+   "closed",
+   "open"
+  ],
+  "a11y": {
+   "pattern": "https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/",
+   "role": "dialog (non-modal) or the native popover attribute",
+   "keyboard": [
+    "Esc closes and returns focus"
+   ]
+  },
+  "content": [],
+  "tokens": [
+   "color.surface",
+   "elevation.overlay",
+   "radius.overlay"
+  ],
+  "do": [
+   "Return focus to the trigger"
+  ],
+  "dont": [
+   "Stacking popovers on popovers"
+  ],
+  "related": [
+   "tooltip",
+   "menu",
+   "modal-dialog"
+  ]
+ },
+ {
+  "id": "modal-dialog",
+  "name": "Modal dialog",
+  "category": "overlay",
+  "purpose": "Asks for a decision or a short task, blocking the page until done.",
+  "aka": [
+   "Dialog",
+   "Modal",
+   "Sheet (some systems)"
+  ],
+  "anatomy": [
+   "scrim",
+   "container",
+   "title",
+   "body",
+   "actions",
+   "close button"
+  ],
+  "variants": [
+   "default",
+   "alert dialog (destructive confirmations)",
+   "full-screen on small screens"
+  ],
+  "states": [
+   "closed",
+   "opening",
+   "open",
+   "closing"
+  ],
+  "a11y": {
+   "pattern": "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/",
+   "role": "dialog with aria-modal and a label",
+   "keyboard": [
+    "Focus moves in and is trapped; Esc closes; focus returns to the trigger"
+   ]
+  },
+  "content": [
+   "Title is the question or task; buttons say the outcome: 'Delete project' and 'Keep project'"
+  ],
+  "tokens": [
+   "color.surface",
+   "elevation.modal",
+   "radius.overlay",
+   "color.scrim",
+   "motion.overlay"
+  ],
+  "do": [
+   "Use the native dialog element where possible"
+  ],
+  "dont": [
+   "Modals on top of modals",
+   "Long forms in a modal"
+  ],
+  "related": [
+   "drawer",
+   "bottom-sheet",
+   "popover"
+  ]
+ },
+ {
+  "id": "drawer",
+  "name": "Drawer",
+  "category": "overlay",
+  "purpose": "Shows secondary content or a task in a panel from the side, keeping context.",
+  "aka": [
+   "Side sheet",
+   "Flyout panel",
+   "Offcanvas"
+  ],
+  "anatomy": [
+   "scrim (modal) or none",
+   "panel",
+   "header with title and close",
+   "body",
+   "footer actions"
+  ],
+  "variants": [
+   "modal",
+   "non-modal",
+   "left or right"
+  ],
+  "states": [
+   "closed",
+   "open"
+  ],
+  "a11y": {
+   "pattern": "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/",
+   "role": "dialog (modal) or complementary region",
+   "keyboard": [
+    "Same as a dialog when modal"
+   ]
+  },
+  "content": [],
+  "tokens": [
+   "color.surface",
+   "elevation.modal",
+   "motion.overlay"
+  ],
+  "do": [
+   "Keep the page visible behind it for context"
+  ],
+  "dont": [
+   "Using a drawer for the main navigation on wide screens"
+  ],
+  "related": [
+   "modal-dialog",
+   "bottom-sheet"
+  ]
+ },
+ {
+  "id": "bottom-sheet",
+  "name": "Bottom sheet",
+  "category": "overlay",
+  "purpose": "Shows options or a short task from the bottom of a mobile screen.",
+  "aka": [
+   "Action sheet (iOS)",
+   "Sheet"
+  ],
+  "anatomy": [
+   "scrim",
+   "sheet",
+   "grab handle",
+   "content",
+   "actions"
+  ],
+  "variants": [
+   "modal",
+   "standard (non-modal)",
+   "detents (half, full)"
+  ],
+  "states": [
+   "closed",
+   "partly open",
+   "open"
+  ],
+  "a11y": {
+   "pattern": "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/",
+   "role": "dialog",
+   "keyboard": [
+    "Focus moves in; a close button exists besides dragging"
+   ]
+  },
+  "content": [],
+  "tokens": [
+   "color.surface",
+   "elevation.modal",
+   "radius.overlay",
+   "motion.overlay"
+  ],
+  "do": [
+   "Provide a visible close control as well as swipe"
+  ],
+  "dont": [
+   "Sheets taller than the screen with nested scrolling"
+  ],
+  "related": [
+   "modal-dialog",
+   "drawer"
+  ]
+ },
+ {
+  "id": "accordion",
+  "name": "Accordion",
+  "category": "layout",
+  "purpose": "Lets people expand sections of a long page one at a time or together.",
+  "aka": [
+   "Expander",
+   "Collapsible"
+  ],
+  "anatomy": [
+   "section headings as buttons",
+   "chevron",
+   "panels"
+  ],
+  "variants": [
+   "single open",
+   "multiple open",
+   "show all"
+  ],
+  "states": [
+   "collapsed",
+   "expanded",
+   "focus-visible"
+  ],
+  "a11y": {
+   "pattern": "https://www.w3.org/WAI/ARIA/apg/patterns/accordion/",
+   "role": "button with aria-expanded inside a heading",
+   "keyboard": [
+    "Enter or Space toggles"
+   ]
+  },
+  "content": [
+   "Headings that make sense on their own"
+  ],
+  "tokens": [
+   "color.line",
+   "color.ink",
+   "motion.change"
+  ],
+  "do": [
+   "Keep content findable by in-page search (hidden=\"until-found\")"
+  ],
+  "dont": [
+   "Hiding essential information behind accordions"
+  ],
+  "related": [
+   "details",
+   "tabs"
+  ]
+ },
+ {
+  "id": "details",
+  "name": "Details",
+  "category": "layout",
+  "purpose": "Hides a short piece of supporting information behind a link-like summary.",
+  "aka": [
+   "Disclosure",
+   "Expandable text"
+  ],
+  "anatomy": [
+   "summary",
+   "content"
+  ],
+  "variants": [
+   "default"
+  ],
+  "states": [
+   "collapsed",
+   "expanded"
+  ],
+  "a11y": {
+   "pattern": "https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/",
+   "role": "native details and summary",
+   "keyboard": [
+    "Enter or Space toggles"
+   ]
+  },
+  "content": [
+   "Summary text says what is inside"
+  ],
+  "tokens": [
+   "color.accent-ink",
+   "color.line"
+  ],
+  "do": [
+   "Use the native element"
+  ],
+  "dont": [
+   "Using it for content most people need"
+  ],
+  "related": [
+   "accordion"
+  ]
+ },
+ {
+  "id": "carousel",
+  "name": "Carousel",
+  "category": "media",
+  "purpose": "Shows several items in a row that people move through.",
+  "aka": [
+   "Slider",
+   "Slideshow"
+  ],
+  "anatomy": [
+   "container",
+   "slides",
+   "previous and next buttons",
+   "position indicator",
+   "pause (if it moves)"
+  ],
+  "variants": [
+   "manual",
+   "auto-advancing (avoid)"
+  ],
+  "states": [
+   "default",
+   "paused"
+  ],
+  "a11y": {
+   "pattern": "https://www.w3.org/WAI/ARIA/apg/patterns/carousel/",
+   "role": "region with roledescription carousel",
+   "keyboard": [
+    "Buttons for previous and next; auto-rotation stops on focus"
+   ]
+  },
+  "content": [
+   "Say how many items there are"
+  ],
+  "tokens": [
+   "motion.overlay",
+   "color.accent-ui"
+  ],
+  "do": [
+   "Prefer manual movement; if it auto-advances, provide pause (WCAG 2.2.2)"
+  ],
+  "dont": [
+   "Hiding key content on slides people never reach"
+  ],
+  "related": [
+   "image",
+   "card"
+  ]
+ },
+ {
+  "id": "image",
+  "name": "Image",
+  "category": "media",
+  "purpose": "Shows a photo or illustration.",
+  "aka": [
+   "Picture",
+   "Media"
+  ],
+  "anatomy": [
+   "image",
+   "optional caption",
+   "optional credit"
+  ],
+  "variants": [
+   "responsive",
+   "with fixed ratio",
+   "decorative"
+  ],
+  "states": [
+   "loading",
+   "loaded",
+   "error"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "img with meaningful alt, or empty alt if decorative",
+   "keyboard": [
+    "Not focusable"
+   ]
+  },
+  "content": [
+   "Alt text says what the image means here, not just what it shows"
+  ],
+  "tokens": [
+   "radius.media",
+   "color.surface"
+  ],
+  "do": [
+   "Set width and height to avoid layout shift; use srcset and modern formats"
+  ],
+  "dont": [
+   "Text baked into images"
+  ],
+  "related": [
+   "figure",
+   "carousel"
+  ]
+ },
+ {
+  "id": "figure",
+  "name": "Figure",
+  "category": "content",
+  "purpose": "Pairs an image, chart or code with its caption.",
+  "aka": [
+   "Figure with caption"
+  ],
+  "anatomy": [
+   "figure",
+   "media",
+   "caption",
+   "credit"
+  ],
+  "variants": [
+   "default",
+   "full-bleed"
+  ],
+  "states": [
+   "default"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "figure and figcaption",
+   "keyboard": [
+    "Not focusable"
+   ]
+  },
+  "content": [
+   "Caption adds what the image cannot say"
+  ],
+  "tokens": [
+   "color.muted",
+   "space.stack-md"
+  ],
+  "do": [
+   "Credit photographers and artists"
+  ],
+  "dont": [
+   "Captions that repeat the alt text"
+  ],
+  "related": [
+   "image",
+   "chart"
+  ]
+ },
+ {
+  "id": "quote",
+  "name": "Quote",
+  "category": "content",
+  "purpose": "Sets a quotation apart, with its source.",
+  "aka": [
+   "Blockquote",
+   "Pull quote"
+  ],
+  "anatomy": [
+   "quote marks",
+   "text",
+   "attribution"
+  ],
+  "variants": [
+   "block",
+   "pull quote"
+  ],
+  "states": [
+   "default"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "blockquote with cite",
+   "keyboard": [
+    "Not focusable"
+   ]
+  },
+  "content": [
+   "Attribute every quote"
+  ],
+  "tokens": [
+   "text.display",
+   "color.muted"
+  ],
+  "do": [
+   "Use real quotes with real sources"
+  ],
+  "dont": [
+   "Inventing testimonials"
+  ],
+  "related": [
+   "figure"
+  ]
+ },
+ {
+  "id": "code-block",
+  "name": "Code block",
+  "category": "content",
+  "purpose": "Shows code people read or copy.",
+  "aka": [
+   "Code snippet"
+  ],
+  "anatomy": [
+   "container",
+   "code",
+   "copy button",
+   "optional language label and line numbers"
+  ],
+  "variants": [
+   "inline code",
+   "block",
+   "with tabs for languages"
+  ],
+  "states": [
+   "default",
+   "copied"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "pre and code; copy button named",
+   "keyboard": [
+    "Copy button reachable"
+   ]
+  },
+  "content": [
+   "Show the language",
+   "Syntax colours come from the dataviz categorical set, checked for contrast on the code surface."
+  ],
+  "tokens": [
+   "font.family.mono",
+   "color.surface"
+  ],
+  "do": [
+   "Make blocks scroll inside their own container"
+  ],
+  "dont": [
+   "Images of code"
+  ],
+  "related": [
+   "kbd"
+  ]
+ },
+ {
+  "id": "kbd",
+  "name": "Keyboard shortcut",
+  "category": "content",
+  "purpose": "Shows a key or key combination.",
+  "aka": [
+   "Kbd",
+   "Hotkey"
+  ],
+  "anatomy": [
+   "keycap(s)"
+  ],
+  "variants": [
+   "single key",
+   "combination"
+  ],
+  "states": [
+   "default"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "kbd element",
+   "keyboard": [
+    "Not focusable"
+   ]
+  },
+  "content": [
+   "Use the platform’s names (⌘ on macOS, Ctrl elsewhere)"
+  ],
+  "tokens": [
+   "font.family.mono",
+   "color.line",
+   "radius.small"
+  ],
+  "do": [
+   "Show shortcuts next to the commands they run"
+  ],
+  "dont": [
+   "Shortcuts that clash with screen-reader keys"
+  ],
+  "related": [
+   "command-palette"
+  ]
+ },
+ {
+  "id": "callout",
+  "name": "Callout",
+  "category": "content",
+  "purpose": "Highlights a note, tip or warning inside long content.",
+  "aka": [
+   "Admonition",
+   "Note",
+   "Aside"
+  ],
+  "anatomy": [
+   "container",
+   "icon",
+   "title",
+   "body"
+  ],
+  "variants": [
+   "note",
+   "tip",
+   "warning",
+   "important"
+  ],
+  "states": [
+   "default"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "aside or a region with a heading",
+   "keyboard": [
+    "Not focusable"
+   ]
+  },
+  "content": [
+   "Lead with the point"
+  ],
+  "tokens": [
+   "color.success-tint",
+   "color.warning-tint",
+   "color.danger-tint",
+   "color.info-tint",
+   "color.ink",
+   "radius.card"
+  ],
+  "do": [
+   "Keep callouts rare so they stand out"
+  ],
+  "dont": [
+   "Callouts for ordinary content"
+  ],
+  "related": [
+   "banner"
+  ]
+ },
+ {
+  "id": "toc",
+  "name": "Table of contents",
+  "category": "navigation",
+  "purpose": "Lists the sections of a long page and shows where the reader is.",
+  "aka": [
+   "On this page",
+   "Contents"
+  ],
+  "anatomy": [
+   "nav landmark",
+   "list of section links",
+   "current section marker"
+  ],
+  "variants": [
+   "sticky sidebar",
+   "inline at top"
+  ],
+  "states": [
+   "default",
+   "current"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "navigation with aria-current",
+   "keyboard": [
+    "Standard links"
+   ]
+  },
+  "content": [
+   "Use the section headings as written"
+  ],
+  "tokens": [
+   "color.muted",
+   "color.ink",
+   "color.accent-ui"
+  ],
+  "do": [
+   "Highlight the section in view"
+  ],
+  "dont": [
+   "Duplicating the whole site navigation"
+  ],
+  "related": [
+   "side-navigation"
+  ]
+ },
+ {
+  "id": "hero",
+  "name": "Hero",
+  "category": "layout",
+  "purpose": "Opens a page with its one main message and action.",
+  "aka": [
+   "Masthead",
+   "Jumbotron"
+  ],
+  "anatomy": [
+   "headline",
+   "supporting line",
+   "primary action",
+   "optional secondary action",
+   "media or motion"
+  ],
+  "variants": [
+   "text-led",
+   "media-led",
+   "split"
+  ],
+  "states": [
+   "default"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "the page h1 lives here",
+   "keyboard": [
+    "Standard"
+   ]
+  },
+  "content": [
+   "Headline states the value in plain words"
+  ],
+  "tokens": [
+   "text.display",
+   "text.heading-1",
+   "space.section",
+   "motion.moment"
+  ],
+  "do": [
+   "Size it to its content, not the full viewport, so the next section is visible"
+  ],
+  "dont": [
+   "Autoplaying video with sound"
+  ],
+  "related": [
+   "section",
+   "button"
+  ]
+ },
+ {
+  "id": "section",
+  "name": "Section",
+  "category": "layout",
+  "purpose": "Groups one part of a long page around one idea.",
+  "aka": [
+   "Band",
+   "Block"
+  ],
+  "anatomy": [
+   "heading",
+   "content",
+   "optional eyebrow"
+  ],
+  "variants": [
+   "default",
+   "alternate ground",
+   "full-bleed"
+  ],
+  "states": [
+   "default"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "section with a heading",
+   "keyboard": [
+    "Standard"
+   ]
+  },
+  "content": [
+   "Headings say the point of the section"
+  ],
+  "tokens": [
+   "space.section",
+   "color.ground",
+   "color.surface"
+  ],
+  "do": [
+   "Use the heading hierarchy in order"
+  ],
+  "dont": [
+   "Sections with no heading"
+  ],
+  "related": [
+   "hero"
+  ]
+ },
+ {
+  "id": "footer",
+  "name": "Footer",
+  "category": "navigation",
+  "purpose": "Closes the page with secondary links, legal text and contact routes.",
+  "aka": [
+   "Site footer"
+  ],
+  "anatomy": [
+   "contentinfo landmark",
+   "link groups",
+   "legal",
+   "social links"
+  ],
+  "variants": [
+   "minimal",
+   "large"
+  ],
+  "states": [
+   "default"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "contentinfo landmark",
+   "keyboard": [
+    "Standard"
+   ]
+  },
+  "content": [],
+  "tokens": [
+   "color.surface",
+   "color.muted",
+   "color.line"
+  ],
+  "do": [
+   "Include accessibility and privacy links"
+  ],
+  "dont": [
+   "Hiding important links only in the footer"
+  ],
+  "related": [
+   "top-bar"
+  ]
+ },
+ {
+  "id": "logo-wall",
+  "name": "Logo wall",
+  "category": "content",
+  "purpose": "Shows organisations that use or support something.",
+  "aka": [
+   "Customer logos",
+   "Trusted by"
+  ],
+  "anatomy": [
+   "heading",
+   "logos"
+  ],
+  "variants": [
+   "grid",
+   "marquee (avoid motion)"
+  ],
+  "states": [
+   "default"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "list of images with organisation names as alt",
+   "keyboard": [
+    "Not focusable"
+   ]
+  },
+  "content": [
+   "Only logos you have permission to show"
+  ],
+  "tokens": [
+   "color.muted",
+   "space.stack-md"
+  ],
+  "do": [
+   "Grey logos to one tone only with permission"
+  ],
+  "dont": [
+   "Fake or unapproved logos"
+  ],
+  "related": [
+   "quote"
+  ]
+ },
+ {
+  "id": "pricing-table",
+  "name": "Pricing table",
+  "category": "content",
+  "purpose": "Compares plans and prices.",
+  "aka": [
+   "Plans"
+  ],
+  "anatomy": [
+   "plan cards",
+   "price",
+   "billing period",
+   "feature list",
+   "action"
+  ],
+  "variants": [
+   "2 to 4 plans",
+   "with recommended plan"
+  ],
+  "states": [
+   "default",
+   "recommended"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "headings per plan; lists for features",
+   "keyboard": [
+    "Standard"
+   ]
+  },
+  "content": [
+   "Show the full price, period and what is not included",
+   "Set numbers with tabular figures (font-variant-numeric: tabular-nums) so columns line up."
+  ],
+  "tokens": [
+   "color.surface",
+   "color.accent",
+   "radius.card"
+  ],
+  "do": [
+   "Make the recommended plan clear without hiding the others"
+  ],
+  "dont": [
+   "Hidden fees",
+   "Pre-ticked add-ons"
+  ],
+  "related": [
+   "card",
+   "table"
+  ]
+ },
+ {
+  "id": "video",
+  "name": "Video",
+  "category": "media",
+  "purpose": "Plays moving images with controls.",
+  "aka": [
+   "Player"
+  ],
+  "anatomy": [
+   "video",
+   "controls",
+   "captions",
+   "transcript link"
+  ],
+  "variants": [
+   "inline",
+   "full-screen",
+   "background (muted, no essential content)"
+  ],
+  "states": [
+   "paused",
+   "playing",
+   "buffering",
+   "error"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "native video with captions track",
+   "keyboard": [
+    "Native controls are keyboard accessible"
+   ]
+  },
+  "content": [
+   "Captions and a transcript for speech"
+  ],
+  "tokens": [
+   "color.surface",
+   "radius.media"
+  ],
+  "do": [
+   "Never autoplay with sound; offer pause for anything that moves over 5 seconds"
+  ],
+  "dont": [
+   "Essential information only in video"
+  ],
+  "related": [
+   "image"
+  ]
+ },
+ {
+  "id": "rating",
+  "name": "Rating",
+  "category": "input",
+  "purpose": "Shows or collects a score, such as stars.",
+  "aka": [
+   "Stars",
+   "Review score"
+  ],
+  "anatomy": [
+   "icons",
+   "numeric value",
+   "count of ratings"
+  ],
+  "variants": [
+   "display",
+   "input"
+  ],
+  "states": [
+   "display",
+   "hover (input)",
+   "selected (input)"
+  ],
+  "a11y": {
+   "pattern": "https://www.w3.org/WAI/ARIA/apg/patterns/radio/",
+   "role": "display: text \"4.5 out of 5\"; input: radiogroup",
+   "keyboard": [
+    "Arrows choose a value"
+   ]
+  },
+  "content": [
+   "Show the number as text as well as stars"
+  ],
+  "tokens": [
+   "color.warning",
+   "color.muted"
+  ],
+  "do": [
+   "Show how many ratings the score is based on"
+  ],
+  "dont": [
+   "Stars without a number"
+  ],
+  "related": [
+   "radio-group"
+  ]
+ },
+ {
+  "id": "quantity-stepper",
+  "name": "Quantity stepper",
+  "category": "input",
+  "purpose": "Changes a small whole number, such as items in a cart.",
+  "aka": [
+   "Number input",
+   "Spin button"
+  ],
+  "anatomy": [
+   "decrease button",
+   "value field",
+   "increase button"
+  ],
+  "variants": [
+   "default",
+   "compact"
+  ],
+  "states": [
+   "default",
+   "at minimum",
+   "at maximum",
+   "disabled"
+  ],
+  "a11y": {
+   "pattern": "https://www.w3.org/WAI/ARIA/apg/patterns/spinbutton/",
+   "role": "spinbutton (or buttons around a text field)",
+   "keyboard": [
+    "Up and Down change the value by one step; Page Up and Page Down by a larger step",
+    "Home and End set the minimum and maximum"
+   ]
+  },
+  "content": [
+   "Name the buttons \"Decrease quantity\" and \"Increase quantity\""
+  ],
+  "tokens": [
+   "color.line",
+   "radius.control",
+   "size.control-sm",
+   "size.control-md",
+   "size.control-lg"
+  ],
+  "do": [
+   "Allow typing the number"
+  ],
+  "dont": [
+   "Buttons smaller than 24 by 24 px"
+  ],
+  "related": [
+   "text-field"
+  ]
+ },
+ {
+  "id": "skip-link",
+  "name": "Skip link",
+  "category": "navigation",
+  "purpose": "Lets keyboard users jump past repeated navigation to the main content.",
+  "aka": [
+   "Skip to content"
+  ],
+  "anatomy": [
+   "link",
+   "target"
+  ],
+  "variants": [
+   "default"
+  ],
+  "states": [
+   "hidden until focused",
+   "visible on focus"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "link to the main landmark",
+   "keyboard": [
+    "First tab stop on the page"
+   ]
+  },
+  "content": [
+   "Skip to main content"
+  ],
+  "tokens": [
+   "color.accent-ui",
+   "color.surface",
+   "focus.width",
+   "focus.offset",
+   "focus.color"
+  ],
+  "do": [
+   "Make it visible when focused"
+  ],
+  "dont": [
+   "Hiding it permanently"
+  ],
+  "related": [
+   "top-bar"
+  ]
+ },
+ {
+  "id": "phase-banner",
+  "name": "Phase banner",
+  "category": "feedback",
+  "purpose": "Says a service is new (alpha or beta) and asks for feedback.",
+  "aka": [
+   "Beta banner"
+  ],
+  "anatomy": [
+   "tag",
+   "message",
+   "feedback link"
+  ],
+  "variants": [
+   "alpha",
+   "beta"
+  ],
+  "states": [
+   "default"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "region",
+   "keyboard": [
+    "Standard"
+   ]
+  },
+  "content": [
+   "Link to a feedback route"
+  ],
+  "tokens": [
+   "color.info-tint",
+   "color.ink"
+  ],
+  "do": [
+   "Remove it when the service is stable"
+  ],
+  "dont": [
+   "Using it as a permanent excuse"
+  ],
+  "related": [
+   "banner"
+  ]
+ },
+ {
+  "id": "summary-list",
+  "name": "Summary list",
+  "category": "data",
+  "purpose": "Shows answers back to people before they submit, with change links.",
+  "aka": [
+   "Check your answers",
+   "Description list"
+  ],
+  "anatomy": [
+   "list of keys",
+   "values",
+   "change links"
+  ],
+  "variants": [
+   "default",
+   "without actions"
+  ],
+  "states": [
+   "default"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "dl with dt and dd",
+   "keyboard": [
+    "Change links are standard links"
+   ]
+  },
+  "content": [
+   "Change links say what they change (visually hidden text)"
+  ],
+  "tokens": [
+   "color.line",
+   "color.ink",
+   "color.muted"
+  ],
+  "do": [
+   "Use it before any irreversible submission"
+  ],
+  "dont": [
+   "Tables for key-value pairs"
+  ],
+  "related": [
+   "table"
+  ]
+ },
+ {
+  "id": "task-list",
+  "name": "Task list",
+  "category": "navigation",
+  "purpose": "Shows the tasks in a long transaction and their status.",
+  "aka": [
+   "Application overview"
+  ],
+  "anatomy": [
+   "list of tasks",
+   "status tags",
+   "links"
+  ],
+  "variants": [
+   "default"
+  ],
+  "states": [
+   "not started",
+   "in progress",
+   "completed",
+   "cannot start yet"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "list with links and status text",
+   "keyboard": [
+    "Standard links"
+   ]
+  },
+  "content": [
+   "Status in words"
+  ],
+  "tokens": [
+   "color.line",
+   "badge.*"
+  ],
+  "do": [
+   "Let people do tasks in any order where possible"
+  ],
+  "dont": [
+   "Hiding which tasks remain"
+  ],
+  "related": [
+   "stepper",
+   "summary-list"
+  ]
+ },
+ {
+  "id": "character-count",
+  "name": "Character count",
+  "category": "input",
+  "purpose": "Tells people how many characters or words they have left.",
+  "aka": [
+   "Word count"
+  ],
+  "anatomy": [
+   "textarea",
+   "count message"
+  ],
+  "variants": [
+   "characters",
+   "words"
+  ],
+  "states": [
+   "under limit",
+   "over limit"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "polite live region with throttled updates",
+   "keyboard": [
+    "Standard"
+   ]
+  },
+  "content": [
+   "'You have 20 characters remaining' / 'You have 5 characters too many'"
+  ],
+  "tokens": [
+   "color.muted",
+   "color.danger"
+  ],
+  "do": [
+   "Allow typing past the limit, then explain"
+  ],
+  "dont": [
+   "Hard-stopping input at the limit"
+  ],
+  "related": [
+   "textarea"
+  ]
+ },
+ {
+  "id": "cookie-banner",
+  "name": "Cookie banner",
+  "category": "feedback",
+  "purpose": "Asks for consent to optional cookies.",
+  "aka": [
+   "Consent banner"
+  ],
+  "anatomy": [
+   "message",
+   "accept button",
+   "reject button",
+   "settings link"
+  ],
+  "variants": [
+   "default"
+  ],
+  "states": [
+   "visible",
+   "answered"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "region with a heading, placed early in the page",
+   "keyboard": [
+    "Buttons reachable before other content"
+   ]
+  },
+  "content": [
+   "Equal weight for accept and reject"
+  ],
+  "tokens": [
+   "color.surface",
+   "color.ink",
+   "color.line"
+  ],
+  "do": [
+   "Reject as easy as accept, in one click"
+  ],
+  "dont": [
+   "Pre-ticked consent",
+   "Dark patterns"
+  ],
+  "related": [
+   "banner"
+  ]
+ },
+ {
+  "id": "panel",
+  "name": "Panel",
+  "category": "feedback",
+  "purpose": "Confirms the end of a transaction, such as a reference number.",
+  "aka": [
+   "Confirmation panel"
+  ],
+  "anatomy": [
+   "container",
+   "title",
+   "body (reference)"
+  ],
+  "variants": [
+   "success"
+  ],
+  "states": [
+   "default"
+  ],
+  "a11y": {
+   "pattern": null,
+   "role": "heading inside a region",
+   "keyboard": [
+    "Standard"
+   ]
+  },
+  "content": [
+   "Show the reference people need to keep"
+  ],
+  "tokens": [
+   "color.success",
+   "color.on-accent"
+  ],
+  "do": [
+   "Keep it at the top of the confirmation page"
+  ],
+  "dont": [
+   "Hiding the reference in body text"
+  ],
+  "related": [
+   "notification-banner"
+  ]
+ },
+ {
+  "id": "toolbar",
+  "name": "Toolbar",
+  "category": "action",
+  "purpose": "Groups related controls, such as formatting buttons.",
+  "aka": [
+   "Action bar"
+  ],
+  "anatomy": [
+   "container",
+   "groups",
+   "buttons",
+   "separators"
+  ],
+  "variants": [
+   "default",
+   "floating"
+  ],
+  "states": [
+   "default"
+  ],
+  "a11y": {
+   "pattern": "https://www.w3.org/WAI/ARIA/apg/patterns/toolbar/",
+   "role": "toolbar",
+   "keyboard": [
+    "Tab enters; arrows move between controls"
+   ]
+  },
+  "content": [],
+  "tokens": [
+   "color.surface",
+   "color.line",
+   "elevation.raised"
+  ],
+  "do": [
+   "Use one tab stop for the whole toolbar"
+  ],
+  "dont": [
+   "Long toolbars with no overflow menu"
+  ],
+  "related": [
+   "icon-button",
+   "menu"
+  ]
+ }
+]

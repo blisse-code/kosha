@@ -23,7 +23,7 @@
       "sanskrit": "manomaya",
       "devanagari": "मनोमय",
       "gloss": "the mind that arranges it",
-      "summary": "Research that holds up, design reasoning before any screen, and an atlas of styles to choose and blend from."
+      "summary": "Research that holds up, design reasoning before any screen, and an atlas of styles, palettes and type pairings to choose from, woven with any brand guide."
     },
     {
       "id": "judgement",
@@ -39,25 +39,120 @@
       "sanskrit": "ānandamaya",
       "devanagari": "आनन्दमय",
       "gloss": "the centre that holds it all",
-      "summary": "Builds the harness the other layers run inside."
+      "summary": "Builds what the other layers run inside: the design system and the harness."
     }
   ],
   "skills": [
-    { "name": "motion-design", "layer": "make" },
-    { "name": "presentation-design", "layer": "make", "source": { "repo": "blisse-code/presentation-design-skill", "path": "skill", "ref": "main" } },
-    { "name": "geometric-logo-blueprint", "layer": "make", "source": { "repo": "blisse-code/geometric-logo-blueprint", "path": "geometric-logo-blueprint", "ref": "main" } },
-    { "name": "cinematic-image-craft", "layer": "make" },
-    { "name": "emotional-prompt-craft", "layer": "make" },
-    { "name": "creative-standard", "layer": "make" },
-    { "name": "bespoke", "layer": "voice", "source": { "repo": "blisse-code/bespoke", "path": ".", "ref": "main", "exclude": ["README.md", "AGENTS.md", "scripts/validate_package.py"] } },
-    { "name": "project-storytelling", "layer": "voice" },
-    { "name": "headline-craft", "layer": "voice" },
-    { "name": "writing-standard", "layer": "voice" },
-    { "name": "design-styles", "layer": "think" },
-    { "name": "research-standard", "layer": "think" },
-    { "name": "design-standard", "layer": "think" },
-    { "name": "slop-guard", "layer": "judgement", "source": { "repo": "blisse-code/slop-guard", "path": ".", "ref": "main", "exclude": ["README.md", "package.json", "docs"] } },
-    { "name": "coding-standard", "layer": "judgement" },
-    { "name": "harness-atelier", "layer": "system", "source": { "repo": "blisse-code/harness-atelier", "path": "skills/harness-atelier", "ref": "main" } }
+    {
+      "name": "motion-design",
+      "layer": "make"
+    },
+    {
+      "name": "presentation-design",
+      "layer": "make",
+      "source": {
+        "repo": "blisse-code/presentation-design-skill",
+        "path": "skill",
+        "ref": "main"
+      }
+    },
+    {
+      "name": "geometric-logo-blueprint",
+      "layer": "make",
+      "source": {
+        "repo": "blisse-code/geometric-logo-blueprint",
+        "path": "geometric-logo-blueprint",
+        "ref": "main"
+      }
+    },
+    {
+      "name": "cinematic-image-craft",
+      "layer": "make"
+    },
+    {
+      "name": "emotional-prompt-craft",
+      "layer": "make"
+    },
+    {
+      "name": "creative-standard",
+      "layer": "make"
+    },
+    {
+      "name": "bespoke",
+      "layer": "voice",
+      "source": {
+        "repo": "blisse-code/bespoke",
+        "path": ".",
+        "ref": "main",
+        "exclude": [
+          "README.md",
+          "AGENTS.md",
+          "scripts/validate_package.py"
+        ]
+      }
+    },
+    {
+      "name": "project-storytelling",
+      "layer": "voice"
+    },
+    {
+      "name": "headline-craft",
+      "layer": "voice"
+    },
+    {
+      "name": "writing-standard",
+      "layer": "voice"
+    },
+    {
+      "name": "design-styles",
+      "layer": "think"
+    },
+    {
+      "name": "color-palette",
+      "layer": "think"
+    },
+    {
+      "name": "type-pairing",
+      "layer": "think"
+    },
+    {
+      "name": "research-standard",
+      "layer": "think"
+    },
+    {
+      "name": "design-standard",
+      "layer": "think"
+    },
+    {
+      "name": "slop-guard",
+      "layer": "judgement",
+      "source": {
+        "repo": "blisse-code/slop-guard",
+        "path": ".",
+        "ref": "main",
+        "exclude": [
+          "README.md",
+          "package.json",
+          "docs"
+        ]
+      }
+    },
+    {
+      "name": "coding-standard",
+      "layer": "judgement"
+    },
+    {
+      "name": "design-system",
+      "layer": "system"
+    },
+    {
+      "name": "harness-atelier",
+      "layer": "system",
+      "source": {
+        "repo": "blisse-code/harness-atelier",
+        "path": "skills/harness-atelier",
+        "ref": "main"
+      }
+    }
   ]
 }

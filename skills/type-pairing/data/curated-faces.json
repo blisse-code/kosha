@@ -1,0 +1,2127 @@
+{
+ "about": "Hand-curated paid and foundry families that no public snapshot lists. Design judgement: classes, scripts and notes are the curator's reading of each family, checked against the foundry's catalogue knowledge as of 2026-11. Script lists are the commonly sold set; confirm on the foundry site before licensing.",
+ "version": 1,
+ "faces": [
+  {
+   "family": "Acumin Pro",
+   "class": "neo-grotesque-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Acumin%20Pro",
+   "foundry": "Adobe Originals",
+   "note": "Slimbach's workhorse grotesque in many widths; a sound Helvetica substitute inside Creative Cloud."
+  },
+  {
+   "family": "Myriad Pro",
+   "class": "humanist-sans",
+   "category": "sans",
+   "scripts": [
+    "latin",
+    "cyrillic",
+    "greek"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Myriad%20Pro",
+   "foundry": "Adobe Originals",
+   "note": "The Adobe house humanist sans; open, even and calm in long UI text."
+  },
+  {
+   "family": "Minion Pro",
+   "class": "old-style-serif",
+   "category": "serif",
+   "scripts": [
+    "latin",
+    "cyrillic",
+    "greek"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Minion%20Pro",
+   "foundry": "Adobe Originals",
+   "note": "Slimbach's Aldine-rooted text serif; quiet, economical book face."
+  },
+  {
+   "family": "Adobe Garamond Pro",
+   "class": "old-style-serif",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Adobe%20Garamond%20Pro",
+   "foundry": "Adobe Originals",
+   "note": "Slimbach's 1989 reading of Garamond and Granjon; classic book text."
+  },
+  {
+   "family": "Garamond Premier Pro",
+   "class": "old-style-serif",
+   "category": "serif",
+   "scripts": [
+    "latin",
+    "cyrillic",
+    "greek"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Garamond%20Premier%20Pro",
+   "foundry": "Adobe Originals",
+   "note": "The fuller Garamond revival with optical sizes from caption to display."
+  },
+  {
+   "family": "Adobe Caslon Pro",
+   "class": "old-style-serif",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Adobe%20Caslon%20Pro",
+   "foundry": "Adobe Originals",
+   "note": "Carol Twombly's Caslon from the 18th-century specimens; sturdy English text."
+  },
+  {
+   "family": "Adobe Jenson Pro",
+   "class": "old-style-serif",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Adobe%20Jenson%20Pro",
+   "foundry": "Adobe Originals",
+   "note": "Venetian roman after Nicolas Jenson; warm, slanted stress, best for literary text."
+  },
+  {
+   "family": "Arno Pro",
+   "class": "old-style-serif",
+   "category": "serif",
+   "scripts": [
+    "latin",
+    "cyrillic",
+    "greek"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Arno%20Pro",
+   "foundry": "Adobe Originals",
+   "note": "Humanist text serif with optical sizes; wide language coverage for scholarly work."
+  },
+  {
+   "family": "Warnock Pro",
+   "class": "old-style-serif",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Warnock%20Pro",
+   "foundry": "Adobe Originals",
+   "note": "Sharp, slightly flared text serif with optical sizes."
+  },
+  {
+   "family": "Brioso Pro",
+   "class": "old-style-serif",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Brioso%20Pro",
+   "foundry": "Adobe Originals",
+   "note": "Calligraphic, pen-driven old-style; reads as written rather than typeset."
+  },
+  {
+   "family": "Ten Oldstyle",
+   "class": "old-style-serif",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Ten%20Oldstyle",
+   "foundry": "Adobe Originals",
+   "note": "Slimbach's late old-style with a strong italic."
+  },
+  {
+   "family": "Adobe Text Pro",
+   "class": "transitional-serif",
+   "category": "serif",
+   "scripts": [
+    "latin",
+    "cyrillic",
+    "greek"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Adobe%20Text%20Pro",
+   "foundry": "Adobe Originals",
+   "note": "Robert Slimbach's neutral transitional text face for documents and reports."
+  },
+  {
+   "family": "Utopia Std",
+   "class": "transitional-serif",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Utopia%20Std",
+   "foundry": "Adobe Originals",
+   "note": "Robert Slimbach's transitional serif with crisp contrast; solid for reports."
+  },
+  {
+   "family": "Kepler Std",
+   "class": "didone",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Kepler%20Std",
+   "foundry": "Adobe Originals",
+   "note": "Slimbach's modern (didone-family) face with optical sizes; display cuts are vivid."
+  },
+  {
+   "family": "Trajan Pro 3",
+   "class": "glyphic",
+   "category": "serif",
+   "scripts": [
+    "latin",
+    "cyrillic",
+    "greek"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Trajan%20Pro%203",
+   "foundry": "Adobe Originals",
+   "note": "Capitals from the Trajan column; capitals only, display use."
+  },
+  {
+   "family": "Lithos Pro",
+   "class": "glyphic",
+   "category": "display",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Lithos%20Pro",
+   "foundry": "Adobe Originals",
+   "note": "Carol Twombly's monoline Greek-inscription capitals; display only."
+  },
+  {
+   "family": "Chaparral Pro",
+   "class": "slab",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Chaparral%20Pro",
+   "foundry": "Adobe Originals",
+   "note": "Carol Twombly's humanist slab; friendly and readable."
+  },
+  {
+   "family": "Cronos Pro",
+   "class": "humanist-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Cronos%20Pro",
+   "foundry": "Adobe Originals",
+   "note": "Slimbach's calligraphic humanist sans with subtle flare."
+  },
+  {
+   "family": "Hypatia Sans Pro",
+   "class": "geometric-sans",
+   "category": "sans",
+   "scripts": [
+    "latin",
+    "cyrillic",
+    "greek"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Hypatia%20Sans%20Pro",
+   "foundry": "Adobe Originals",
+   "note": "Thomas Phinney's geometric sans with classical proportions."
+  },
+  {
+   "family": "Bickham Script Pro 3",
+   "class": "script",
+   "category": "handwriting",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Bickham%20Script%20Pro%203",
+   "foundry": "Adobe Originals",
+   "note": "Richard Lipton's formal English roundhand; invitations and display only."
+  },
+  {
+   "family": "Adobe Devanagari",
+   "class": "transitional-serif",
+   "category": "serif",
+   "scripts": [
+    "latin",
+    "devanagari"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Adobe%20Devanagari",
+   "foundry": "Adobe Originals",
+   "note": "Tiro Typeworks' Devanagari with a matching Latin; a careful text pairing in one family."
+  },
+  {
+   "family": "Adobe Arabic",
+   "class": "transitional-serif",
+   "category": "serif",
+   "scripts": [
+    "latin",
+    "arabic"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Adobe%20Arabic",
+   "foundry": "Adobe Originals",
+   "note": "Naskh text face by Tim Holloway with Latin; book and document setting."
+  },
+  {
+   "family": "Adobe Naskh",
+   "class": "transitional-serif",
+   "category": "serif",
+   "scripts": [
+    "latin",
+    "arabic"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Adobe%20Naskh",
+   "foundry": "Adobe Originals",
+   "note": "A newer Naskh designed for screen and print text."
+  },
+  {
+   "family": "Adobe Hebrew",
+   "class": "transitional-serif",
+   "category": "serif",
+   "scripts": [
+    "latin",
+    "hebrew"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Adobe%20Hebrew",
+   "foundry": "Adobe Originals",
+   "note": "Hebrew text face with matching Latin."
+  },
+  {
+   "family": "Kozuka Gothic Pr6N",
+   "class": "humanist-sans",
+   "category": "sans",
+   "scripts": [
+    "latin",
+    "japanese"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Kozuka%20Gothic%20Pr6N",
+   "foundry": "Adobe Originals",
+   "note": "Masahiko Kozuka's Japanese gothic; wide JIS coverage."
+  },
+  {
+   "family": "Kozuka Mincho Pr6N",
+   "class": "transitional-serif",
+   "category": "serif",
+   "scripts": [
+    "latin",
+    "japanese"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Kozuka%20Mincho%20Pr6N",
+   "foundry": "Adobe Originals",
+   "note": "The Mincho companion to Kozuka Gothic."
+  },
+  {
+   "family": "Ryo Gothic PlusN",
+   "class": "humanist-sans",
+   "category": "sans",
+   "scripts": [
+    "latin",
+    "japanese"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Ryo%20Gothic%20PlusN",
+   "foundry": "Adobe Originals",
+   "note": "Ryoko Nishizuka's soft-cornered Japanese gothic."
+  },
+  {
+   "family": "Futura PT",
+   "class": "geometric-sans",
+   "category": "sans",
+   "scripts": [
+    "latin",
+    "cyrillic"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Futura%20PT",
+   "foundry": "ParaType",
+   "note": "ParaType's Futura with Cyrillic; the practical licensed Futura in Creative Cloud."
+  },
+  {
+   "family": "Proxima Nova",
+   "class": "geometric-sans",
+   "category": "sans",
+   "scripts": [
+    "latin",
+    "cyrillic",
+    "greek"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Proxima%20Nova",
+   "foundry": "Mark Simonson Studio",
+   "note": "Mark Simonson's geometric-grotesque hybrid; a common web workhorse."
+  },
+  {
+   "family": "Brandon Grotesque",
+   "class": "geometric-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Brandon%20Grotesque",
+   "foundry": "HVD Fonts",
+   "note": "Hannes von Döhren's 1920s-flavoured geometric with small x-height; better as display than body."
+  },
+  {
+   "family": "Sofia Pro",
+   "class": "geometric-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Sofia%20Pro",
+   "foundry": "Mostardesign",
+   "note": "Mostardesign's round geometric sans."
+  },
+  {
+   "family": "Museo Sans",
+   "class": "geometric-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Museo%20Sans",
+   "foundry": "exljbris",
+   "note": "Jos Buivenga's low-contrast sans; friendly UI text."
+  },
+  {
+   "family": "Museo Slab",
+   "class": "slab",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Museo%20Slab",
+   "foundry": "exljbris",
+   "note": "Slab companion to Museo Sans."
+  },
+  {
+   "family": "Calluna",
+   "class": "old-style-serif",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Calluna",
+   "foundry": "exljbris",
+   "note": "Jos Buivenga's text serif with forward-leaning slab-like serifs."
+  },
+  {
+   "family": "Freight Text Pro",
+   "class": "transitional-serif",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Freight%20Text%20Pro",
+   "foundry": "GarageFonts",
+   "note": "Joshua Darden's text serif from a large superfamily with optical sizes."
+  },
+  {
+   "family": "Freight Display Pro",
+   "class": "didone",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Freight%20Display%20Pro",
+   "foundry": "GarageFonts",
+   "note": "High-contrast display member of the Freight superfamily."
+  },
+  {
+   "family": "Freight Sans Pro",
+   "class": "humanist-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Freight%20Sans%20Pro",
+   "foundry": "GarageFonts",
+   "note": "Sans member of the Freight superfamily; pairs within the family."
+  },
+  {
+   "family": "Nimbus Sans",
+   "class": "neo-grotesque-sans",
+   "category": "sans",
+   "scripts": [
+    "latin",
+    "cyrillic",
+    "greek"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Nimbus%20Sans",
+   "foundry": "URW Type Foundry",
+   "note": "URW's Helvetica-model grotesque; the closest licensed Helvetica in Creative Cloud."
+  },
+  {
+   "family": "Neue Haas Grotesk Display",
+   "class": "neo-grotesque-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Neue%20Haas%20Grotesk%20Display",
+   "foundry": "Linotype",
+   "note": "Christian Schwartz's restoration of the original Haas Grotesk drawings."
+  },
+  {
+   "family": "Neue Haas Unica",
+   "class": "neo-grotesque-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Neue%20Haas%20Unica",
+   "foundry": "Monotype",
+   "note": "Toshi Omagari's revival of Haas Unica, a Helvetica-Univers synthesis."
+  },
+  {
+   "family": "Aktiv Grotesk",
+   "class": "neo-grotesque-sans",
+   "category": "sans",
+   "scripts": [
+    "latin",
+    "cyrillic",
+    "greek",
+    "arabic",
+    "hebrew"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Aktiv%20Grotesk",
+   "foundry": "Dalton Maag",
+   "note": "Dalton Maag's neutral grotesque with wide script support."
+  },
+  {
+   "family": "Effra",
+   "class": "grotesque-sans",
+   "category": "sans",
+   "scripts": [
+    "latin",
+    "cyrillic",
+    "greek",
+    "arabic",
+    "hebrew"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Effra",
+   "foundry": "Dalton Maag",
+   "note": "Dalton Maag's warm grotesque with multi-script cuts."
+  },
+  {
+   "family": "Gill Sans Nova",
+   "class": "humanist-sans",
+   "category": "sans",
+   "scripts": [
+    "latin",
+    "cyrillic",
+    "greek"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Gill%20Sans%20Nova",
+   "foundry": "Monotype",
+   "note": "Monotype's expanded Gill Sans, carrying Eric Gill's British humanist sans."
+  },
+  {
+   "family": "P22 Underground",
+   "class": "humanist-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=P22%20Underground",
+   "foundry": "P22 Type Foundry",
+   "note": "P22's revival of Edward Johnston's London Underground lettering."
+  },
+  {
+   "family": "Benton Sans",
+   "class": "grotesque-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Benton%20Sans",
+   "foundry": "Font Bureau",
+   "note": "Tobias Frere-Jones and Cyrus Highsmith's News Gothic revival."
+  },
+  {
+   "family": "Interstate",
+   "class": "grotesque-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Interstate",
+   "foundry": "Font Bureau",
+   "note": "Tobias Frere-Jones's reading of US highway signage lettering."
+  },
+  {
+   "family": "Halyard Text",
+   "class": "grotesque-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Halyard%20Text",
+   "foundry": "Darden Studio",
+   "note": "Joshua Darden's grotesque with optical sizes."
+  },
+  {
+   "family": "Bodoni URW",
+   "class": "didone",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Bodoni%20URW",
+   "foundry": "URW Type Foundry",
+   "note": "URW's Bodoni; high contrast for display and fashion work."
+  },
+  {
+   "family": "Clarendon URW",
+   "class": "slab",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Clarendon%20URW",
+   "foundry": "URW Type Foundry",
+   "note": "URW's Clarendon; bracketed Victorian slab."
+  },
+  {
+   "family": "Mrs Eaves",
+   "class": "transitional-serif",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Mrs%20Eaves",
+   "foundry": "Emigre",
+   "note": "Zuzana Licko's low-x-height Baskerville interpretation; display and short text."
+  },
+  {
+   "family": "Filosofia",
+   "class": "didone",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Filosofia",
+   "foundry": "Emigre",
+   "note": "Zuzana Licko's Bodoni with softened contrast for text."
+  },
+  {
+   "family": "IvyMode",
+   "class": "didone",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=IvyMode",
+   "foundry": "Ivy Foundry",
+   "note": "Sharp high-contrast display serif from Ivy Foundry."
+  },
+  {
+   "family": "Lust",
+   "class": "didone",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Lust",
+   "foundry": "Positype",
+   "note": "Neil Summerour's ornate high-contrast display didone."
+  },
+  {
+   "family": "Mostra Nuova",
+   "class": "display",
+   "category": "display",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Mostra%20Nuova",
+   "foundry": "Mark Simonson Studio",
+   "note": "Mark Simonson's Art Deco poster capitals."
+  },
+  {
+   "family": "Orpheus Pro",
+   "class": "display",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Orpheus%20Pro",
+   "foundry": "Canada Type",
+   "note": "Canada Type's elegant 1920s display serif."
+  },
+  {
+   "family": "Bree",
+   "class": "humanist-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Bree",
+   "foundry": "TypeTogether",
+   "note": "TypeTogether's cursive-leaning upright sans; friendly brand text."
+  },
+  {
+   "family": "Adelle",
+   "class": "slab",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Adelle",
+   "foundry": "TypeTogether",
+   "note": "TypeTogether's editorial slab built for newspapers."
+  },
+  {
+   "family": "Adelle Sans",
+   "class": "humanist-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Adelle%20Sans",
+   "foundry": "TypeTogether",
+   "note": "Sans companion to Adelle."
+  },
+  {
+   "family": "Adelle Sans Devanagari",
+   "class": "humanist-sans",
+   "category": "sans",
+   "scripts": [
+    "latin",
+    "devanagari"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Adelle%20Sans%20Devanagari",
+   "foundry": "TypeTogether",
+   "note": "Devanagari extension of Adelle Sans; check the exact weights on Adobe Fonts."
+  },
+  {
+   "family": "Tisa Pro",
+   "class": "slab",
+   "category": "serif",
+   "scripts": [
+    "latin",
+    "cyrillic"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Tisa%20Pro",
+   "foundry": "Fontfabric",
+   "note": "Mitja Miklavčič's screen-friendly slab."
+  },
+  {
+   "family": "Tisa Sans Pro",
+   "class": "humanist-sans",
+   "category": "sans",
+   "scripts": [
+    "latin",
+    "cyrillic"
+   ],
+   "source": "adobe",
+   "license": "adobe-cc",
+   "free": false,
+   "url": "https://fonts.adobe.com/search?query=Tisa%20Sans%20Pro",
+   "foundry": "Fontfabric",
+   "note": "Sans companion to Tisa; open humanist forms."
+  },
+  {
+   "family": "Söhne",
+   "class": "grotesque-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://klim.co.nz",
+   "foundry": "Klim Type Foundry",
+   "note": "Kris Sowersby's memory of Akzidenz-Grotesk as seen in the New York subway."
+  },
+  {
+   "family": "Söhne Mono",
+   "class": "mono",
+   "category": "mono",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://klim.co.nz",
+   "foundry": "Klim Type Foundry",
+   "note": "Monospaced member of Söhne."
+  },
+  {
+   "family": "Founders Grotesk",
+   "class": "grotesque-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://klim.co.nz",
+   "foundry": "Klim Type Foundry",
+   "note": "Grotesque after Miller & Richard's early specimens."
+  },
+  {
+   "family": "National 2",
+   "class": "grotesque-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://klim.co.nz",
+   "foundry": "Klim Type Foundry",
+   "note": "Sturdy grotesque for UI and editorial use."
+  },
+  {
+   "family": "Calibre",
+   "class": "geometric-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://klim.co.nz",
+   "foundry": "Klim Type Foundry",
+   "note": "Geometric-grotesque with a sporting accent."
+  },
+  {
+   "family": "Untitled Sans",
+   "class": "neo-grotesque-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://klim.co.nz",
+   "foundry": "Klim Type Foundry",
+   "note": "A deliberately plain sans, designed to recede."
+  },
+  {
+   "family": "Tiempos Text",
+   "class": "transitional-serif",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://klim.co.nz",
+   "foundry": "Klim Type Foundry",
+   "note": "Compact newspaper serif; efficient body text."
+  },
+  {
+   "family": "Tiempos Headline",
+   "class": "transitional-serif",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://klim.co.nz",
+   "foundry": "Klim Type Foundry",
+   "note": "Display sibling of Tiempos Text."
+  },
+  {
+   "family": "Domaine Display",
+   "class": "didone",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://klim.co.nz",
+   "foundry": "Klim Type Foundry",
+   "note": "Sharp, high-contrast display serif."
+  },
+  {
+   "family": "Signifier",
+   "class": "transitional-serif",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://klim.co.nz",
+   "foundry": "Klim Type Foundry",
+   "note": "Digital reading of 17th-century Fell types."
+  },
+  {
+   "family": "GT America",
+   "class": "grotesque-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.grillitype.com",
+   "foundry": "Grilli Type",
+   "note": "Joins American gothic and European grotesque traditions; many widths."
+  },
+  {
+   "family": "GT America Mono",
+   "class": "mono",
+   "category": "mono",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.grillitype.com",
+   "foundry": "Grilli Type",
+   "note": "Monospaced GT America."
+  },
+  {
+   "family": "GT Walsheim",
+   "class": "geometric-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.grillitype.com",
+   "foundry": "Grilli Type",
+   "note": "Geometric sans after Otto Baumberger's poster lettering."
+  },
+  {
+   "family": "GT Sectra",
+   "class": "transitional-serif",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.grillitype.com",
+   "foundry": "Grilli Type",
+   "note": "Sharp, calligraphy-cut serif; display with character."
+  },
+  {
+   "family": "GT Super",
+   "class": "didone",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.grillitype.com",
+   "foundry": "Grilli Type",
+   "note": "Warm high-contrast display serif from 1970s magazine faces."
+  },
+  {
+   "family": "GT Alpina",
+   "class": "transitional-serif",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.grillitype.com",
+   "foundry": "Grilli Type",
+   "note": "Large serif family with typewriter and condensed cuts."
+  },
+  {
+   "family": "GT Maru",
+   "class": "rounded-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.grillitype.com",
+   "foundry": "Grilli Type",
+   "note": "Rounded sans inspired by Japanese maru gothic."
+  },
+  {
+   "family": "Graphik",
+   "class": "grotesque-sans",
+   "category": "sans",
+   "scripts": [
+    "latin",
+    "cyrillic",
+    "greek"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://commercialtype.com",
+   "foundry": "Commercial Type",
+   "note": "Christian Schwartz's plain grotesque; ubiquitous in tech branding."
+  },
+  {
+   "family": "Graphik Arabic",
+   "class": "grotesque-sans",
+   "category": "sans",
+   "scripts": [
+    "latin",
+    "arabic"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://commercialtype.com",
+   "foundry": "Commercial Type",
+   "note": "Arabic companion to Graphik by Khajag Apelian and Wael Morcos."
+  },
+  {
+   "family": "Atlas Grotesk",
+   "class": "grotesque-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://commercialtype.com",
+   "foundry": "Commercial Type",
+   "note": "Kai Bernau, Susana Carvalho and Christian Schwartz's mid-century grotesque."
+  },
+  {
+   "family": "Canela",
+   "class": "transitional-serif",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://commercialtype.com",
+   "foundry": "Commercial Type",
+   "note": "Miguel Reyes's serif that dissolves into a sans; elegant display."
+  },
+  {
+   "family": "Lyon Text",
+   "class": "transitional-serif",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://commercialtype.com",
+   "foundry": "Commercial Type",
+   "note": "Kai Bernau's text serif after Robert Granjon."
+  },
+  {
+   "family": "Publico Text",
+   "class": "transitional-serif",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://commercialtype.com",
+   "foundry": "Commercial Type",
+   "note": "Newspaper serif from the Publico superfamily."
+  },
+  {
+   "family": "Austin",
+   "class": "didone",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://commercialtype.com",
+   "foundry": "Commercial Type",
+   "note": "Paul Barnes's condensed-leaning Scotch-modern display."
+  },
+  {
+   "family": "Druk",
+   "class": "condensed-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://commercialtype.com",
+   "foundry": "Commercial Type",
+   "note": "Berton Hasebe's ultra-condensed heavy grotesque for headlines."
+  },
+  {
+   "family": "Guardian Egyptian",
+   "class": "slab",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://commercialtype.com",
+   "foundry": "Commercial Type",
+   "note": "Paul Barnes and Christian Schwartz's slab for The Guardian."
+  },
+  {
+   "family": "ABC Diatype",
+   "class": "grotesque-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://abcdinamo.com",
+   "foundry": "Dinamo",
+   "note": "Dinamo's neutral grotesque with mono and rounded variants."
+  },
+  {
+   "family": "ABC Favorit",
+   "class": "grotesque-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://abcdinamo.com",
+   "foundry": "Dinamo",
+   "note": "Quirky grotesque with typewriter traits."
+  },
+  {
+   "family": "ABC Monument Grotesk",
+   "class": "grotesque-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://abcdinamo.com",
+   "foundry": "Dinamo",
+   "note": "Grotesque after early 20th-century Dutch lettering."
+  },
+  {
+   "family": "ABC Whyte",
+   "class": "grotesque-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://abcdinamo.com",
+   "foundry": "Dinamo",
+   "note": "Grotesque with inktrap cuts."
+  },
+  {
+   "family": "ABC Oracle",
+   "class": "grotesque-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://abcdinamo.com",
+   "foundry": "Dinamo",
+   "note": "Soft grotesque with a triple-weight-axis system."
+  },
+  {
+   "family": "ABC Arizona",
+   "class": "transitional-serif",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://abcdinamo.com",
+   "foundry": "Dinamo",
+   "note": "Serif-to-sans family with flared and mixed variants."
+  },
+  {
+   "family": "PP Neue Montreal",
+   "class": "neo-grotesque-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://pangrampangram.com",
+   "foundry": "Pangram Pangram Foundry",
+   "note": "Neutral grotesque; free trial for personal use, paid licence for work."
+  },
+  {
+   "family": "PP Editorial New",
+   "class": "transitional-serif",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://pangrampangram.com",
+   "foundry": "Pangram Pangram Foundry",
+   "note": "Sharp editorial serif with ultralight cuts."
+  },
+  {
+   "family": "PP Neue Machina",
+   "class": "geometric-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://pangrampangram.com",
+   "foundry": "Pangram Pangram Foundry",
+   "note": "Wide, inktrapped geometric for tech display."
+  },
+  {
+   "family": "PP Mori",
+   "class": "grotesque-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://pangrampangram.com",
+   "foundry": "Pangram Pangram Foundry",
+   "note": "Clean grotesque for UI and branding."
+  },
+  {
+   "family": "PP Formula",
+   "class": "condensed-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://pangrampangram.com",
+   "foundry": "Pangram Pangram Foundry",
+   "note": "Condensed-to-extended display sans."
+  },
+  {
+   "family": "Fedra Sans",
+   "class": "humanist-sans",
+   "category": "sans",
+   "scripts": [
+    "latin",
+    "cyrillic",
+    "greek",
+    "arabic",
+    "devanagari",
+    "hebrew"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.typotheque.com",
+   "foundry": "Typotheque",
+   "note": "Peter Biľak's humanist sans with Arabic, Devanagari and Hebrew companions sold separately; confirm each script's licence on typotheque.com."
+  },
+  {
+   "family": "Fedra Serif",
+   "class": "transitional-serif",
+   "category": "serif",
+   "scripts": [
+    "latin",
+    "cyrillic",
+    "greek"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.typotheque.com",
+   "foundry": "Typotheque",
+   "note": "Serif partner of Fedra Sans."
+  },
+  {
+   "family": "Greta Text",
+   "class": "transitional-serif",
+   "category": "serif",
+   "scripts": [
+    "latin",
+    "cyrillic",
+    "greek",
+    "arabic"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.typotheque.com",
+   "foundry": "Typotheque",
+   "note": "Newspaper serif with an Arabic member; verify scripts per licence."
+  },
+  {
+   "family": "Lava",
+   "class": "transitional-serif",
+   "category": "serif",
+   "scripts": [
+    "latin",
+    "cyrillic",
+    "greek",
+    "devanagari",
+    "kannada",
+    "telugu"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.typotheque.com",
+   "foundry": "Typotheque",
+   "note": "Editorial serif with matched Indic members (Devanagari, Kannada, Telugu); verify the current script list."
+  },
+  {
+   "family": "Nara",
+   "class": "transitional-serif",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.typotheque.com",
+   "foundry": "Typotheque",
+   "note": "Text serif with a strong italic."
+  },
+  {
+   "family": "Neue Helvetica",
+   "class": "neo-grotesque-sans",
+   "category": "sans",
+   "scripts": [
+    "latin",
+    "cyrillic",
+    "greek"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.monotype.com/fonts",
+   "foundry": "Linotype",
+   "note": "The 1983 rationalised Helvetica family."
+  },
+  {
+   "family": "Helvetica Now",
+   "class": "neo-grotesque-sans",
+   "category": "sans",
+   "scripts": [
+    "latin",
+    "cyrillic",
+    "greek"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.monotype.com/fonts",
+   "foundry": "Monotype",
+   "note": "Monotype's 2019 redraw with optical sizes."
+  },
+  {
+   "family": "Univers Next",
+   "class": "neo-grotesque-sans",
+   "category": "sans",
+   "scripts": [
+    "latin",
+    "cyrillic",
+    "greek"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.monotype.com/fonts",
+   "foundry": "Linotype",
+   "note": "Adrian Frutiger's systematic grotesque, revised."
+  },
+  {
+   "family": "Frutiger",
+   "class": "humanist-sans",
+   "category": "sans",
+   "scripts": [
+    "latin",
+    "cyrillic",
+    "greek"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.monotype.com/fonts",
+   "foundry": "Linotype",
+   "note": "Adrian Frutiger's airport signage sans; the humanist reference."
+  },
+  {
+   "family": "Avenir Next",
+   "class": "geometric-sans",
+   "category": "sans",
+   "scripts": [
+    "latin",
+    "cyrillic",
+    "greek"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.monotype.com/fonts",
+   "foundry": "Linotype",
+   "note": "Frutiger and Akira Kobayashi's humanised geometric."
+  },
+  {
+   "family": "Futura Now",
+   "class": "geometric-sans",
+   "category": "sans",
+   "scripts": [
+    "latin",
+    "cyrillic",
+    "greek"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.monotype.com/fonts",
+   "foundry": "Monotype",
+   "note": "Monotype's expanded Futura."
+  },
+  {
+   "family": "Optima nova",
+   "class": "glyphic",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.monotype.com/fonts",
+   "foundry": "Linotype",
+   "note": "Hermann Zapf's flared sans, redrawn with Akira Kobayashi."
+  },
+  {
+   "family": "Gill Sans",
+   "class": "humanist-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.monotype.com/fonts",
+   "foundry": "Monotype",
+   "note": "Eric Gill's 1928 British humanist sans."
+  },
+  {
+   "family": "DIN Next",
+   "class": "grotesque-sans",
+   "category": "sans",
+   "scripts": [
+    "latin",
+    "cyrillic",
+    "greek"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.monotype.com/fonts",
+   "foundry": "Linotype",
+   "note": "Akira Kobayashi's family from the German DIN 1451 standard."
+  },
+  {
+   "family": "Times New Roman",
+   "class": "transitional-serif",
+   "category": "serif",
+   "scripts": [
+    "latin",
+    "cyrillic",
+    "greek"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.monotype.com/fonts",
+   "foundry": "Monotype",
+   "note": "Stanley Morison's 1932 newspaper serif; also a system font."
+  },
+  {
+   "family": "Monotype Baskerville",
+   "class": "transitional-serif",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.monotype.com/fonts",
+   "foundry": "Monotype",
+   "note": "Monotype's 1923 Baskerville."
+  },
+  {
+   "family": "Bembo Book",
+   "class": "old-style-serif",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.monotype.com/fonts",
+   "foundry": "Monotype",
+   "note": "Robin Nicholas's refined Bembo for book text."
+  },
+  {
+   "family": "Sabon Next",
+   "class": "old-style-serif",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.monotype.com/fonts",
+   "foundry": "Linotype",
+   "note": "Jan Tschichold's Garamond-based Sabon, redrawn by Jean François Porchez."
+  },
+  {
+   "family": "Palatino nova",
+   "class": "old-style-serif",
+   "category": "serif",
+   "scripts": [
+    "latin",
+    "cyrillic",
+    "greek"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.monotype.com/fonts",
+   "foundry": "Linotype",
+   "note": "Hermann Zapf's Palatino, revised with Akira Kobayashi."
+  },
+  {
+   "family": "Linotype Didot",
+   "class": "didone",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.monotype.com/fonts",
+   "foundry": "Linotype",
+   "note": "Adrian Frutiger's Didot; fashion and editorial display."
+  },
+  {
+   "family": "Rockwell",
+   "class": "slab",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.monotype.com/fonts",
+   "foundry": "Monotype",
+   "note": "Geometric slab of 1934."
+  },
+  {
+   "family": "Gotham",
+   "class": "geometric-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.typography.com",
+   "foundry": "Hoefler&Co",
+   "note": "Tobias Frere-Jones's architectural-signage geometric."
+  },
+  {
+   "family": "Gotham Rounded",
+   "class": "rounded-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.typography.com",
+   "foundry": "Hoefler&Co",
+   "note": "Rounded Gotham."
+  },
+  {
+   "family": "Whitney",
+   "class": "humanist-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.typography.com",
+   "foundry": "Hoefler&Co",
+   "note": "Humanist sans built for signage and small text."
+  },
+  {
+   "family": "Ideal Sans",
+   "class": "humanist-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.typography.com",
+   "foundry": "Hoefler&Co",
+   "note": "Calligraphic humanist sans."
+  },
+  {
+   "family": "Mercury Text",
+   "class": "transitional-serif",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.typography.com",
+   "foundry": "Hoefler&Co",
+   "note": "Robust newspaper text serif."
+  },
+  {
+   "family": "Chronicle Text",
+   "class": "transitional-serif",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.typography.com",
+   "foundry": "Hoefler&Co",
+   "note": "Scotch-roman text serif for small sizes."
+  },
+  {
+   "family": "Hoefler Text",
+   "class": "old-style-serif",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.typography.com",
+   "foundry": "Hoefler&Co",
+   "note": "Jonathan Hoefler's Garalde text face; ships with macOS."
+  },
+  {
+   "family": "Sentinel",
+   "class": "slab",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.typography.com",
+   "foundry": "Hoefler&Co",
+   "note": "Clarendon-rooted slab with a true italic."
+  },
+  {
+   "family": "Archer",
+   "class": "slab",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.typography.com",
+   "foundry": "Hoefler&Co",
+   "note": "Ball-terminal slab with a domestic warmth."
+  },
+  {
+   "family": "Operator Mono",
+   "class": "mono",
+   "category": "mono",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.typography.com",
+   "foundry": "Hoefler&Co",
+   "note": "Monospace with a cursive italic, loved by coders."
+  },
+  {
+   "family": "Kohinoor Devanagari",
+   "class": "humanist-sans",
+   "category": "sans",
+   "scripts": [
+    "latin",
+    "devanagari"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.indiantypefoundry.com",
+   "foundry": "Indian Type Foundry",
+   "note": "Satya Rajpurohit's Devanagari and Latin sans; ships on Apple platforms, licensed separately for web."
+  },
+  {
+   "family": "Kohinoor Bangla",
+   "class": "humanist-sans",
+   "category": "sans",
+   "scripts": [
+    "latin",
+    "bengali"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.indiantypefoundry.com",
+   "foundry": "Indian Type Foundry",
+   "note": "Bengali member of the Kohinoor family."
+  },
+  {
+   "family": "Kohinoor Telugu",
+   "class": "humanist-sans",
+   "category": "sans",
+   "scripts": [
+    "latin",
+    "telugu"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.indiantypefoundry.com",
+   "foundry": "Indian Type Foundry",
+   "note": "Telugu member of the Kohinoor family."
+  },
+  {
+   "family": "Kohinoor Gujarati",
+   "class": "humanist-sans",
+   "category": "sans",
+   "scripts": [
+    "latin",
+    "gujarati"
+   ],
+   "source": "foundry",
+   "license": "commercial",
+   "free": false,
+   "url": "https://www.indiantypefoundry.com",
+   "foundry": "Indian Type Foundry",
+   "note": "Gujarati member of the Kohinoor family."
+  },
+  {
+   "family": "Le Murmure",
+   "class": "condensed-sans",
+   "category": "display",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "OFL-1.1",
+   "free": true,
+   "url": "https://velvetyne.fr",
+   "foundry": "Velvetyne Type Foundry",
+   "note": "Jérémy Landes's sharp condensed display; free under OFL."
+  },
+  {
+   "family": "Sporting Grotesque",
+   "class": "grotesque-sans",
+   "category": "display",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "OFL-1.1",
+   "free": true,
+   "url": "https://velvetyne.fr",
+   "foundry": "Velvetyne Type Foundry",
+   "note": "Lucas Le Bihan's eccentric grotesque; free under OFL."
+  },
+  {
+   "family": "Avara",
+   "class": "didone",
+   "category": "display",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "OFL-1.1",
+   "free": true,
+   "url": "https://velvetyne.fr",
+   "foundry": "Velvetyne Type Foundry",
+   "note": "Raphaël Bastide's sharp display serif; free under OFL."
+  },
+  {
+   "family": "Basteleur",
+   "class": "old-style-serif",
+   "category": "display",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "OFL-1.1",
+   "free": true,
+   "url": "https://velvetyne.fr",
+   "foundry": "Velvetyne Type Foundry",
+   "note": "Keussel's display serif with odd, lively details; free under OFL."
+  },
+  {
+   "family": "Karrik",
+   "class": "grotesque-sans",
+   "category": "sans",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "OFL-1.1",
+   "free": true,
+   "url": "https://velvetyne.fr",
+   "foundry": "Velvetyne Type Foundry",
+   "note": "Jean-Baptiste Morizot and Lucas Le Bihan's sans with an alternative italic; free under OFL."
+  },
+  {
+   "family": "Terminal Grotesque",
+   "class": "display",
+   "category": "display",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "OFL-1.1",
+   "free": true,
+   "url": "https://velvetyne.fr",
+   "foundry": "Velvetyne Type Foundry",
+   "note": "Raphaël Bastide's pixel-edged grotesque; free under OFL."
+  },
+  {
+   "family": "Compagnon",
+   "class": "mono",
+   "category": "mono",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "OFL-1.1",
+   "free": true,
+   "url": "https://velvetyne.fr",
+   "foundry": "Velvetyne Type Foundry",
+   "note": "Typewriter-rooted family by a student collective; free under OFL."
+  },
+  {
+   "family": "VG5000",
+   "class": "display",
+   "category": "display",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "OFL-1.1",
+   "free": true,
+   "url": "https://velvetyne.fr",
+   "foundry": "Velvetyne Type Foundry",
+   "note": "Justin Bihan's pixel face after the Philips VG5000 computer; free under OFL."
+  },
+  {
+   "family": "Ortica",
+   "class": "transitional-serif",
+   "category": "serif",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "OFL-1.1",
+   "free": true,
+   "url": "https://www.collletttivo.it",
+   "foundry": "Collletttivo",
+   "note": "Serif with linear and angular variants; free from Collletttivo, check the licence file shipped with it."
+  },
+  {
+   "family": "Mazius Display",
+   "class": "didone",
+   "category": "display",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "OFL-1.1",
+   "free": true,
+   "url": "https://www.collletttivo.it",
+   "foundry": "Collletttivo",
+   "note": "High-contrast display serif; free from Collletttivo, check the licence file shipped with it."
+  },
+  {
+   "family": "Necto Mono",
+   "class": "mono",
+   "category": "mono",
+   "scripts": [
+    "latin"
+   ],
+   "source": "foundry",
+   "license": "OFL-1.1",
+   "free": true,
+   "url": "https://www.collletttivo.it",
+   "foundry": "Collletttivo",
+   "note": "Monospace display face; free from Collletttivo, check the licence file shipped with it."
+  }
+ ],
+ "league": {
+  "about": "Families from The League of Moveable Type already arrive through Google Fonts or Fontsource; the build only adds the foundry name and keeps that source.",
+  "foundry": "The League of Moveable Type",
+  "url": "https://www.theleagueofmoveabletype.com",
+  "families": [
+   "League Gothic",
+   "League Spartan",
+   "League Script",
+   "Orbitron",
+   "Raleway",
+   "Sorts Mill Goudy",
+   "Goudy Bookletter 1911",
+   "Fanwood Text",
+   "Linden Hill",
+   "Prociono",
+   "Knewave",
+   "Sniglet",
+   "Ostrich Sans",
+   "Chunk Five",
+   "Junction",
+   "League Mono",
+   "Blackout Midnight",
+   "Blackout Sunrise",
+   "Blackout Two AM"
+  ]
+ }
+}

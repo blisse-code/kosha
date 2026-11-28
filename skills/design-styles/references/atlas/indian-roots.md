@@ -165,7 +165,7 @@ Pierced stone, marble, wood or brick screens that filter light and air while giv
 
 **Influenced by:** [Islamic geometric pattern](world-traditions.md#islamic-geometric), [Nagara Temple Architecture](indian-roots.md#nagara-temple)  
 **Influenced:** [Indo-Saracenic Architecture](indian-roots.md#indo-saracenic)  
-**Related:** [Islamic geometric pattern](world-traditions.md#islamic-geometric), [Mughal Painting](indian-roots.md#mughal), [Zellige](world-traditions.md#zellige), [Ajrakh](indian-roots.md#ajrakh)  
+**Related:** [Islamic geometric pattern](world-traditions.md#islamic-geometric), [Mughal Painting](indian-roots.md#mughal), [Zellige](world-traditions.md#zellige), [Ajrakh](indian-roots.md#ajrakh), [Chinese window lattice](world-traditions.md#chinese-paper-architecture-lattice)  
 **Contrasts with:** [Brutalist Web Design](digital-ui.md#brutalist-web), [Grunge Typography](postwar-postmodern.md#grunge-typography)  
 **Blends well with:** [Minimalism](postwar-postmodern.md#minimalism), [Islamic geometric pattern](world-traditions.md#islamic-geometric), [Japandi](lifestyle-aesthetics.md#japandi), [Editorial Minimal](postwar-postmodern.md#editorial-minimal)
 
@@ -225,7 +225,7 @@ The northern order of Hindu temple building: a raised platform carries a sanctum
 **Cultural note:** Many are active temples; respect worship and avoid sensationalising sculpture.  
 
 **Influenced:** [Jali (Pierced Screen)](indian-roots.md#jali)  
-**Related:** [Dravida Temple Architecture](indian-roots.md#dravidian-temple), [Jali (Pierced Screen)](indian-roots.md#jali)  
+**Related:** [Dravida Temple Architecture](indian-roots.md#dravidian-temple), [Jali (Pierced Screen)](indian-roots.md#jali), [Khmer Angkor relief and ornament](world-traditions.md#khmer-angkor)  
 **Contrasts with:** [Brutalism (architecture)](postwar-postmodern.md#brutalism-architecture), [Flat Design](digital-ui.md#flat-design)  
 **Blends well with:** [Engraving](techniques-type.md#engraving), [Editorial Minimal](postwar-postmodern.md#editorial-minimal)
 
@@ -284,7 +284,7 @@ The Indian canons of proportion and layout. Shilpa texts set the measures of ico
 **Cultural note:** Living sacred knowledge held by sthapati lineages; present it as a design canon, not pseudo-science, and do not claim outcomes.  
 
 **Influenced:** [Dravida Temple Architecture](indian-roots.md#dravidian-temple), [Nagara Temple Architecture](indian-roots.md#nagara-temple), [Kerala Mural Painting](indian-roots.md#kerala-mural)  
-**Related:** [Jali (Pierced Screen)](indian-roots.md#jali), [Kolam and Rangoli](indian-roots.md#kolam-rangoli), [Thangka Painting](indian-roots.md#thangka)  
+**Related:** [Jali (Pierced Screen)](indian-roots.md#jali), [Kolam and Rangoli](indian-roots.md#kolam-rangoli), [Thangka Painting](indian-roots.md#thangka), [Khmer Angkor relief and ornament](world-traditions.md#khmer-angkor)  
 **Contrasts with:** [Deconstructivism](postwar-postmodern.md#deconstructivism), [Grunge Typography](postwar-postmodern.md#grunge-typography)  
 **Blends well with:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Blueprint](techniques-type.md#blueprint), [Islamic geometric pattern](world-traditions.md#islamic-geometric)
 
@@ -343,7 +343,7 @@ The southern order of Hindu temple building: a stepped, pyramidal vimana over th
 **Cultural note:** Living places of worship; avoid using sanctum or deity imagery casually, and follow photo rules at sites.  
 
 **Influenced:** [Thanjavur (Tanjore) Painting](indian-roots.md#tanjore), [Kerala Mural Painting](indian-roots.md#kerala-mural), [Kolam and Rangoli](indian-roots.md#kolam-rangoli)  
-**Related:** [Nagara Temple Architecture](indian-roots.md#nagara-temple), [Kerala Mural Painting](indian-roots.md#kerala-mural), [Thanjavur (Tanjore) Painting](indian-roots.md#tanjore)  
+**Related:** [Nagara Temple Architecture](indian-roots.md#nagara-temple), [Kerala Mural Painting](indian-roots.md#kerala-mural), [Thanjavur (Tanjore) Painting](indian-roots.md#tanjore), [Lai Thai](world-traditions.md#lai-thai), [Khmer Angkor relief and ornament](world-traditions.md#khmer-angkor)  
 **Contrasts with:** [Minimalism](postwar-postmodern.md#minimalism), [Japandi](lifestyle-aesthetics.md#japandi)  
 **Blends well with:** [Engraving](techniques-type.md#engraving), [Letterpress](techniques-type.md#letterpress), [Editorial Minimal](postwar-postmodern.md#editorial-minimal)
 
@@ -458,7 +458,7 @@ Weaving in which warp, weft or both (double ikat) are tied and dyed before weavi
 **Accessibility:** Blurred edges reduce legibility of any text set on it; use as background only.  
 **Cultural note:** Multiple GI-protected weaving communities; a genuine patola takes months, so name the weaving family and do not call prints 'patola'.  
 
-**Related:** [Bandhani](indian-roots.md#bandhani), [Ajrakh](indian-roots.md#ajrakh), [Pixel Art](digital-ui.md#pixel-art)  
+**Related:** [Bandhani](indian-roots.md#bandhani), [Ajrakh](indian-roots.md#ajrakh), [Pixel Art](digital-ui.md#pixel-art), [Shibori](world-traditions.md#shibori)  
 **Contrasts with:** [Art Nouveau](modern-movements.md#art-nouveau), [Watercolour](techniques-type.md#watercolor)  
 **Blends well with:** [Pixel Art](digital-ui.md#pixel-art), [Modular Typography](techniques-type.md#modular-typography), [Bauhaus](modern-movements.md#bauhaus)
 
@@ -875,7 +875,7 @@ Court painting of the Mughal emperors, fusing Persian line and colour with India
 
 **Influenced by:** [Persian miniature](world-traditions.md#persian-miniature), [Renaissance](historic.md#renaissance)  
 **Influenced:** [Rajput (Rajasthani) Painting](indian-roots.md#rajput-miniature), [Pahari Painting](indian-roots.md#pahari-miniature), [Company Painting](indian-roots.md#company-school), [Pichwai (Nathdwara) Painting](indian-roots.md#pichwai)  
-**Related:** [Persian miniature](world-traditions.md#persian-miniature), [Islamic geometric pattern](world-traditions.md#islamic-geometric), [Jali (Pierced Screen)](indian-roots.md#jali)  
+**Related:** [Persian miniature](world-traditions.md#persian-miniature), [Islamic geometric pattern](world-traditions.md#islamic-geometric), [Jali (Pierced Screen)](indian-roots.md#jali), [Tezhip (Ottoman illumination)](world-traditions.md#tezhip)  
 **Contrasts with:** [Minimalism](postwar-postmodern.md#minimalism), [Flat Design](digital-ui.md#flat-design), [Brutalism (architecture)](postwar-postmodern.md#brutalism-architecture)  
 **Blends well with:** [Luxury Typography](techniques-type.md#luxury-typography), [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Engraving](techniques-type.md#engraving)
 
@@ -993,7 +993,7 @@ Resist dyeing in which tiny points of cloth are pinched and bound with thread be
 **Accessibility:** Fine dots create visual noise; keep text off the pattern.  
 **Cultural note:** Wedding and community cloth with GI status; colour and motif carry meaning, so credit Khatri makers and avoid printed fakes.  
 
-**Related:** [Ajrakh](indian-roots.md#ajrakh), [Phulkari](indian-roots.md#phulkari), [Ikat and Patola](indian-roots.md#ikat-patola)  
+**Related:** [Ajrakh](indian-roots.md#ajrakh), [Phulkari](indian-roots.md#phulkari), [Ikat and Patola](indian-roots.md#ikat-patola), [Shibori](world-traditions.md#shibori)  
 **Contrasts with:** [Minimalism](postwar-postmodern.md#minimalism), [Dark Academia](lifestyle-aesthetics.md#dark-academia)  
 **Blends well with:** [Pop Art](postwar-postmodern.md#pop-art), [Memphis](postwar-postmodern.md#memphis), [Editorial Minimal](postwar-postmodern.md#editorial-minimal)
 
@@ -1461,7 +1461,7 @@ Running-stitch embroidery that layers worn saris and dhotis into quilts and wrap
 **Accessibility:** Fine stitched texture is low-contrast behind text; treat it as background only with a solid overlay.  
 **Cultural note:** Women's domestic and GI-registered craft shared across West Bengal and Bangladesh; credit the makers and avoid machine imitations sold as kantha.  
 
-**Related:** [Phulkari](indian-roots.md#phulkari), [Chikankari](indian-roots.md#chikankari), [Kalighat Painting](indian-roots.md#kalighat-pat), [Madhubani (Mithila) Painting](indian-roots.md#madhubani)  
+**Related:** [Phulkari](indian-roots.md#phulkari), [Chikankari](indian-roots.md#chikankari), [Kalighat Painting](indian-roots.md#kalighat-pat), [Madhubani (Mithila) Painting](indian-roots.md#madhubani), [Sashiko and Boro](world-traditions.md#sashiko-boro)  
 **Contrasts with:** [Neo-Brutalism](digital-ui.md#neo-brutalism), [Glassmorphism](digital-ui.md#glassmorphism)  
 **Blends well with:** [Cottagecore](lifestyle-aesthetics.md#cottagecore), [Wabi-sabi](world-traditions.md#wabi-sabi), [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Scrapbook](lifestyle-aesthetics.md#scrapbook)
 
@@ -2238,7 +2238,7 @@ Modern architecture remade for Indian climate, materials and ways of living afte
 
 **Influenced by:** [Bauhaus](modern-movements.md#bauhaus), [Brutalism (architecture)](postwar-postmodern.md#brutalism-architecture), [Jali (Pierced Screen)](indian-roots.md#jali), [Dravida Temple Architecture](indian-roots.md#dravidian-temple), [Nagara Temple Architecture](indian-roots.md#nagara-temple)  
 **Influenced:** [Indian Design-School Modernism (NID and IDC era)](indian-roots.md#nid-indian-graphic-design)  
-**Related:** [Indian Modernism](indian-roots.md#indian-modernism), [Brutalism (architecture)](postwar-postmodern.md#brutalism-architecture), [Jali (Pierced Screen)](indian-roots.md#jali), [Shilpa Shastra and Vastu Canons](indian-roots.md#shilpa-shastra-vastu), [Mingei](world-traditions.md#mingei)  
+**Related:** [Indian Modernism](indian-roots.md#indian-modernism), [Brutalism (architecture)](postwar-postmodern.md#brutalism-architecture), [Jali (Pierced Screen)](indian-roots.md#jali), [Shilpa Shastra and Vastu Canons](indian-roots.md#shilpa-shastra-vastu), [Mingei](world-traditions.md#mingei), [Brazilian Tropical Modernism](modern-movements.md#brazilian-tropical-modernism)  
 **Contrasts with:** [Indo-Saracenic Architecture](indian-roots.md#indo-saracenic), [Rococo](historic.md#rococo), [Y2K Aesthetic](digital-ui.md#y2k)  
 **Blends well with:** [Bauhaus Typography](techniques-type.md#bauhaus-typography), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Jali (Pierced Screen)](indian-roots.md#jali)
 

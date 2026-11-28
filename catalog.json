@@ -37,9 +37,11 @@
       "sanskrit": "manomaya",
       "devanagari": "मनोमय",
       "gloss": "the mind that arranges it",
-      "summary": "Research that holds up, design reasoning before any screen, and an atlas of styles to choose and blend from.",
+      "summary": "Research that holds up, design reasoning before any screen, and an atlas of styles, palettes and type pairings to choose from, woven with any brand guide.",
       "skills": [
         "design-styles",
+        "color-palette",
+        "type-pairing",
         "research-standard",
         "design-standard"
       ]
@@ -62,8 +64,9 @@
       "sanskrit": "ānandamaya",
       "devanagari": "आनन्दमय",
       "gloss": "the centre that holds it all",
-      "summary": "Builds the harness the other layers run inside.",
+      "summary": "Builds what the other layers run inside: the design system and the harness.",
       "skills": [
+        "design-system",
         "harness-atelier"
       ]
     }
@@ -219,14 +222,40 @@
     {
       "name": "design-styles",
       "layer": "think",
-      "description": "Choose, blend and apply visual styles with taste, for any design or creative work, from a sourced knowledge graph of 200+ styles across history, movements, digital UI, lifestyle aesthetics, world craft traditions and Indian roots (Mughal and Rajput miniature, Madhubani, Warli, Gond, Kalamkari, Ajrakh, Indo-Saracenic, Indian modernism and more). Use whenever someone asks for a look, a direction, a moodboard, an art direction, a visual identity, a UI style, an image or video prompt, or says \"make it feel like...\", \"what style fits this?\", \"mix X with Y\", \"it looks generic\", \"give me three directions\", or names any style (Bauhaus, Art Deco, Memphis, Japandi, glassmorphism, neo-brutalism, cottagecore, vaporwave, Swiss, wabi-sabi and so on). Turns a purpose into an anchor style, an accent and a seasoning, translates the blend into type, colour, layout, texture, imagery and motion decisions, and critiques it for clichés, accessibility and respectful use of cultural traditions. Ships a read-only graph tool, scripts/style-graph.mjs, with no dependencies.",
+      "description": "Choose, blend and apply visual styles with taste for any design or creative work, from a sourced knowledge graph of 270+ styles: history, movements, digital UI, lifestyle aesthetics, Indian roots (Madhubani, Warli, Kalamkari, Indo-Saracenic, Indian modernism) and world traditions (kintsugi, Rinpa, shodō, Chinese calligraphy, Iznik, Mexican muralism and more). Use when someone asks for a look, direction, moodboard, art direction, identity, UI style or image prompt, says \"make it feel like...\", \"what style fits?\", \"mix X with Y\" or \"it looks generic\", or names a style. Turns a purpose into an anchor, an accent and a seasoning, translates the blend into type, colour, layout, texture, imagery and motion, and critiques it for clichés, accessibility and respect for living traditions. Reads a brand guide in any format and weaves it with a style: the brand keeps its colours, fonts and rules; the style decides how they are used. Read-only tools, no dependencies.",
       "version": null,
       "license": "MIT",
       "holder": "2026 Chiranjeet Banerjee (Blisse Code)",
       "source": null,
-      "files": 21,
-      "bytes": 3547337,
-      "hash": "c809c9c83f07e0b9",
+      "files": 25,
+      "bytes": 4052414,
+      "hash": "48853dfef16da551",
+      "dotfiles": {}
+    },
+    {
+      "name": "color-palette",
+      "layer": "think",
+      "description": "Build, check and hand off colour palettes for any interface, brand, illustration, deck or print work, from a design style, a brand guide or a few colours. Use whenever someone asks for a palette, colour scheme, brand colours, dark mode, tints and shades, a colour ramp, design tokens for colour, \"is this accessible?\", \"what goes with this colour?\", \"make it feel warmer\", or when a brand's colours must become a working UI palette. Keeps a brand's colours exactly and derives everything else: ground, surface, ink, muted text, lines, accent for text, for UI and for buttons, secondary and the four signal colours, in light and dark, each checked against WCAG 2.2 (with APCA as guidance) and simulated for protan, deutan and tritan colour vision. Exports CSS custom properties and Design Tokens (DTCG). Works with the design-styles atlas (a style's colours become a full palette) and type-pairing. Ships a read-only tool, scripts/palette.mjs, with no dependencies.",
+      "version": null,
+      "license": "MIT",
+      "holder": "2026 Chiranjeet Banerjee (Blisse Code)",
+      "source": null,
+      "files": 11,
+      "bytes": 154684,
+      "hash": "f3184ce0074de36e",
+      "dotfiles": {}
+    },
+    {
+      "name": "type-pairing",
+      "layer": "think",
+      "description": "Choose and justify typefaces for any design work, from a merged library of about 2,250 families (Google Fonts, Fontshare, Fontsource, Adobe Fonts, foundries) with curated classes, scripts, weights, axes and licences. Use whenever someone asks for a font pairing or typography system, says \"what font goes with X?\", \"is this pairing any good?\", \"our brand font is X\", \"find a free alternative to Helvetica or Gotham\", needs Hindi, Devanagari, Tamil, Bengali, Arabic, Urdu, CJK or Thai type, a type scale, fluid clamp() sizes, display, body and mono faces, a CSS font stack, or licence advice (OFL, Fontshare ITF-FFL, Adobe Fonts, commercial). Keeps a brand's own font and finds companions, names matched script partners, warns about over-used defaults such as Inter, Roboto and Poppins, and works with design-styles and color-palette. Ships a read-only tool, scripts/type-pair.mjs, with no dependencies.",
+      "version": null,
+      "license": "MIT",
+      "holder": "2026 Chiranjeet Banerjee (Blisse Code)",
+      "source": null,
+      "files": 16,
+      "bytes": 994115,
+      "hash": "bc656ad20dd4aa26",
       "dotfiles": {}
     },
     {
@@ -286,6 +315,19 @@
       "files": 2,
       "bytes": 5962,
       "hash": "c9c4da518ae31736",
+      "dotfiles": {}
+    },
+    {
+      "name": "design-system",
+      "layer": "system",
+      "description": "Plan, build, document, audit and evolve a design system in any tool (Figma, Framer or code), drawing on what the best consumer, enterprise and public-sector systems of the last two decades got right and wrong. Use when someone wants a design system, a component library, design tokens, a UI kit, theming or multi-brand support, dark mode across a product, component specs or docs, a Figma library, or asks \"how should we structure our tokens?\", \"which components do we need?\", \"turn our brand guide into a system\" or \"audit our design system\". Connects a brief, a product context, a brand guide and a design style into three-tier tokens (DTCG, CSS, Tailwind, Figma variables), a component inventory by context, spec pages bound to the tokens, build steps for Figma, Framer and React, documentation, governance and an AI-assisted workflow with human checkpoints. Works with design-styles, color-palette, type-pairing and motion-design. Read-only tool, no dependencies.",
+      "version": null,
+      "license": "MIT",
+      "holder": "2026 Chiranjeet Banerjee (Blisse Code)",
+      "source": null,
+      "files": 29,
+      "bytes": 280796,
+      "hash": "3226febdd3a9fb4c",
       "dotfiles": {}
     },
     {

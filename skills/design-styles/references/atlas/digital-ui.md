@@ -46,7 +46,7 @@ Art made by designing a system, usually code, that produces the work with some a
 **Clichés to avoid:** default Perlin flow field; rainbow noise blob background; NFT-style randomised avatars  
 **Accessibility:** Animated generative backgrounds can distract and trigger motion sensitivity; honour reduced motion and keep text contrast stable.  
 
-**Influenced by:** [Constructivism](modern-movements.md#constructivism), [Op Art](postwar-postmodern.md#op-art), [Minimalism](postwar-postmodern.md#minimalism), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international)  
+**Influenced by:** [Constructivism](modern-movements.md#constructivism), [Op Art](postwar-postmodern.md#op-art), [Minimalism](postwar-postmodern.md#minimalism), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Chinese window lattice](world-traditions.md#chinese-paper-architecture-lattice)  
 **Influenced:** [Aurora Gradient](digital-ui.md#aurora-gradient), [Glitch Art](digital-ui.md#glitch-art), [Low Poly](digital-ui.md#low-poly)  
 **Related:** [Op Art](postwar-postmodern.md#op-art), [ASCII Art](digital-ui.md#ascii-art), [Glitch Art](digital-ui.md#glitch-art)  
 **Contrasts with:** [Arts and Crafts](modern-movements.md#arts-and-crafts), [Art Brut](modern-movements.md#art-brut), [Watercolour](techniques-type.md#watercolor)  
@@ -211,7 +211,7 @@ An aesthetic borrowed from command-line terminals: light monospace text on near-
 **It never:** light pastel themes; decorative illustration; soft drop shadows; proportional serif body text.
 
 **Starting colours:** `#0d1117` ground (terminal near-black) · `#e6edf3` ink (foreground grey-white) · `#3fb950` accent (phosphor green) · `#d29922` secondary (amber) · `#79c0ff` secondary (keyword blue) · `#f85149` signal (error red)  
-**Typefaces:** JetBrains Mono for body (free: JetBrains Mono), code-first monospace; IBM Plex Mono for body (free: IBM Plex Mono), neutral monospace; Berkeley Mono for display (free: Commit Mono), refined commercial monospace; VT323 for display (free: VT323), bitmap terminal accent  
+**Typefaces:** JetBrains Mono for body (free: JetBrains Mono), code-first monospace; IBM Plex Mono for body (free: IBM Plex Mono), neutral monospace; Berkeley Mono for display (free: JetBrains Mono), refined commercial monospace; Commit Mono is open source (OFL) but not on Google Fonts; VT323 for display (free: VT323), bitmap terminal accent  
 **Proportions and system:** character grid, 1ch spacing; line height 1.4-1.6; 80-120 character line length; 1px borders at 10-20% white
 
 | Palette | Type | Composition | Texture and material | Motifs | Motion |
@@ -350,7 +350,7 @@ A technique of drawing images pixel by pixel on a low-resolution grid with limit
 **Influenced by:** [ASCII Art](digital-ui.md#ascii-art), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international)  
 **Influenced:** [Low Poly](digital-ui.md#low-poly), [Vaporwave](digital-ui.md#vaporwave)  
 **Related:** [ASCII Art](digital-ui.md#ascii-art), [Low Poly](digital-ui.md#low-poly), [Isometric Illustration](techniques-type.md#isometric)  
-**Contrasts with:** [Watercolour](techniques-type.md#watercolor), [Glassmorphism](digital-ui.md#glassmorphism), [Ethereal](digital-ui.md#ethereal)  
+**Contrasts with:** [Watercolour](techniques-type.md#watercolor), [Glassmorphism](digital-ui.md#glassmorphism), [Ethereal](digital-ui.md#ethereal), [Shodo (Japanese calligraphy)](techniques-type.md#shodo), [Ebru (Turkish marbling)](world-traditions.md#ebru)  
 **Blends well with:** [Synthwave](digital-ui.md#synthwave), [Neo-Brutalism](digital-ui.md#neo-brutalism), [Isometric Illustration](techniques-type.md#isometric), [Cybercore](digital-ui.md#cybercore)
 
 **Blend treatments**
@@ -472,7 +472,7 @@ A mood more than a movement: soft-focus, luminous, weightless imagery with pale 
 
 **Influenced by:** [Surrealism](modern-movements.md#surrealism), [Impressionism](modern-movements.md#impressionism), [Art Nouveau](modern-movements.md#art-nouveau)  
 **Related:** [Aurora Gradient](digital-ui.md#aurora-gradient), [Glassmorphism](digital-ui.md#glassmorphism), [Neo-Frutiger Aero](digital-ui.md#neo-frutiger-aero)  
-**Contrasts with:** [Neo-Brutalism](digital-ui.md#neo-brutalism), [Cyberpunk](digital-ui.md#cyberpunk), [Brutalist Web Design](digital-ui.md#brutalist-web)  
+**Contrasts with:** [Neo-Brutalism](digital-ui.md#neo-brutalism), [Cyberpunk](digital-ui.md#cyberpunk), [Brutalist Web Design](digital-ui.md#brutalist-web), [Chinese seal carving](world-traditions.md#chinese-seal-carving)  
 **Blends well with:** [Aurora Gradient](digital-ui.md#aurora-gradient), [Glassmorphism](digital-ui.md#glassmorphism), [Watercolour](techniques-type.md#watercolor), [Editorial Minimal](postwar-postmodern.md#editorial-minimal)
 
 **Blend treatments**
@@ -635,7 +635,7 @@ A historical period of the web, now also an aesthetic: hand-coded personal homep
 **It never:** responsive card grids; modern web fonts; smooth CSS animation; large hero photography.
 
 **Starting colours:** `#000033` ground (starfield navy) · `#ffffff` ink (white) · `#ffff00` accent (web-safe yellow) · `#00ffff` secondary (web-safe cyan) · `#ff00ff` secondary (web-safe magenta) · `#0000ff` signal (default link blue)  
-**Typefaces:** Times New Roman for body (free: Tinos), browser default; Comic Sans MS for display (free: Comic Neue), Vincent Connare's casual face, ubiquitous on personal pages; Verdana for body (free: DejaVu Sans), Matthew Carter's screen face  
+**Typefaces:** Times New Roman for body (free: Tinos), browser default; Comic Sans MS for display (free: Comic Neue), Vincent Connare's casual face, ubiquitous on personal pages; Verdana for body (free: Noto Sans), Matthew Carter's screen face; DejaVu Sans is open source but not on Google Fonts  
 **Proportions and system:** 600-800px fixed-width layouts; 88x31 buttons and 468x60 banners; web-safe 216-colour palette; centred alignment as default
 
 | Palette | Type | Composition | Texture and material | Motifs | Motion |
@@ -833,7 +833,7 @@ A retrospective internet-era label for turn-of-the-millennium techno-optimism: c
 **Influenced by:** [Space Age](postwar-postmodern.md#space-age), [Atomic Age](postwar-postmodern.md#atomic-age), [Psychedelic](postwar-postmodern.md#psychedelic)  
 **Influenced:** [Frutiger Aero](digital-ui.md#frutiger-aero), [Cybercore](digital-ui.md#cybercore), [Aqua](digital-ui.md#aqua)  
 **Related:** [Aqua](digital-ui.md#aqua), [Cybercore](digital-ui.md#cybercore), [Frutiger Aero](digital-ui.md#frutiger-aero), [Vaporwave](digital-ui.md#vaporwave)  
-**Contrasts with:** [Minimalism](postwar-postmodern.md#minimalism), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Brutalist Web Design](digital-ui.md#brutalist-web)  
+**Contrasts with:** [Minimalism](postwar-postmodern.md#minimalism), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Brutalist Web Design](digital-ui.md#brutalist-web), [Kintsugi](world-traditions.md#kintsugi), [Khmer Angkor relief and ornament](world-traditions.md#khmer-angkor)  
 **Blends well with:** [Cybercore](digital-ui.md#cybercore), [Pixel Art](digital-ui.md#pixel-art), [Kawaii](lifestyle-aesthetics.md#kawaii)
 
 **Blend treatments**
@@ -995,7 +995,7 @@ A retrospective internet label for mid-2000s corporate tech optimism: glossy gla
 **It never:** dark dystopian moods; flat matte surfaces; grunge or distressed textures; monochrome palettes.
 
 **Starting colours:** `#f2fbff` ground (cloud white) · `#0b3a5c` ink (deep water blue) · `#3fb6f0` accent (sky blue) · `#3fd1c9` secondary (aqua) · `#64c13a` secondary (leaf green) · `#c6f23a` signal (lime)  
-**Typefaces:** Frutiger for display (free: Source Sans 3), the humanist sans the style is named after; Segoe UI for body (free: Selawik), Windows Vista and 7 system face; Myriad for body (free: PT Sans), humanist sans of the Mac and print side of the era  
+**Typefaces:** Frutiger for display (free: Source Sans 3), the humanist sans the style is named after; Segoe UI for body (free: Noto Sans), Windows Vista and 7 system face; Selawik, Microsoft’s open-source Segoe UI fallback, is closer but is not on Google Fonts; Myriad for body (free: PT Sans), humanist sans of the Mac and print side of the era  
 **Proportions and system:** highlight band covers the top 40-50% of glossy buttons; corner radius 6-12px on panels, pill buttons; horizon line often at the lower third of the backdrop; translucency 60-80% on panels
 
 | Palette | Type | Composition | Texture and material | Motifs | Motion |
@@ -1193,7 +1193,7 @@ A layout convention, not an aesthetic: content split into rounded rectangular co
 
 **Influenced by:** [Metro (Microsoft Design Language)](digital-ui.md#metro-design), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Flat Design](digital-ui.md#flat-design)  
 **Related:** [Metro (Microsoft Design Language)](digital-ui.md#metro-design), [Swiss Web Design](digital-ui.md#swiss-web), [Material Design](digital-ui.md#material-design)  
-**Contrasts with:** [Brutalist Web Design](digital-ui.md#brutalist-web), [Web 1.0](digital-ui.md#web-1-0), [Kitsch](postwar-postmodern.md#kitsch)  
+**Contrasts with:** [Brutalist Web Design](digital-ui.md#brutalist-web), [Web 1.0](digital-ui.md#web-1-0), [Kitsch](postwar-postmodern.md#kitsch), [Wayang kulit](world-traditions.md#wayang-kulit)  
 **Blends well with:** [Glassmorphism](digital-ui.md#glassmorphism), [Flat Design](digital-ui.md#flat-design), [Dark-Mode Terminal Aesthetic](digital-ui.md#dark-terminal), [Neo-Brutalism](digital-ui.md#neo-brutalism)
 
 **Blend treatments**
@@ -1236,7 +1236,7 @@ A UI convention that strips gradients, textures and shadows in favour of solid c
 **It never:** simulated materials or textures; gradients and glossy highlights; drop shadows used to signal clickability; ornamental flourishes.
 
 **Starting colours:** `#ffffff` ground (white) · `#2c3e50` ink (midnight blue) · `#1abc9c` accent (turquoise) · `#e74c3c` signal (alizarin red) · `#9b59b6` secondary (amethyst) · `#f1c40f` secondary (sunflower yellow)  
-**Typefaces:** Helvetica Neue for display (free: Arimo), iOS 7 used its light weights for the flat turn; Segoe UI for body (free: Selawik), Windows' flat Metro lineage; Lato for body (free: Lato), a free humanist sans widely used in flat web kits  
+**Typefaces:** Helvetica Neue for display (free: Arimo), iOS 7 used its light weights for the flat turn; Segoe UI for body (free: Noto Sans), Windows' flat Metro lineage; Selawik, Microsoft’s open-source Segoe UI fallback, is closer but is not on Google Fonts; Lato for body (free: Lato), a free humanist sans widely used in flat web kits  
 **Proportions and system:** 8px base grid, 12-column layout; icon grid 24px with 2px stroke or solid fill; type scale ratio about 1.25; minimum 44px touch targets
 
 | Palette | Type | Composition | Texture and material | Motifs | Motion |
@@ -1253,8 +1253,8 @@ A UI convention that strips gradients, textures and shadows in favour of solid c
 
 **Influenced by:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Minimalism](postwar-postmodern.md#minimalism), [Metro (Microsoft Design Language)](digital-ui.md#metro-design)  
 **Influenced:** [Material Design](digital-ui.md#material-design), [Corporate Memphis](digital-ui.md#corporate-memphis), [Neo-Brutalism](digital-ui.md#neo-brutalism)  
-**Related:** [Metro (Microsoft Design Language)](digital-ui.md#metro-design), [Flat Illustration](techniques-type.md#flat-illustration), [Swiss Web Design](digital-ui.md#swiss-web)  
-**Contrasts with:** [Skeuomorphism](digital-ui.md#skeuomorphism), [Neumorphism](digital-ui.md#neumorphism), [Frutiger Aero](digital-ui.md#frutiger-aero)  
+**Related:** [Metro (Microsoft Design Language)](digital-ui.md#metro-design), [Flat Illustration](techniques-type.md#flat-illustration), [Swiss Web Design](digital-ui.md#swiss-web), [Kamon (Japanese family crests)](world-traditions.md#kamon)  
+**Contrasts with:** [Skeuomorphism](digital-ui.md#skeuomorphism), [Neumorphism](digital-ui.md#neumorphism), [Frutiger Aero](digital-ui.md#frutiger-aero), [Kintsugi](world-traditions.md#kintsugi), [Lai Thai](world-traditions.md#lai-thai), [Wayang kulit](world-traditions.md#wayang-kulit), [Khmer Angkor relief and ornament](world-traditions.md#khmer-angkor), [Vietnamese lacquer painting](world-traditions.md#vietnamese-lacquer)  
 **Blends well with:** [Isometric Illustration](techniques-type.md#isometric), [Flat Illustration](techniques-type.md#flat-illustration), [Bento Grid](digital-ui.md#bento-grid)
 
 **Blend treatments**
@@ -1296,7 +1296,7 @@ Microsoft's design language that put large type, flat colour tiles and content b
 **It never:** skeuomorphic textures; gradients and gloss; rounded bubbly shapes; decorative ornaments.
 
 **Starting colours:** `#000000` ground (black) · `#ffffff` ink (white) · `#0050ef` accent (cobalt) · `#d80073` secondary (magenta) · `#a4c400` secondary (lime) · `#fa6800` secondary (orange)  
-**Typefaces:** Segoe UI for body (free: Selawik), the Metro system face; Segoe WP for display (free: Selawik), Windows Phone variant, light weights for headings  
+**Typefaces:** Segoe UI for body (free: Noto Sans), the Metro system face; Selawik, Microsoft’s open-source Segoe UI fallback, is closer but is not on Google Fonts; Segoe WP for display (free: Noto Sans), Windows Phone variant, light weights for headings; Selawik, Microsoft’s open-source Segoe UI fallback, is closer but is not on Google Fonts  
 **Proportions and system:** tiles in 1x1, 2x1 and 2x2 multiples; gutters about 6-12px; headings at 4-6x body size; left-aligned content on a consistent margin
 
 | Palette | Type | Composition | Texture and material | Motifs | Motion |
@@ -1436,7 +1436,7 @@ A web aesthetic that looks deliberately raw: default HTML, system fonts, visible
 **Influenced by:** [Brutalism (architecture)](postwar-postmodern.md#brutalism-architecture), [Web 1.0](digital-ui.md#web-1-0), [Punk DIY](postwar-postmodern.md#punk-diy), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international)  
 **Influenced:** [Neo-Brutalism](digital-ui.md#neo-brutalism)  
 **Related:** [Web 1.0](digital-ui.md#web-1-0), [Neo-Brutalism](digital-ui.md#neo-brutalism), [Punk DIY](postwar-postmodern.md#punk-diy), [Grunge Typography](postwar-postmodern.md#grunge-typography)  
-**Contrasts with:** [Glassmorphism](digital-ui.md#glassmorphism), [Neumorphism](digital-ui.md#neumorphism), [Material Design](digital-ui.md#material-design), [Corporate Memphis](digital-ui.md#corporate-memphis)  
+**Contrasts with:** [Glassmorphism](digital-ui.md#glassmorphism), [Neumorphism](digital-ui.md#neumorphism), [Material Design](digital-ui.md#material-design), [Corporate Memphis](digital-ui.md#corporate-memphis), [Rinpa](world-traditions.md#rinpa), [Wagara (traditional Japanese patterns)](world-traditions.md#wagara), [Tezhip (Ottoman illumination)](world-traditions.md#tezhip)  
 **Blends well with:** [Dark-Mode Terminal Aesthetic](digital-ui.md#dark-terminal), [ASCII Art](digital-ui.md#ascii-art), [Risograph Print](techniques-type.md#risograph)
 
 **Blend treatments**
@@ -1554,7 +1554,7 @@ A loose UI trend label for soft, blurred, multi-colour gradients that drift like
 **Influenced by:** [Flat Design](digital-ui.md#flat-design), [Frutiger Aero](digital-ui.md#frutiger-aero), [Generative Art](digital-ui.md#generative-art), [Psychedelic](postwar-postmodern.md#psychedelic)  
 **Influenced:** [Glassmorphism](digital-ui.md#glassmorphism)  
 **Related:** [Glassmorphism](digital-ui.md#glassmorphism), [Ethereal](digital-ui.md#ethereal), [Liquid Glass](digital-ui.md#liquid-glass)  
-**Contrasts with:** [Neo-Brutalism](digital-ui.md#neo-brutalism), [Brutalist Web Design](digital-ui.md#brutalist-web), [Swiss Web Design](digital-ui.md#swiss-web)  
+**Contrasts with:** [Neo-Brutalism](digital-ui.md#neo-brutalism), [Brutalist Web Design](digital-ui.md#brutalist-web), [Swiss Web Design](digital-ui.md#swiss-web), [Chinese seal carving](world-traditions.md#chinese-seal-carving)  
 **Blends well with:** [Glassmorphism](digital-ui.md#glassmorphism), [Ethereal](digital-ui.md#ethereal), [Bento Grid](digital-ui.md#bento-grid), [Liquid Glass](digital-ui.md#liquid-glass)
 
 **Blend treatments**
@@ -1615,7 +1615,7 @@ An illustration convention of flat, faceless figures with rubbery oversized limb
 
 **Influenced by:** [Memphis](postwar-postmodern.md#memphis), [Flat Design](digital-ui.md#flat-design), [Flat Illustration](techniques-type.md#flat-illustration), [Mid-Century Modern](postwar-postmodern.md#mid-century-modern)  
 **Related:** [Flat Illustration](techniques-type.md#flat-illustration), [Flat Design](digital-ui.md#flat-design), [Memphis](postwar-postmodern.md#memphis)  
-**Contrasts with:** [Brutalist Web Design](digital-ui.md#brutalist-web), [Cyberpunk](digital-ui.md#cyberpunk), [Art Brut](modern-movements.md#art-brut)  
+**Contrasts with:** [Brutalist Web Design](digital-ui.md#brutalist-web), [Cyberpunk](digital-ui.md#cyberpunk), [Art Brut](modern-movements.md#art-brut), [Chinese calligraphy](techniques-type.md#chinese-calligraphy)  
 **Blends well with:** [Flat Design](digital-ui.md#flat-design), [Material Design](digital-ui.md#material-design), [Bento Grid](digital-ui.md#bento-grid)
 
 **Blend treatments**
@@ -1656,7 +1656,7 @@ Microsoft's successor to Metro, adding back light, depth, motion, material and s
 **It never:** heavy skeuomorphic textures; sharp unrounded windows; random shadow values; loud multi-colour palettes.
 
 **Starting colours:** `#f3f3f3` ground (Mica light grey) · `#1b1b1b` ink (text primary) · `#0067c0` accent (Windows accent blue) · `#ffffff` secondary (card white) · `#c42b1c` signal (critical red)  
-**Typefaces:** Segoe UI Variable for body (free: Selawik), Windows 11 system face; Segoe Fluent Icons for body, Windows 11 system icon font  
+**Typefaces:** Segoe UI Variable for body (free: Noto Sans), Windows 11 system face; Selawik, Microsoft’s open-source Segoe UI fallback, is closer but is not on Google Fonts; Segoe Fluent Icons for body, Windows 11 system icon font  
 **Proportions and system:** 4px grid; corner radius 4px controls, 8px windows and flyouts; type ramp: caption 12, body 14, subtitle 20, title 28, display 68; Acrylic blur with noise and tint layers
 
 | Palette | Type | Composition | Texture and material | Motifs | Motion |
@@ -1733,7 +1733,7 @@ An internet-era Dribbble aesthetic, not a movement: controls appear extruded fro
 **Influenced by:** [Skeuomorphism](digital-ui.md#skeuomorphism), [Flat Design](digital-ui.md#flat-design)  
 **Influenced:** [Claymorphism](digital-ui.md#claymorphism)  
 **Related:** [Claymorphism](digital-ui.md#claymorphism), [Glassmorphism](digital-ui.md#glassmorphism)  
-**Contrasts with:** [Neo-Brutalism](digital-ui.md#neo-brutalism), [Brutalist Web Design](digital-ui.md#brutalist-web), [Flat Design](digital-ui.md#flat-design)  
+**Contrasts with:** [Neo-Brutalism](digital-ui.md#neo-brutalism), [Brutalist Web Design](digital-ui.md#brutalist-web), [Flat Design](digital-ui.md#flat-design), [Shibori](world-traditions.md#shibori)  
 **Blends well with:** [Minimalism](postwar-postmodern.md#minimalism), [Aurora Gradient](digital-ui.md#aurora-gradient)
 
 **Blend treatments**
@@ -1792,7 +1792,7 @@ A UI aesthetic of translucent, background-blurred panels floating over vivid col
 **Influenced by:** [Frutiger Aero](digital-ui.md#frutiger-aero), [Aqua](digital-ui.md#aqua), [Fluent Design System](digital-ui.md#fluent-design)  
 **Influenced:** [Liquid Glass](digital-ui.md#liquid-glass)  
 **Related:** [Liquid Glass](digital-ui.md#liquid-glass), [Aurora Gradient](digital-ui.md#aurora-gradient), [Neumorphism](digital-ui.md#neumorphism)  
-**Contrasts with:** [Neo-Brutalism](digital-ui.md#neo-brutalism), [Brutalist Web Design](digital-ui.md#brutalist-web), [Flat Design](digital-ui.md#flat-design)  
+**Contrasts with:** [Neo-Brutalism](digital-ui.md#neo-brutalism), [Brutalist Web Design](digital-ui.md#brutalist-web), [Flat Design](digital-ui.md#flat-design), [Sashiko and Boro](world-traditions.md#sashiko-boro), [Chinese seal carving](world-traditions.md#chinese-seal-carving), [Wayang kulit](world-traditions.md#wayang-kulit)  
 **Blends well with:** [Aurora Gradient](digital-ui.md#aurora-gradient), [Ethereal](digital-ui.md#ethereal), [Bento Grid](digital-ui.md#bento-grid)
 
 **Blend treatments**
@@ -1850,7 +1850,7 @@ An internet-era UI trend that keeps brutalism's thick black outlines and bold ty
 
 **Influenced by:** [Brutalist Web Design](digital-ui.md#brutalist-web), [Flat Design](digital-ui.md#flat-design), [Memphis](postwar-postmodern.md#memphis), [Pop Art](postwar-postmodern.md#pop-art)  
 **Related:** [Brutalist Web Design](digital-ui.md#brutalist-web), [Web 1.0](digital-ui.md#web-1-0), [Memphis](postwar-postmodern.md#memphis)  
-**Contrasts with:** [Glassmorphism](digital-ui.md#glassmorphism), [Neumorphism](digital-ui.md#neumorphism), [Ethereal](digital-ui.md#ethereal)  
+**Contrasts with:** [Glassmorphism](digital-ui.md#glassmorphism), [Neumorphism](digital-ui.md#neumorphism), [Ethereal](digital-ui.md#ethereal), [Chinese calligraphy](techniques-type.md#chinese-calligraphy), [Vietnamese lacquer painting](world-traditions.md#vietnamese-lacquer)  
 **Blends well with:** [Bento Grid](digital-ui.md#bento-grid), [Pixel Art](digital-ui.md#pixel-art), [Risograph Print](techniques-type.md#risograph), [Comic Book Style](techniques-type.md#comic-book)
 
 **Blend treatments**
@@ -1910,7 +1910,7 @@ An internet-era UI trend label for puffy, inflated, pastel 3D shapes that look m
 
 **Influenced by:** [Neumorphism](digital-ui.md#neumorphism), [Skeuomorphism](digital-ui.md#skeuomorphism), [Kawaii](lifestyle-aesthetics.md#kawaii)  
 **Related:** [Neumorphism](digital-ui.md#neumorphism), [Glassmorphism](digital-ui.md#glassmorphism), [Kawaii](lifestyle-aesthetics.md#kawaii)  
-**Contrasts with:** [Brutalist Web Design](digital-ui.md#brutalist-web), [Swiss Web Design](digital-ui.md#swiss-web), [Dark-Mode Terminal Aesthetic](digital-ui.md#dark-terminal)  
+**Contrasts with:** [Brutalist Web Design](digital-ui.md#brutalist-web), [Swiss Web Design](digital-ui.md#swiss-web), [Dark-Mode Terminal Aesthetic](digital-ui.md#dark-terminal), [Wayang kulit](world-traditions.md#wayang-kulit)  
 **Blends well with:** [Kawaii](lifestyle-aesthetics.md#kawaii), [Aurora Gradient](digital-ui.md#aurora-gradient), [Bento Grid](digital-ui.md#bento-grid)
 
 **Blend treatments**
@@ -2026,7 +2026,7 @@ Apple's 2025 cross-platform design language built on a real-time translucent mat
 
 **Influenced by:** [Glassmorphism](digital-ui.md#glassmorphism), [Aqua](digital-ui.md#aqua), [Frutiger Aero](digital-ui.md#frutiger-aero)  
 **Related:** [Glassmorphism](digital-ui.md#glassmorphism), [Fluent Design System](digital-ui.md#fluent-design), [Neo-Frutiger Aero](digital-ui.md#neo-frutiger-aero)  
-**Contrasts with:** [Flat Design](digital-ui.md#flat-design), [Neo-Brutalism](digital-ui.md#neo-brutalism), [Dark-Mode Terminal Aesthetic](digital-ui.md#dark-terminal)  
+**Contrasts with:** [Flat Design](digital-ui.md#flat-design), [Neo-Brutalism](digital-ui.md#neo-brutalism), [Dark-Mode Terminal Aesthetic](digital-ui.md#dark-terminal), [Chinese seal carving](world-traditions.md#chinese-seal-carving)  
 **Blends well with:** [Aurora Gradient](digital-ui.md#aurora-gradient), [Bento Grid](digital-ui.md#bento-grid), [Ethereal](digital-ui.md#ethereal)
 
 **Blend treatments**

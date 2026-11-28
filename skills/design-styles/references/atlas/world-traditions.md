@@ -1,6 +1,66 @@
 # World traditions
 
-25 styles, oldest first. Generated from `data/styles.json`; edit the data, not this page. [Back to the index](index.md).
+42 styles, oldest first. Generated from `data/styles.json`; edit the data, not this page. [Back to the index](index.md).
+
+<a id="chinese-seal-carving"></a>
+### Chinese seal carving
+
+`chinese-seal-carving` · craft-tradition · 1200 BCE – now (Seals of bone, bronze and pottery from the Shang and Zhou were mainly official. Soft carving stone spread in the Song, when seals also began to authenticate paintings; the Ming and Qing are its golden periods. UNESCO Representative List 2009.) · also zhuanke, 篆刻, seal engraving, chop carving
+
+The craft of carving characters, usually in archaic seal script, in reverse into the face of a small stone, then printing it in cinnabar paste. Characters may be cut away to print white or left standing to print red, inside a dense, balanced square.
+
+**Places:** China, with Zhejiang (Hangzhou), Anhui and Shanghai as school centres; spread across East Asia  
+**People:** Li Si; Xu Wei; Wu Changshuo; Qi Baishi; Sha Menghai  
+**Institutions:** Xiling Seal Engravers' Society, Hangzhou, Zhejiang; Zhe (Xiling), Hui/Wan and Hai schools  
+**Works to study:** Seal impressions on paintings and calligraphy; Nine-fold seal script (jiudiewen) government seals, Song to Qing
+
+**Principles:** Design in reverse inside a tight square or round field; Choose relief (red characters) or intaglio (white characters) and commit; Balance solid and void: the red field and the cut lines carry equal weight; Seal script and calligraphic mastery come before the knife; Let the knife show: chipped edges and broken borders are part of the voice.
+
+**Signature moves:** a small dense square of cinnabar red with characters packed to its edges; knife-cut texture: chipped frame, uneven paste, a deliberately broken corner; used as punctuation: one small mark on a large calm field.
+
+**How to make it**
+
+1. Choose the words (a name, a short phrase) and have a fluent reader and, ideally, a seal carver confirm characters and script.
+2. Decide relief or intaglio: red characters on white read light and open; white characters in a red field read heavy and solid.
+3. Lay the characters out on a square grid, filling the field so strokes and gaps balance; let one stroke touch the border.
+4. Have it carved in stone and printed with real seal paste, then scan; or, failing that, draw by hand and add knife-like chips sparingly.
+5. Use the vermilion as the only strong colour and place the seal small, near a signature, corner or fold.
+6. Explain the seal in readable text nearby when it carries a name or meaning.
+7. Test the mark at small sizes; simplify to two characters or a thicker frame for favicons.
+
+**It never:** gradients or glossy bevels on the seal; more than two seals competing on one surface; random or unverified characters; copying historical or institutional seals; Latin letters dressed as seal script.
+
+**Starting colours:** `#f4efe4` ground (unsized paper white) · `#9e2a22` ink (deep cinnabar impression) · `#c0392b` accent (fresh vermilion seal paste (4.74:1 on ground; marks and large text only)) · `#2a2522` secondary (host ink black) · `#b59a6d` secondary (Shoushan stone ochre)  
+**Typefaces:** Hand-carved seal script for lettering, Seal script should be carved by a seal artist; no free font substitutes for a real cut seal.; Noto Serif SC for body (free: Noto Serif SC), Readable Song/Ming companion for the explanatory text that says what the seal reads.; Cormorant Garamond for secondary (free: Cormorant Garamond), Quiet Latin serif for captions; keeps the seal the loudest element.  
+**Proportions and system:** square or 1:1.2 rectangular field; round and gourd shapes for leisure seals; two-by-two character grid for four-character seals; frame line 1/20 to 1/12 of the seal width; may break at one point; on a page or painting, seal side about 1/15 to 1/8 of the short edge
+
+| Palette | Type | Composition | Texture and material | Motifs | Motion |
+| --- | --- | --- | --- | --- | --- |
+| cinnabar vermilion, paper white, stone ochres and greys, black ink of the host painting | small seal script (xiaozhuan) and other archaic scripts, rectilinear, space-filling character forms, nine-fold folded seal script on official seals | characters packed edge to edge in a square, two-by-two or one-by-two character grids, thin or broken frame lines, impression placed as a small punctuation mark on a larger work | soft carving stones such as Shoushan (Fujian) and Qingtian (Zhejiang), uneven paste coverage, chipped knife edges, slight registration irregularity | name seals, leisure seals with short phrases, collector seals stacked on old paintings, combined red-and-white seals | a stamp press: a quick, weighted settle with no bounce |
+
+**Axes:** ornament 4 · geometry 7 · temperature 7 · time 1 · hand 9 · volume 6 · density 8  
+**Mood:** authoritative, compact, scholarly, crafted, personal  
+**Best for:** monograms and maker's marks; signature marks on art, packaging and books; small brand stamps and favicons; cultural institutions and tea, ink or paper brands; certificates and limited-edition seals  
+**Avoid for:** long text; fake 'Chinese chop' logos with random characters; high-detail marks shown below about 24px  
+**Prompt terms:** Chinese seal impression, cinnabar seal paste, carved stone seal, small seal script, red relief characters, white intaglio characters, chipped knife-cut border  
+**Clichés to avoid:** a red square with any Chinese characters slapped onto non-Chinese products; mirror-wrong characters from an image search; perfect vector squares with no knife texture; 'name translated into Chinese' chops with wrong or meaningless characters  
+**Accessibility:** A seal is a mark, not text: give its meaning in plain readable text nearby. Seal script is unreadable to most viewers, and red on white reaches only about 5-6.5:1, so do not carry essential information in it.  
+**Cultural note:** A living art inscribed by UNESCO in 2009, kept alive by bodies like the Xiling Seal Engravers' Society and by professional and amateur carvers; fewer people now read the archaic scripts, which is part of why care matters. A seal is a signature and claim of identity or authority: never reproduce a real person's, artist's or collector's seal, an official or imperial seal, or a seal from a museum object as decoration. Commission a carver, have the characters checked by a fluent reader, and credit the carver.  
+
+**Influenced by:** [Chinese calligraphy](techniques-type.md#chinese-calligraphy)  
+**Related:** [Woodcut and Linocut](techniques-type.md#woodcut-linocut), [Stencil](techniques-type.md#stencil), [Letterpress](techniques-type.md#letterpress), [Chinese blue-and-white porcelain](world-traditions.md#chinese-blue-and-white)  
+**Contrasts with:** [Glassmorphism](digital-ui.md#glassmorphism), [Aurora Gradient](digital-ui.md#aurora-gradient), [Ethereal](digital-ui.md#ethereal), [Liquid Glass](digital-ui.md#liquid-glass)  
+**Blends well with:** [Chinese calligraphy](techniques-type.md#chinese-calligraphy), [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Letterpress](techniques-type.md#letterpress)
+
+**Blend treatments**
+
+| With | This style supplies | The other supplies | Treatment | Ratio |
+| --- | --- | --- | --- | --- |
+| [Chinese calligraphy](techniques-type.md#chinese-calligraphy) | a compact, saturated block of red and geometric weight | flowing brush columns on paper | Calligraphy fills the field; the seal sits by the signature as the single red mark. | 20/80 with calligraphy as anchor |
+| [Editorial Minimal](postwar-postmodern.md#editorial-minimal) | one crafted, coloured mark of authorship | grid, white space and quiet type | Use the seal as a colophon or maker's mark at a corner of a strict editorial layout; nothing else in red. | 10/90 with editorial-minimal as anchor |
+| [Letterpress](techniques-type.md#letterpress) | seal-script geometry and the cinnabar palette | physical impression, ink squeeze and paper bite | Print the seal as a single letterpress colour into thick paper so both crafts show the pressure of the impression. | 50/50 |
+
+Sources: [Art of Chinese seal engraving (UNESCO Intangible Cultural Heritage, inscribed 2009)](https://ich.unesco.org/en/RL/art-of-chinese-seal-engraving-00217) · [The Four Treasures and Other Utensils for a Scholar's Desk (Asian Art Museum, San Francisco)](https://education.asianart.org/resources/the-four-treasures-and-other-utensils-for-a-scholars-desk/) · [Seal carving (Wikipedia)](https://en.wikipedia.org/wiki/Seal_carving) · [Seal (East Asia) (Wikipedia)](https://en.wikipedia.org/wiki/Seal_(East_Asia))
 
 <a id="pacific-tapa"></a>
 ### Pacific tapa
@@ -106,7 +166,7 @@ Several thousand years of Andean weaving in cotton and camelid fibre, where clot
 **Cultural note:** Living Quechua and Aymara weaving communities hold these traditions; distinguish Andean from Mesoamerican work and credit weavers.  
 
 **Influenced:** [Art Deco](modern-movements.md#art-deco), [Pixel Art](digital-ui.md#pixel-art)  
-**Related:** [Kente](world-traditions.md#kente), [Kuba cloth](world-traditions.md#kuba-cloth), [Pixel Art](digital-ui.md#pixel-art)  
+**Related:** [Kente](world-traditions.md#kente), [Kuba cloth](world-traditions.md#kuba-cloth), [Pixel Art](digital-ui.md#pixel-art), [Mesoamerican glyphic and codex art](world-traditions.md#mesoamerican-glyphic)  
 **Contrasts with:** [Art Nouveau](modern-movements.md#art-nouveau), [Watercolour](techniques-type.md#watercolor), [Ethereal](digital-ui.md#ethereal)  
 **Blends well with:** [Pixel Art](digital-ui.md#pixel-art), [Bauhaus](modern-movements.md#bauhaus), [Art Deco](modern-movements.md#art-deco), [Flat Design](digital-ui.md#flat-design)
 
@@ -120,6 +180,123 @@ Several thousand years of Andean weaving in cotton and camelid fibre, where clot
 | [Flat Design](digital-ui.md#flat-design) | stepped pattern | clean UI fields | Use a tocapu band as accent. | 20/80 with flat-design as anchor |
 
 Sources: [Andean Textiles (Heilbrunn Timeline, The Met)](https://www.metmuseum.org/toah/hd/adtx/hd_adtx.htm) · [The Andean Tunic, 400 BCE-1800 CE (The Met exhibition)](https://www.metmuseum.org/exhibitions/listings/2011/the-andean-tunic-400-bce1800-ce)
+
+<a id="mesoamerican-glyphic"></a>
+### Mesoamerican glyphic and codex art
+
+`mesoamerican-glyphic` · craft-tradition · 300 BCE – 1600 (Earliest identifiable Maya inscriptions date to the 3rd century BCE; the script was used until the Spanish conquest. Painted screenfold books flourished across highland Mexico c. 1200-1520; early colonial codices such as the Codex Mendoza (c. 1540s) continued the pictorial tradition. Maya communities have revived writing in the script in recent decades.) · also Maya glyphs, Maya hieroglyphic writing, Mesoamerican codices, Mixtec and Aztec codex painting, screenfold codex
+
+The writing and painted-book traditions of ancient Mesoamerica: Maya logosyllabic glyphs set in rounded blocks on stone, ceramics and bark paper, and the outlined, flat-coloured pictorial pages of Mixtec, Borgia Group and Mexica screenfold books recording calendars, prophecy, genealogy and conquest.
+
+**Places:** Maya lowlands and highlands (southern Mexico, Guatemala, Belize, Honduras); Highland Oaxaca (Mixtec); Puebla and Tlaxcala; Tenochtitlan (Mexico City)  
+**People:** Lord Eight Deer Jaguar Claw (subject of Mixtec histories); Yuri Knorozov (decipherment); Tatiana Proskouriakoff (decipherment); Zelia Nuttall (first published the Zouche-Nuttall codex)  
+**Institutions:** Maya royal courts and scribes; Mixtec and Nahua ruling houses; British Museum (Codex Zouche-Nuttall)  
+**Works to study:** Codex Zouche-Nuttall (Mixtec, probably 14th century); Codex Borbonicus (260-day calendar); Codex Mendoza (c. 1540s); Classic Maya stelae and lintels
+
+**Principles:** Image and writing are one system: figures, name signs and dates carry meaning together; Pack meaning into compact blocks: a main sign with smaller signs fused around it; Outline every form in firm dark line and fill with flat colour; Lay out along a reading path: paired columns for Maya text, guided bands for painted histories; Show identity through attributes, costume and name signs rather than naturalistic likeness.
+
+**Signature moves:** compact, rounded blocks of fused signs arranged on a strict grid; bold dark outline around flat red, turquoise and ochre fields on a pale ground; profile figures moving along a reading path with name and date signs.
+
+**How to make it**
+
+1. Decide what the piece communicates and whether it uses real signs (only with expert or community partners) or only the system logic.
+2. Set a grid of near-square blocks; for text-like areas arrange them in paired columns read left to right, top to bottom.
+3. For narrative, lay a ground line or guide band across a long strip and plan the reading path through it.
+4. Draw figures in profile with firm, even dark outlines; give identity through costume, attributes and a name sign, not facial likeness.
+5. Fill with flat colour, no shading: red, turquoise, ochre and green on a pale ground.
+6. Keep text in a sturdy sans or slab outside the image areas, and caption any real signs with their reading and source.
+
+**It never:** naturalistic shading and perspective; pseudo-glyph squiggles; European-style framed easel compositions; gradients, glows and chrome effects; mixing unrelated Indigenous traditions.
+
+**Starting colours:** `#efe6d2` ground (pale coated hide) · `#1e1a17` ink (outline black) · `#a8322a` accent (red) · `#2f8a91` secondary (turquoise blue) · `#c8952f` secondary (ochre yellow) · `#4d7a3c` signal (green)  
+**Typefaces:** Rubik for display (free: Rubik), Slightly rounded corners echo glyph-block cartouches without faking glyphs.; Alegreya Sans for body (free: Alegreya Sans), Humanist sans from an Argentine foundry; calm and readable alongside dense imagery.; Maya hieroglyphs for script, No standard Unicode encoding yet; use drawings by epigraphers or community scribes, never a decorative pseudo-glyph font.  
+**Proportions and system:** glyph blocks near-square, about 1:1 to 1:1.2, gutters 10-15% of block width; text blocks arranged in paired columns; outline weight about 2-3% of figure height; colour fields flat with no gradients
+
+| Palette | Type | Composition | Texture and material | Motifs | Motion |
+| --- | --- | --- | --- | --- | --- |
+| pale hide or bark-paper ground, black outline, red, turquoise blue, ochre yellow, green | Maya glyph blocks (real signs only, read in paired columns), for Latin text, a sturdy humanist sans or slab | grids of square-ish glyph blocks in paired columns, screenfold pages read as continuous strips, figures in profile along ground lines, date signs and bar-and-dot numerals beside figures | carved limestone relief, painted ceramic, screenfold deerskin or amatl bark paper with a white coating, flat mineral and plant colour | rounded glyph cartouches, bar-and-dot numerals and shell zero, profile figures with elaborate headdresses, place and name signs, day signs of the ritual calendar | reveal along the reading path, block by block or strip by strip; no spin or morphing of glyphs |
+
+**Axes:** ornament 7 · geometry 6 · temperature 7 · time 0 · hand 8 · volume 7 · density 8  
+**Mood:** ceremonial, dense, authoritative, vivid, mysterious  
+**Best for:** museum, archaeology and education design; information graphics inspired by pictographic systems; cultural programming created with Maya, Mixtec or Nahua partners; wayfinding and icon-system thinking  
+**Avoid for:** mascots, party themes and 'ancient curse' tropes; products that would misuse deities or ritual imagery; faux-tribal fashion prints  
+**Prompt terms:** Mixtec codex page, flat colour with bold black outline, screenfold manuscript strip, Maya glyph blocks in carved limestone, bar-and-dot numerals, profile figures on ground line, red, turquoise and ochre on pale ground, pre-Columbian pictorial manuscript  
+**Clichés to avoid:** the Aztec Sun Stone as a generic 'Mexican' logo; Maya calendar doomsday imagery; invented 'glyphs' that are random squiggles; mixing Maya, Aztec and Inca into one 'ancient' look; feathered-serpent mascots  
+**Accessibility:** Glyph-dense layouts are hard to scan; use the block grid as structure, not as background texture behind text. Turquoise and ochre on the pale ground are low contrast (3.3:1 and 2.2:1): use them for fills only and set text in black or red.  
+**Cultural note:** Much of this imagery is sacred: deities, the 260-day ritual calendar and prophecy books were religious instruments, and most were destroyed by Spanish friars after the conquest. Maya, Mixtec, Nahua and other peoples are living communities, not vanished civilisations, and some now write in the Maya script again. Do not use deity images, sacrifice scenes or calendar signs as decoration; do not invent pseudo-glyphs; name the specific culture (Maya, Mixtec, Mexica) rather than a blanket 'Aztec'. Borrow the systemic ideas (block grids, outlines, pictographic reading paths), and partner with Indigenous artists and scholars for any use of actual signs.  
+
+**Influenced:** [Mexican Muralism](modern-movements.md#mexican-muralism)  
+**Related:** [Andean textile geometry](world-traditions.md#andean-textile), [Otomi tenango embroidery](world-traditions.md#mexican-folk-otomi), [Illuminated Manuscript](historic.md#illuminated-manuscript), [Isotype and Pictorial Statistics](techniques-type.md#infographic-isotype)  
+**Contrasts with:** [Minimalism](postwar-postmodern.md#minimalism), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Rococo](historic.md#rococo)  
+**Blends well with:** [Flat Illustration](techniques-type.md#flat-illustration), [Isotype and Pictorial Statistics](techniques-type.md#infographic-isotype), [Screen Print](techniques-type.md#screen-print)
+
+**Blend treatments**
+
+| With | This style supplies | The other supplies | Treatment | Ratio |
+| --- | --- | --- | --- | --- |
+| [Flat Illustration](techniques-type.md#flat-illustration) | outline discipline, profile figures and earthy codex palette | clean vector shapes and modern scenes | Draw contemporary scenes with codex-like outlines, profile poses and flat earth colour; no ancient deities or signs. | 40/60 with flat-illustration as anchor |
+| [Isotype and Pictorial Statistics](techniques-type.md#infographic-isotype) | the idea of pictographic reading paths and compound signs | standardised pictograms and quantitative clarity | Use block grids and reading paths to structure an information graphic; draw new pictograms in a codex-like outline weight. | 30/70 with isotype as anchor |
+| [Screen Print](techniques-type.md#screen-print) | flat colour areas and bold outlines | layered spot-colour printing and poster format | Print the outline in black over 3-4 flat spot colours; keep the composition on a block grid. | 50/50 |
+
+Sources: [In the Shadow of Cortés: pre-Hispanic and early colonial codices (University of Kansas Libraries)](https://exhibits.lib.ku.edu/exhibits/show/cortes/codices) · [Mesoamerican codices, John Pohl (FAMSI)](https://www.famsi.org/research/pohl/jpcodices/index.html) · [Maya script (Wikipedia)](https://en.wikipedia.org/wiki/Maya_script) · [Codex Zouche-Nuttall (Wikipedia)](https://en.wikipedia.org/wiki/Codex_Zouche-Nuttall)
+
+<a id="ethiopian-manuscript-art"></a>
+### Ethiopian manuscript and church painting
+
+`ethiopian-manuscript-art` · craft-tradition · 390 – now (The Garima Gospels, radiocarbon-dated to roughly 390-660, are among the oldest illuminated Christian books; surviving church wall paintings date from the 11th century. European influence grew from the 16th century while the style stayed conservative. Manuscript copying and icon painting continue in the Ethiopian Orthodox Tewahedo Church today.) · also Ethiopian illumination, Ge'ez illuminated manuscripts, Ethiopian Orthodox icon painting, Ethiopian Christian art
+
+The illuminated Christian books and church painting of highland Ethiopia, written in Ge'ez on parchment since late antiquity. Figures are simplified and frontal with large almond eyes, set in bright flat colour and strong outline; evangelist portraits, canon tables, saints and diptych icons serve worship rather than display.
+
+**Places:** Tigray, Ethiopia (Abba Garima Monastery); Ethiopian and Eritrean highlands  
+**People:** Abba Garima (traditional author of the Garima Gospels); Jacques Mercier (scholar of the Garima illuminations)  
+**Institutions:** Ethiopian Orthodox Tewahedo Church; monastic scriptoria; Abba Garima Monastery  
+**Works to study:** Garima Gospels (Abba Garima Monastery); Double-Sided Gospel Leaf, first half 14th century (The Met); Book of the Gospels, late 14th-early 15th century (The Met); Double Diptych Icon Pendant, early 18th century (The Met)
+
+**Principles:** Painting serves the liturgy and the book; images are for devotion; Simplify figures into clear, frontal, symmetrical presences; Large eyes and steady gaze make the holy figure address the viewer; Bright flat colour and firm outline over modelling and perspective; Keep the tradition's forms stable over centuries; change slowly.
+
+**Signature moves:** frontal figures with large almond eyes and a steady gaze; bright flat red, yellow, green and blue held in strong dark outlines; Ge'ez text in dark ink on warm parchment, with red as the one strong accent.
+
+**How to make it**
+
+1. Decide first whether the work is religious (involve the church community) or secular (borrow only the visual qualities, no sacred figures or scripture).
+2. Set a warm parchment ground and a simple frame: an arcade, a border band or a diptych split.
+3. Draw figures frontally and symmetrically with simplified bodies, large almond eyes and clear contours.
+4. Fill with flat, bright colour: red, yellow, green and blue, no modelling or perspective.
+5. Outline every form firmly in black and keep the background plain or in broad bands.
+6. Set any Ethiopic text in a proper Ge'ez font (or by a scribe), in black with red as an accent for headings, using the two-dot word separator correctly.
+
+**It never:** naturalistic shading and deep perspective; profile or caricatured holy figures; Ge'ez used as decoration; pastel or muted palettes; glossy digital effects.
+
+**Starting colours:** `#efe2c2` ground (parchment) · `#1d1a16` ink (carbon black) · `#b5332b` accent (vermilion red) · `#d9a32b` secondary (yellow ochre) · `#2f6b45` secondary (green) · `#2a4f8f` signal (blue)  
+**Typefaces:** Noto Serif Ethiopic for script (free: Noto Serif Ethiopic), Full Ethiopic syllabary support with a book-hand feel; for real Ge'ez, Amharic or Tigrinya text only.; Abyssinica SIL for body (free: Abyssinica SIL), SIL's Ethiopic text face, designed for full Ethiopic script support; good for longer Ethiopic text.; Alegreya for display (free: Alegreya), Calligraphic Latin serif with a warm, hand-written rhythm that sits well beside Ethiopic.  
+**Proportions and system:** manuscript page roughly 3:4 to 2:3 portrait, with one or two text columns; figure height about 60-80% of the panel; eyes enlarged to about 1/8 of the head height; outline weight about 1.5-2% of panel width; colour fields flat
+
+| Palette | Type | Composition | Texture and material | Motifs | Motion |
+| --- | --- | --- | --- | --- | --- |
+| parchment, carbon black, red, yellow ochre, green, blue | Ge'ez (Ethiopic) script on parchment, two-dot word separators and section marks | frontal figures centred on the page, arcaded canon tables, diptych and triptych panels, registers of narrative scenes, inscriptions naming figures and scenes | parchment leaves, wooden boards (acacia) for bindings and icons, tempera pigment, ink | evangelist portraits, the Virgin and Child, saints on horseback, such as Saint George with the dragon, crosses, arcades and columns, birds and animals | still and frontal; at most a slow fade between panels. Never animate sacred figures. |
+
+**Axes:** ornament 6 · geometry 4 · temperature 8 · time 1 · hand 9 · volume 8 · density 6  
+**Mood:** devotional, steadfast, vivid, direct, ancient  
+**Best for:** church, monastic and Ethiopian community organisations (with their participation); museum and heritage communication; book design and publishing about Ethiopia; education about Ge'ez and Ethiopian history  
+**Avoid for:** fashion prints, merchandise and novelty goods using sacred figures; alcohol, gaming or entertainment branding; parody or humorous alteration; generic 'African' styling  
+**Prompt terms:** Ethiopian illuminated manuscript, Ge'ez script on parchment, frontal figures with large almond eyes, bright flat colour with bold outline, Ethiopian diptych icon, arcaded canon tables, tempera on parchment, highland Ethiopian church painting  
+**Clichés to avoid:** large-eyed figures used as a generic 'ancient African' look; Ge'ez letters used as exotic texture with no meaning; mixing Ethiopian, Coptic and West African motifs into one pan-African pattern; cartoon versions of saints  
+**Accessibility:** Yellow ochre on parchment is about 1.8:1, decorative only. Set text in black (13.5:1) or the red (4.7:1). Real Ge'ez text needs a proper Ethiopic font with full syllable support and a screen-reader language tag.  
+**Cultural note:** This is living sacred art of the Ethiopian Orthodox Tewahedo Church and Eritrean Orthodox communities. Icons of Christ, the Virgin, angels and saints, and Ge'ez scripture are objects of veneration: do not alter them, use them on fashion, packaging or products, or animate them, and never use Ge'ez letters as meaningless pattern. Borrow only general qualities (flat bright colour, firm outline, frontal composition) for secular work; for anything touching the tradition, work with Ethiopian and Eritrean artists and church communities and credit them.  
+
+**Influenced by:** [Byzantine](historic.md#byzantine)  
+**Related:** [Illuminated Manuscript](historic.md#illuminated-manuscript), [Byzantine](historic.md#byzantine), [Tezhip (Ottoman illumination)](world-traditions.md#tezhip)  
+**Contrasts with:** [Minimalism](postwar-postmodern.md#minimalism), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Memphis](postwar-postmodern.md#memphis)  
+**Blends well with:** [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Flat Illustration](techniques-type.md#flat-illustration)
+
+**Blend treatments**
+
+| With | This style supplies | The other supplies | Treatment | Ratio |
+| --- | --- | --- | --- | --- |
+| [Editorial Minimal](postwar-postmodern.md#editorial-minimal) | warm parchment, a strong red accent and a single strong image | grid, white space and modern type hierarchy | Use photographed manuscript pages (credited, with permission) as the image layer and black-and-red text accents; everything else stays quiet. | 25/75 with editorial-minimal as anchor |
+| [Flat Illustration](techniques-type.md#flat-illustration) | frontal composition, large eyes, bright flat colour and firm outline | contemporary subjects and vector production | For secular work only: draw everyday people (never holy figures) frontally with bold outlines and the four bright colours on parchment. | 30/70 with flat-illustration as anchor |
+
+Sources: [Double-Sided Gospel Leaf, Ethiopia, first half 14th century (The Met, collection record)](https://www.metmuseum.org/art/collection/search/477148) · [Book of the Gospels, Ethiopia, late 14th-early 15th century (The Met, collection record)](https://www.metmuseum.org/art/collection/search/317618) · [Ethiopian art (Wikipedia)](https://en.wikipedia.org/wiki/Ethiopian_art) · [Garima Gospels (Wikipedia)](https://en.wikipedia.org/wiki/Garima_Gospels) · [Ge'ez script (Wikipedia)](https://en.wikipedia.org/wiki/Ge%CA%BDez_script)
 
 <a id="dancheong"></a>
 ### Dancheong
@@ -166,7 +343,7 @@ Painted decoration on the wooden brackets, beams and eaves of Korean palaces and
 **Accessibility:** High-saturation complementary pairs vibrate; avoid placing text across patterned bands.  
 **Cultural note:** Tied to Buddhist temples and royal architecture, and protected as Korean heritage; dragons and certain grades signal sacred or royal status.  
 
-**Related:** [Rosemaling](world-traditions.md#rosemaling), [Chinese blue-and-white porcelain](world-traditions.md#chinese-blue-and-white)  
+**Related:** [Rosemaling](world-traditions.md#rosemaling), [Chinese blue-and-white porcelain](world-traditions.md#chinese-blue-and-white), [Chinese window lattice](world-traditions.md#chinese-paper-architecture-lattice)  
 **Contrasts with:** [Minimalism](postwar-postmodern.md#minimalism), [Japandi](lifestyle-aesthetics.md#japandi), [Wabi-sabi](world-traditions.md#wabi-sabi)  
 **Blends well with:** [Flat Design](digital-ui.md#flat-design), [Kawaii](lifestyle-aesthetics.md#kawaii), [Pop Art](postwar-postmodern.md#pop-art), [Pixel Art](digital-ui.md#pixel-art)
 
@@ -243,6 +420,126 @@ Ornament of endless bands that weave over and under in unbroken loops, developed
 
 Sources: [Book of Kells (Britannica)](https://www.britannica.com/topic/Book-of-Kells) · [Lindisfarne Gospels (Britannica)](https://www.britannica.com/topic/Lindisfarne-Gospels) · [Celtic knot (Wikipedia, with citations to Romilly Allen 1904 and Bain 1951)](https://en.wikipedia.org/wiki/Celtic_knot)
 
+<a id="shibori"></a>
+### Shibori
+
+`shibori` · craft-tradition · 700 – now (Resist-dyed cloth survives from the 8th century in the Todai-ji donations of 756, some of it Chinese-made. Silk Kyo-kanoko and indigo cotton shibori in Arimatsu, Narumi and Bungo flourished in the Edo period; both are still made.) · also shibori-zome, Japanese shaped-resist dyeing, kanoko shibori, Arimatsu-Narumi shibori, Kyo shibori
+
+Japanese resist dyeing in which cloth is bound, stitched, folded, clamped or wrapped before it goes into the dye, so the hidden parts stay pale. Each method leaves its own soft-edged mark, from tiny fawn-spot rings to diagonal storm lines, and indigo on cotton is its best-known form.
+
+**Places:** Kyoto; Arimatsu and Narumi, Nagoya; Bungo (Oita); Nara (earliest surviving examples)  
+**People:** Kozo Takeda (descendant of an Arimatsu founding family; author of a shibori sample book)  
+**Institutions:** Arimatsu shibori artisan guild; Kyoto Shibori Museum  
+**Works to study:** Resist-dyed textiles in the Todai-ji donations, 756; Kozo Takeda, Shibori Sample Book, 1981, Mingei International Museum (1999-20-069); Edo-period kosode with full kanoko dot grounds
+
+**Principles:** Pattern comes from what the dye cannot reach; Accept soft, bleeding edges as the character of the mark; Repeat by hand, so every unit differs slightly; Let the cloth's folds and creases remain visible; Work in one dye at a time, building depth by repeated dips.
+
+**Signature moves:** an all-over field of soft-edged pale marks reserved out of deep indigo; each repeat slightly different because it was tied by hand; creases and puckers left in the cloth as evidence of the binding.
+
+**How to make it**
+
+1. Pick one technique and stay with it: kanoko dots, arashi diagonals, itajime folded grid or nui stitched lines.
+2. Set the structure first: for itajime fold to a square or triangle grid; for arashi set a 30-45 degree diagonal; for kanoko a staggered dot grid.
+3. Work in one hue family, indigo, building three or four values from repeated dips: pale aijiro, mid blue, deep kon.
+4. Reserve the pattern in undyed white; give every mark a feathered edge of 2-6% of its size, never a crisp vector edge.
+5. Vary each unit slightly in size, spacing and bleed so the repeat reads as handmade.
+6. For screen work, scan or photograph real dyed cloth, then use it in panels; keep text off the busiest areas.
+7. Pair with a plain gothic or humanist sans and lots of undyed ground.
+
+**It never:** multi-colour rainbow dyeing; hard vector edges on every mark; photographic gradients or gloss; ornament added on top of the dyed field.
+
+**Starting colours:** `#f1ede4` ground (undyed cotton) · `#1f2a44` ink (kon deep indigo) · `#3d5a80` secondary (ai mid indigo) · `#a9c2d6` secondary (aijiro pale indigo) · `#a8343a` accent (beni safflower red (silk kanoko))  
+**Typefaces:** Zen Kaku Gothic New for body (free: Zen Kaku Gothic New), Soft, open gothic for Japanese and Latin; stays calm beside busy pattern.; Shippori Mincho for display (free: Shippori Mincho), Mincho headings set small and spaced; gives a craft register without competing with the cloth.  
+**Proportions and system:** patterned panels 40-60% of a layout; text sits on plain undyed or deep indigo blocks; itajime: square fold modules of 1/6 to 1/10 of the panel width; arashi: diagonal at 30-45 degrees, line spacing 2-4% of panel height; kanoko dots 1-3% of panel width, staggered half-step rows
+
+| Palette | Type | Composition | Texture and material | Motifs | Motion |
+| --- | --- | --- | --- | --- | --- |
+| deep indigo, mid and pale indigo, undyed cotton white, safflower red and purple on silk | plain humanist sans or gothic, Mincho for headings, set small | all-over repeat fields, grid of folded and clamped squares or triangles, diagonal bands that run off the edge | cotton, linen and silk, puckered, crinkled cloth left un-ironed, feathered dye edges | kanoko fawn-spot dots, kumo spider rings, arashi diagonal rain streaks, itajime folded-clamp grids, nui stitched lines | slow ink-bleed reveals and gentle unfolding; edges soften as they appear |
+
+**Axes:** ornament 5 · geometry 5 · temperature 3 · time 2 · hand 9 · volume 4 · density 6  
+**Mood:** calm, fluid, crafted, fresh, grounded  
+**Best for:** textile, fashion and homeware brands; packaging and surface pattern; wellness, bath and summer hospitality; craft education and workshops  
+**Avoid for:** data-dense interfaces where pattern competes with content; brands needing crisp, hard-edged precision; anything presenting printed imitations as hand-dyed  
+**Prompt terms:** shibori indigo, kanoko tied dots, arashi pole-wrapped diagonal, itajime fold and clamp, kumo spider shibori, puckered cotton, feathered dye edges, natural indigo vat  
+**Clichés to avoid:** rainbow tie-dye labelled shibori; flat digital blue gradients with no fold or bleed; one stock indigo texture repeated as every background  
+**Accessibility:** Busy shibori fields behind text cut legibility; place text on a plain undyed or deep indigo panel. Pale indigo on white fails for body text.  
+**Cultural note:** A living craft with named regional communities, notably the Arimatsu-Narumi and Kyoto shibori makers. Name the technique and place rather than saying 'Japanese tie-dye', do not call printed or digital imitations shibori, and for lasting visible work commission or license real dyed cloth from a named studio and credit it.  
+
+**Related:** [Bandhani](indian-roots.md#bandhani), [Batik](world-traditions.md#batik), [Ikat and Patola](indian-roots.md#ikat-patola), [Bògòlanfini (mudcloth)](world-traditions.md#mudcloth), [Mingei](world-traditions.md#mingei), [Sashiko and Boro](world-traditions.md#sashiko-boro), [Wagara (traditional Japanese patterns)](world-traditions.md#wagara)  
+**Contrasts with:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Neumorphism](digital-ui.md#neumorphism), [High-Tech Architecture](postwar-postmodern.md#high-tech-architecture)  
+**Blends well with:** [Japandi](lifestyle-aesthetics.md#japandi), [Scandinavian Design](lifestyle-aesthetics.md#scandinavian), [Mingei](world-traditions.md#mingei), [Sashiko and Boro](world-traditions.md#sashiko-boro)
+
+**Blend treatments**
+
+| With | This style supplies | The other supplies | Treatment | Ratio |
+| --- | --- | --- | --- | --- |
+| [Japandi](lifestyle-aesthetics.md#japandi) | soft hand-dyed pattern and deep indigo colour | calm rooms, pale timber and functional forms | Japandi sets the space and layout; shibori enters through textiles, cushions or a single dyed panel. Keep patterned area small against plain timber and plaster. | 25/75 with Japandi as anchor |
+| [Scandinavian Design](lifestyle-aesthetics.md#scandinavian) | indigo depth and irregular handmade repeat | airy white space, birch light and humane functional forms | Scandinavian structure and light; shibori indigo becomes the one strong colour, used on textiles or a hero image. | 30/70 with Scandinavian as anchor |
+| [Mingei](world-traditions.md#mingei) | a specific dye technique and pattern vocabulary | the ethic of anonymous, useful everyday craft and its ceramics and wood | Share the folk-craft ethic: indigo shibori cloth beside stoneware and wood. Mingei governs the selection and the plain presentation. | 50/50 |
+| [Sashiko and Boro](world-traditions.md#sashiko-boro) | dyed indigo grounds and soft resist pattern | white running-stitch lines and layered patching | Use shibori-dyed cloth as the base and sashiko stitch or boro patches on top; both share indigo cotton, so keep colour to indigo and white. | 60/40 with shibori as anchor |
+
+Sources: [The history of shibori (Kyoto Shibori Museum)](https://en.shibori.jp/history) · [Shibori Sample Book, in Blue Gold: The Art and Science of Indigo (Mingei International Museum)](https://publications.mingei.org/blue-gold/catalogue/8/) · [Shibori (Wikipedia)](https://en.wikipedia.org/wiki/Shibori)
+
+<a id="wagara"></a>
+### Wagara (traditional Japanese patterns)
+
+`wagara` · craft-tradition · 794 – now (Several motifs came from China and the Silk Road and were naturalised in the Heian period (794-1185), when court dress fixed many of them; seigaiha appears earlier still on a haniwa figure. The Edo period spread them to townspeople's kimono, and they remain everyday patterns on textiles, tenugui, packaging and logos.) · also wa-gara, Japanese traditional patterns, monyo, seigaiha, asanoha, shippo, kikko, yagasuri
+
+The family of named Japanese repeat patterns, such as seigaiha waves, asanoha hemp leaves, shippo linked circles, kikko tortoiseshell hexagons and yagasuri arrow feathers. Built on simple geometry, each carries a wish (longevity, growth, harmony, good fortune) and covers kimono, ceramics, lacquer, paper and packaging.
+
+**Places:** Heian court, Kyoto; Edo-period towns across Japan  
+**People:** Iwai Hanshiro (kabuki actor who popularised asanoha in the Edo period); Sanogawa Ichimatsu (kabuki actor who gave his name to the ichimatsu check)  
+**Institutions:** Heian court dress (yusoku patterns); kimono dyers and weavers; kabuki theatre costume  
+**Works to study:** Seigaiha on costumes for the gagaku court dance of the same name; Asanoha on the robes of Heian to Muromachi Buddhist statues; Kikko tortoiseshell on court dress, armour and lacquerware; Ichimatsu check in the Tokyo 2020 Olympic and Paralympic logos
+
+**Principles:** Build every pattern from one geometric unit that tiles without end; Give each pattern a name and a wish; Use one pattern per surface, in one or two colours; Let scale and colour change the mood, not the structure; Treat the endless repeat as an image of continuity.
+
+**Signature moves:** one named geometric unit tiled edge to edge in one or two colours; pattern held to a band, lining or panel against a plain field; colour chosen from the kimono palette: indigo, vermilion, plum, grass green.
+
+**How to make it**
+
+1. Choose one pattern for its meaning: kikko for longevity, asanoha for healthy growth, shippo for harmony, seigaiha for continuing calm, yagasuri for setting out.
+2. Construct the unit exactly: seigaiha from concentric arcs offset by half a unit each row; asanoha from six diamonds round a point on a triangular grid; shippo from circles overlapping by a quarter; kikko from regular hexagons.
+3. Build it as a seamless tile (CSS background, SVG pattern or katagami-style stencil) and check the repeat at three sizes.
+4. Limit colour to one pattern colour on one ground, plus at most one accent.
+5. Decide the role: full ground for packaging, band or border for print, lining or inside surface for a reveal.
+6. Cut a plain panel for type; never set text directly on the repeat.
+7. Scale the unit so it reads as texture at a glance (often 2-5% of the shorter side) rather than as a set of individual icons.
+
+**It never:** mixing several named patterns in one field; free-form organic scatter without a grid; gradients and 3D shading on the pattern; distortion or perspective warping of the repeat.
+
+**Starting colours:** `#f3eee2` ground (kinari unbleached) · `#22304d` ink (kon indigo) · `#b83a32` accent (shu vermilion) · `#5f7a3a` secondary (wakakusa young-grass green) · `#7b3b5a` secondary (ebicha plum) · `#b49248` secondary (kin gold)  
+**Typefaces:** Zen Old Mincho for display (free: Zen Old Mincho), Classical Mincho for pattern names and short messages.; BIZ UDPGothic for body (free: BIZ UDPGothic), Highly legible gothic for supporting text on plain panels.  
+**Proportions and system:** unit size 2-5% of the shorter side for texture; 8-15% when the pattern is the hero; seigaiha: each row offset by half a unit, arc radius equal to half the unit width, 3-4 concentric rings; asanoha and kikko on a 60-degree triangular grid; text panels on a plain ground with padding of at least two pattern units
+
+| Palette | Type | Composition | Texture and material | Motifs | Motion |
+| --- | --- | --- | --- | --- | --- |
+| kon indigo, vermilion and beni red, young-grass green, plum purple, gold, unbleached white | Mincho for names and wishes, plain gothic for supporting text | edge-to-edge repeat fields, pattern as a border, band or lining, a plain panel cut out of a patterned ground for text | dyed and woven kimono silk and cotton, katagami stencil-dyed cloth, chiyogami and washi paper, lacquer and ceramics | seigaiha overlapping wave arcs, asanoha six-diamond star, shippo interlocking circles, kikko hexagons and bishamon kikko, yagasuri arrow feathers, ichimatsu check, uroko scales, tatewaku rising steam | slow, seamless pans across a repeat, as if cloth were unrolling; no spinning or kaleidoscope effects |
+
+**Axes:** ornament 6 · geometry 9 · temperature 5 · time 2 · hand 5 · volume 4 · density 7  
+**Mood:** auspicious, orderly, festive, familiar, graceful  
+**Best for:** packaging, wrapping and gift ranges; textile and stationery design; restaurant, tea and hospitality identity; background and lining patterns in larger systems  
+**Avoid for:** dense data interfaces where pattern competes with content; using auspicious patterns for products that contradict their wish; pan-Asian pastiche mixed with Chinese and Korean patterns as if interchangeable  
+**Prompt terms:** seigaiha wave pattern, asanoha hemp-leaf pattern, shippo interlocking circles, kikko hexagon tortoiseshell, yagasuri arrow feathers, katagami stencil-dyed, two-colour repeat on washi, Japanese traditional pattern  
+**Clichés to avoid:** gold seigaiha on red as the only signal of 'Japan'; several wagara crowded into one design; patterns distorted or warped to fill odd shapes  
+**Accessibility:** Busy repeats behind text reduce legibility; put text on plain panels. Fine high-contrast repeats can shimmer on screen and in motion, so use larger units or lower contrast for backgrounds and respect reduced-motion.  
+**Cultural note:** The geometric patterns themselves are shared heritage and fine to use, but they carry wishes, so match the meaning to the use. Some motifs also appear on Buddhist statues or deity armour (asanoha, bishamon kikko), so avoid them on disrespectful products. Patterns can become family crests when enclosed as a mon, so do not turn one into a crest-like mark that copies a real family's. Credit dyers or stencil makers when using their actual cloth or katagami.  
+
+**Related:** [Kamon (Japanese family crests)](world-traditions.md#kamon), [Sashiko and Boro](world-traditions.md#sashiko-boro), [Shibori](world-traditions.md#shibori), [Islamic geometric pattern](world-traditions.md#islamic-geometric), [Chinoiserie](historic.md#chinoiserie), [Rinpa](world-traditions.md#rinpa)  
+**Contrasts with:** [Brutalist Web Design](digital-ui.md#brutalist-web), [Grunge Typography](postwar-postmodern.md#grunge-typography), [Expressionism](modern-movements.md#expressionism)  
+**Blends well with:** [Kamon (Japanese family crests)](world-traditions.md#kamon), [Rinpa](world-traditions.md#rinpa), [Japandi](lifestyle-aesthetics.md#japandi), [Editorial Minimal](postwar-postmodern.md#editorial-minimal)
+
+**Blend treatments**
+
+| With | This style supplies | The other supplies | Treatment | Ratio |
+| --- | --- | --- | --- | --- |
+| [Kamon (Japanese family crests)](world-traditions.md#kamon) | the surrounding repeat and surface | a single identity emblem | An original crest on a plain field, with a wagara repeat only in borders, linings or reverse sides. Keep the pattern off the crest. | 40/60 with kamon as anchor |
+| [Rinpa](world-traditions.md#rinpa) | small-scale orderly repeats | large flat pictorial nature on gold | Rinpa image as the hero; one quiet wagara in a single colour for frames, packaging insides or secondary surfaces. | 30/70 with Rinpa as anchor |
+| [Japandi](lifestyle-aesthetics.md#japandi) | pattern and auspicious meaning in small doses | calm interiors, pale wood and functional forms | Japandi rooms and layout; wagara on one textile, tile or paper surface, in a muted indigo or grass green. | 20/80 with Japandi as anchor |
+| [Editorial Minimal](postwar-postmodern.md#editorial-minimal) | a single precise pattern band or cover surface | strict grid, white space and quiet typography | Use a wagara as the cover or chapter divider only; inner pages stay plain editorial. | 20/80 with editorial-minimal as anchor |
+
+Sources: [Traditional Japanese Patterns (Nippon.com, Nippon Communications Foundation)](https://www.nippon.com/en/japan-data/h00478/traditional-japanese-patterns.html) · [seigaiha (JAANUS, Japanese Architecture and Art Net Users System)](https://aisf.or.jp/~jaanus/deta/s/seigaiha.htm) · [asa-no-ha (JAANUS)](https://aisf.or.jp/~jaanus/deta/a/asanoha.htm) · [kikkoumon (JAANUS)](https://www.aisf.or.jp/~jaanus/deta/k/kikkoumon.htm)
+
 <a id="islamic-geometric"></a>
 ### Islamic geometric pattern
 
@@ -290,8 +587,8 @@ An ornamental system of interlaced stars, polygons and strapwork generated with 
 **Cultural note:** Often appears in sacred contexts; never use Qur'anic text or invented Arabic script as decoration, and avoid pairing with products that conflict with religious norms.  
 
 **Influenced by:** [Ancient Roman](historic.md#roman), [Byzantine](historic.md#byzantine)  
-**Influenced:** [Zellige](world-traditions.md#zellige), [Persian miniature](world-traditions.md#persian-miniature), [Mughal Painting](indian-roots.md#mughal), [Jali (Pierced Screen)](indian-roots.md#jali), [Indo-Saracenic Architecture](indian-roots.md#indo-saracenic), [Generative Art](digital-ui.md#generative-art)  
-**Related:** [Zellige](world-traditions.md#zellige), [Jali (Pierced Screen)](indian-roots.md#jali)  
+**Influenced:** [Zellige](world-traditions.md#zellige), [Persian miniature](world-traditions.md#persian-miniature), [Mughal Painting](indian-roots.md#mughal), [Jali (Pierced Screen)](indian-roots.md#jali), [Indo-Saracenic Architecture](indian-roots.md#indo-saracenic), [Generative Art](digital-ui.md#generative-art), [Tezhip (Ottoman illumination)](world-traditions.md#tezhip)  
+**Related:** [Zellige](world-traditions.md#zellige), [Jali (Pierced Screen)](indian-roots.md#jali), [Wagara (traditional Japanese patterns)](world-traditions.md#wagara), [Chinese window lattice](world-traditions.md#chinese-paper-architecture-lattice), [Iznik and Ottoman court ornament](world-traditions.md#iznik-ottoman)  
 **Contrasts with:** [Art Brut](modern-movements.md#art-brut), [Grunge Typography](postwar-postmodern.md#grunge-typography), [Wabi-sabi](world-traditions.md#wabi-sabi)  
 **Blends well with:** [Art Deco](modern-movements.md#art-deco), [Generative Art](digital-ui.md#generative-art), [Minimalism](postwar-postmodern.md#minimalism), [Luxury Typography](techniques-type.md#luxury-typography)
 
@@ -305,6 +602,66 @@ An ornamental system of interlaced stars, polygons and strapwork generated with 
 | [Luxury Typography](techniques-type.md#luxury-typography) | rich pattern field and gilded detail | didone type, wide tracking and vast space | Confine the pattern to a band, border or packaging lining; keep the rest as quiet didone layout. Gold links both. | 30/70 with luxury-typography as anchor |
 
 Sources: [Geometric Patterns in Islamic Art (Heilbrunn Timeline, The Met)](https://www.metmuseum.org/essays/geometric-patterns-in-islamic-art) · [Islamic arts (Britannica)](https://www.britannica.com/topic/Islamic-arts)
+
+<a id="khmer-angkor"></a>
+### Khmer Angkor relief and ornament
+
+`khmer-angkor` · period · 800 – 1450 (The Angkor period of the Khmer Empire, from about the 9th century until the empire's fall in the mid-15th century. Angkor Wat was built under Suryavarman II (r. 1113-c. 1150) and dedicated to Vishnu, turning Theravada Buddhist from the late 13th century; Jayavarman VII (r. 1181-1218) built Buddhist temples such as Banteay Chhmar.) · also Angkorian art, Khmer temple art, Angkor Wat style
+
+The carved sandstone language of Angkor-period Cambodian temples: long narrative bas-relief galleries, rows of crowned devatas, dense foliate lintels and pediments, naga balustrades and lotus-bud towers. Shallow relief covers walls like woven textile, read by raking light.
+
+**Places:** Angkor, Siem Reap, Cambodia; Banteay Chhmar, northwest Cambodia  
+**People:** Suryavarman II; Jayavarman VII  
+**Institutions:** National Museum of Cambodia, Phnom Penh; Angkor World Heritage Site (UNESCO 1992)  
+**Works to study:** Angkor Wat bas-relief galleries, including the Churning of the Sea of Milk; Devata figures of Angkor Wat (over 1,796 inventoried); Ten-armed Lokeshvara relief, Banteay Chhmar, c. 1200
+
+**Principles:** Carve in shallow relief so whole walls read as one continuous surface; Tell epics in long horizontal registers with crowds of repeated figures; Frame every doorway with a dense foliate lintel and pediment; Repeat crowned female figures (devatas, apsaras) as a rhythm along walls; Organise the plan around a central axis and concentric enclosures.
+
+**Signature moves:** a long horizontal register of shallow relief figures lit by low raking light; a dense foliate lintel framing a dark doorway; a rhythm of crowned devata figures repeated along a stone wall.
+
+**How to make it**
+
+1. Choose the register: narrative gallery, devata rhythm, or doorway lintel. Use one.
+2. Work from abstract foliate scroll and architecture first; use figures only if the context is cultural or educational and Cambodian partners are involved.
+3. Render in a narrow sandstone range and light it from a low angle so relief reads by shadow.
+4. Lay out long horizontal bands with a symmetric frame or pediment shape at the centre.
+5. Add weathering lightly: lichen tint, a softened edge; do not add jungle roots as decoration.
+6. Set text on plain dark or pale panels in a Khmer face for Khmer text and a chiselled serif for Latin.
+7. Credit Angkor or the specific temple and source images from Cambodian institutions.
+
+**It never:** adventure-game jungle clichés; sacred figures on trivial products; mixing Thai or Indian temple elements in as 'Khmer'; glossy gold where stone was not gilded; text over relief.
+
+**Starting colours:** `#cdbd9f` ground (Kulen sandstone) · `#2b2622` ink (relief shadow) · `#8c4a32` accent (laterite red-brown) · `#5e6b4d` secondary (lichen moss) · `#7d7a72` secondary (weathered stone grey)  
+**Typefaces:** Moul for display (free: Moul), Traditional Khmer display style for short Khmer titles.; Noto Serif Khmer for body (free: Noto Serif Khmer), Readable Khmer serif with correct shaping.; Cormorant Garamond for secondary (free: Cormorant Garamond), Chiselled Latin serif that suits carved stone without imitating it.  
+**Proportions and system:** long horizontal relief bands of 4:1 or wider; lintel and pediment over a doorway at about 1:3 of the door height; devata figures repeated at regular intervals, roughly figure height to gap 3:1; central axis with concentric frames or margins
+
+| Palette | Type | Composition | Texture and material | Motifs | Motion |
+| --- | --- | --- | --- | --- | --- |
+| grey-gold sandstone, deep shadow, laterite red-brown, lichen and moss greens, weathered grey | Khmer script in classical forms for real text, incised, chiselled serif display | long registers of narrative relief, symmetrical pediments over doorways, repeated standing figures in niches, concentric galleries around a central tower | Kulen sandstone, laterite, chisel-cut foliate scroll, weathered and lichen-stained stone, raking light in shallow relief | devatas and apsaras with spiked crowns and jewellery, naga serpent balustrades, lotus-bud towers, lotus rosettes, foliate lintels with central figures, scenes from the Ramayana and Mahabharata | slow raking-light pans across relief, as if the sun moves along a gallery |
+
+**Axes:** ornament 9 · geometry 6 · temperature 6 · time 1 · hand 9 · volume 7 · density 9  
+**Mood:** monumental, sacred, timeless, intricate, serene  
+**Best for:** Cambodian cultural and heritage projects; museum exhibitions and catalogues; travel and documentary made with Cambodian partners; stone and architecture texture references; border and frieze studies  
+**Avoid for:** casino, bar or nightclub theming; fantasy 'lost temple' game clichés without Cambodian input; floor, footwear or underwear prints with sacred figures; fast UI work  
+**Prompt terms:** Khmer sandstone bas-relief, Angkor Wat devata relief, foliate temple lintel, naga balustrade, raking light on carved sandstone, lichen-stained temple stone, narrative relief gallery  
+**Clichés to avoid:** 'jungle temple' adventure styling with roots everywhere; Buddha heads as spa décor; mixing Khmer, Thai and Indian temple forms into a generic 'exotic' temple; looted-object glamour  
+**Accessibility:** Sandstone tones are close in value; only the dark ink reaches text contrast (8.11:1). Never set text on relief textures, and keep laterite red and moss green for non-text marks.  
+**Cultural note:** Angkor is a national symbol of Cambodia (it appears on the flag) and a living Buddhist site; its reliefs include Hindu deities and epics and Buddhist figures such as Lokeshvara. Do not place deities, Buddha images or devatas on products where that would offend, and do not alter them for humour. Khmer temples suffered heavy looting (four Banteay Chhmar Lokeshvaras were torn from the wall in 1998), so never use or glamorise objects of unclear provenance, and prefer images from Cambodian institutions such as the National Museum of Cambodia. Cambodian stone carvers and artists are a living community: commission and credit them.  
+
+**Influenced:** [Lai Thai](world-traditions.md#lai-thai)  
+**Related:** [Nagara Temple Architecture](indian-roots.md#nagara-temple), [Dravida Temple Architecture](indian-roots.md#dravidian-temple), [Lai Thai](world-traditions.md#lai-thai), [Wayang kulit](world-traditions.md#wayang-kulit), [Shilpa Shastra and Vastu Canons](indian-roots.md#shilpa-shastra-vastu)  
+**Contrasts with:** [Flat Design](digital-ui.md#flat-design), [Minimalism](postwar-postmodern.md#minimalism), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Y2K Aesthetic](digital-ui.md#y2k)  
+**Blends well with:** [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Duotone](techniques-type.md#duotone), [Art Deco](modern-movements.md#art-deco)
+
+**Blend treatments**
+
+| With | This style supplies | The other supplies | Treatment | Ratio |
+| --- | --- | --- | --- | --- |
+| [Editorial Minimal](postwar-postmodern.md#editorial-minimal) | one monumental relief image and a frieze rhythm | calm grid, white space and restrained type | A full-width relief photograph or drawn frieze heads the layout; all text sits on plain ground below. | 30/70 with editorial-minimal as anchor |
+| [Duotone](techniques-type.md#duotone) | carved relief detail and stone texture | two-colour photographic treatment | Render relief photography in sandstone and shadow duotone so depth reads clearly and the palette stays unified. | 60/40 with khmer-angkor as anchor |
+| [Art Deco](modern-movements.md#art-deco) | stepped towers, frieze bands and dense relief | geometric framing and streamlined type | Deco frames and type; a Khmer-inspired foliate frieze as one band. Keep figures out of it. | 30/70 with art-deco as anchor |
+
+Sources: [Angkor Wat (Wikipedia)](https://en.wikipedia.org/wiki/Angkor_Wat) · [Beyond Angkor: Cambodian Sculpture from Banteay Chhmar (Cleveland Museum of Art)](https://www.clevelandart.org/articles/beyond-angkor) · [Southeast Asia collection, including Khmer art (Musée Guimet)](https://www.guimet.fr/en/collections/southeast-asia)
 
 <a id="ma-negative-space"></a>
 ### Ma
@@ -353,7 +710,7 @@ The Japanese idea of the meaningful gap: the interval between objects, sounds or
 
 **Influenced by:** [Sumi-e](world-traditions.md#sumi-e), [Wabi-sabi](world-traditions.md#wabi-sabi)  
 **Influenced:** [Minimalism](postwar-postmodern.md#minimalism), [Japandi](lifestyle-aesthetics.md#japandi), [Editorial Minimal](postwar-postmodern.md#editorial-minimal)  
-**Related:** [Wabi-sabi](world-traditions.md#wabi-sabi), [Shibui](world-traditions.md#shibui), [Sumi-e](world-traditions.md#sumi-e), [Minimalism](postwar-postmodern.md#minimalism)  
+**Related:** [Wabi-sabi](world-traditions.md#wabi-sabi), [Shibui](world-traditions.md#shibui), [Sumi-e](world-traditions.md#sumi-e), [Minimalism](postwar-postmodern.md#minimalism), [Shodo (Japanese calligraphy)](techniques-type.md#shodo), [Chinese calligraphy](techniques-type.md#chinese-calligraphy)  
 **Contrasts with:** [Memphis](postwar-postmodern.md#memphis), [Kitsch](postwar-postmodern.md#kitsch)  
 **Blends well with:** [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Japandi](lifestyle-aesthetics.md#japandi), [Luxury Typography](techniques-type.md#luxury-typography)
 
@@ -367,6 +724,127 @@ The Japanese idea of the meaningful gap: the interval between objects, sounds or
 | [Luxury Typography](techniques-type.md#luxury-typography) | meaningful pause | didone and wide tracking | Luxury type set into large ma intervals; avoid centring everything. | 40/60 with luxury-typography as anchor |
 
 Sources: [Thoughts Beyond Architecture: The Extensive Work of Arata Isozaki (artscape Japan)](https://artscape.jp/artscape/eng/focus/1410_01.html) · [On Japanese Minimalism (Contemporary Aesthetics)](https://contempaesthetics.org/?p=10572)
+
+<a id="chinese-paper-architecture-lattice"></a>
+### Chinese window lattice
+
+`chinese-paper-architecture-lattice` · craft-tradition · 850 – now (The lattice-over-board door and window form appears around the mid-9th to early 10th century and splits into named types under the Song; most surviving domestic pieces are late Qing to early Republic (late 19th-early 20th c.). Daniel Sheets Dye catalogued the patterns in 1937; George Stiny modelled ice-ray lattices as shape grammars in 1977.) · also Chinese lattice, huachuang (flower windows), chuang ge, ice-ray lattice (binglie), leak windows
+
+The geometric wooden grilles of Chinese doors and windows, read as a graphic system: thin bars dividing a frame into cracked-ice polygons, interlocking meanders, grids and floral cells. Light, shadow and the view behind become part of the pattern.
+
+**Places:** China, with especially varied work in Jiangnan, Yunnan and Guangdong; Suzhou classical gardens  
+**People:** Daniel Sheets Dye (cataloguer); George Stiny (shape-grammar analysis); Ma Weidu (collector, Guanfu Museum)  
+**Institutions:** Guanfu Museum, Beijing (opened 1996); Lingering Garden, Suzhou  
+**Works to study:** Ice-ray latticed window, Lingering Garden, Suzhou; Daniel Sheets Dye, A Grammar of Chinese Lattice
+
+**Principles:** Divide a frame recursively: split a shape, then split the parts at varying proportions; Keep one bar weight throughout so the pattern reads as a single woven plane; Let the pattern carry structure as well as ornament; Use the void: light, shadow and the scene beyond complete the design; Vary pattern by region and building type, from uniform palace grids to freer garden windows.
+
+**Signature moves:** a frame filled with thin, even-weight bars that subdivide into irregular cracked-ice polygons; dark timber lattice against a pale wall, with light and the view showing through; the lattice used as a frame for a single picture or view.
+
+**How to make it**
+
+1. Pick one pattern family: ice-ray, grid, meander or floral cell. Do not mix several.
+2. Set the outer frame (rectangle, circle or shaped window) and a single bar width, about 1/40 to 1/60 of the frame width.
+3. For ice-ray, split the frame with one straight bar, then split each part again at a different proportion; stop when cells are fairly even in size.
+4. Render the bars in dark timber on a pale whitewashed ground, or as pale light through a dark field.
+5. Use the open cells: place a photo, view or colour behind, or let cast shadows fall across the page.
+6. Keep text outside the lattice or on a solid panel; pair with a quiet serif.
+7. Note the source pattern and region in the design rationale.
+
+**It never:** dragons, lanterns and fans added for 'Chinese' flavour; varying bar weights in one panel; glossy chrome or neon bars; text set directly on lattice lines; perfect repeating tiles for ice-ray.
+
+**Starting colours:** `#efe9dc` ground (whitewashed wall) · `#3b2a20` ink (dark stained timber) · `#9b3426` accent (lacquer red) · `#6f726f` secondary (grey roof tile) · `#5d6b4f` secondary (garden green through the grille)  
+**Typefaces:** Noto Serif SC for body (free: Noto Serif SC), Song/Ming forms share the lattice's straight, constructed strokes.; Noto Sans SC for secondary (free: Noto Sans SC), Even-stroke sans for captions and wayfinding beside lattice screens.; EB Garamond for display (free: EB Garamond), Classical Latin companion for titles; keep the lattice as the ornament.  
+**Proportions and system:** bar width 1/40 to 1/60 of frame width; one weight throughout; ice-ray: recursive two-way splits with ratios varying between about 1:3 and 1:1; door panels in runs of 6, 8 or 12, lattice over a solid lower board; framed-view windows: roughly 40-60% of the wall left plain around them
+
+| Palette | Type | Composition | Texture and material | Motifs | Motion |
+| --- | --- | --- | --- | --- | --- |
+| dark lacquered or stained timber, whitewashed wall, lacquer red, grey roof-tile, garden greens seen through the grille | Song/Ming serif text set in a regular grid, geometric display type with even strokes | rectangular, round and shaped frames set in plain walls, recursive polygon subdivision, framed views (a window as a picture of the garden beyond), repeated door panels in rows of 6, 8 or 12 | joined timber bars, carved board panels below the lattice, cast shadows on floor and wall, whitewash and plaster | ice-ray (cracked ice), prunus blossom over ice-ray, continuous unbroken meander lines, wan-sign (manji) interlock, carved story scenes on door boards | slow shadow drift as if the sun moves across the grille; panels slide or fold, never bounce |
+
+**Axes:** ornament 6 · geometry 9 · temperature 6 · time 2 · hand 7 · volume 4 · density 7  
+**Mood:** ordered, intricate, calm, architectural, filtered  
+**Best for:** background patterns and dividers; architecture, hospitality and garden brands; generative and parametric pattern work; packaging with die-cut windows; wayfinding screens and partitions  
+**Avoid for:** behind body text (busy lines hurt reading); tiny icons where bars merge; contexts needing a soft, organic feel  
+**Prompt terms:** Chinese wooden window lattice, ice-ray lattice pattern, cracked ice geometric grille, Suzhou garden lattice window, light through wooden lattice shadows, dark timber against whitewashed wall  
+**Clichés to avoid:** generic 'oriental' fretwork borders on takeaway menus; red-and-gold lattice frames around everything; lattice mixed with dragons, lanterns and fans as pan-Asian pastiche; perfectly regular ice-ray tiling (the real pattern is irregular)  
+**Accessibility:** Fine line patterns behind text cause visual noise and can trouble readers with dyslexia or low vision; keep lattice out of text areas or drop it below 10% contrast. Animated shadow patterns should respect reduced-motion settings.  
+**Cultural note:** These are architectural fittings from Chinese homes, temples, palaces and gardens; many antique panels were stripped from houses during redevelopment in the 1980s-90s and sold, so buying or photographing salvaged panels raises provenance questions. Name the region or garden that a pattern comes from rather than calling it 'oriental'. Carved door boards can carry story scenes and auspicious meanings; do not invent symbolism, and credit sources such as Dye's catalogue when reproducing specific patterns. Note that 'chuanghua' is also the name of paper-cut window decorations, a separate craft (see paper-cut).  
+
+**Influenced:** [Generative Art](digital-ui.md#generative-art)  
+**Related:** [Jali (Pierced Screen)](indian-roots.md#jali), [Islamic geometric pattern](world-traditions.md#islamic-geometric), [Chinoiserie](historic.md#chinoiserie), [Paper-Cut](techniques-type.md#paper-cut), [Dancheong](world-traditions.md#dancheong)  
+**Contrasts with:** [Art Brut](modern-movements.md#art-brut), [Grunge Typography](postwar-postmodern.md#grunge-typography), [Psychedelic](postwar-postmodern.md#psychedelic)  
+**Blends well with:** [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Generative Art](digital-ui.md#generative-art), [Chinese calligraphy](techniques-type.md#chinese-calligraphy)
+
+**Blend treatments**
+
+| With | This style supplies | The other supplies | Treatment | Ratio |
+| --- | --- | --- | --- | --- |
+| [Editorial Minimal](postwar-postmodern.md#editorial-minimal) | a precise, intricate pattern field and a frame for images | white space, grid and quiet typography | Use one lattice panel as a section divider or image frame inside a strict editorial grid; all text stays on plain ground. | 20/80 with editorial-minimal as anchor |
+| [Generative Art](digital-ui.md#generative-art) | a historical subdivision rule (recursive splitting) and bar logic | code, randomness and variation at scale | Implement the split rule in code to grow unique lattices per item or user, keeping single bar weight and the timber-on-wall palette. | 50/50 |
+| [Chinese calligraphy](techniques-type.md#chinese-calligraphy) | geometric structure and architectural frame | a living brushed gesture | A lattice window or border frames one calligraphic column; the lattice stays thin and dark so the brushwork leads. | 30/70 with calligraphy as anchor |
+
+Sources: [Shape Grammars of Ice-ray Chinese Lattice Designs (MIT)](https://web.mit.edu/haldane/www/icerays/index.html) · [Ice-ray patterns: a rediscovery of past design for the future (Xi'an Jiaotong-Liverpool University, 2024)](https://www.xjtlu.edu.cn/en/news/2024/03/ice-ray-patterns-a-rediscovery-of-past-design-for-the-future) · [Windows in Chinese Architecture, Part 2: Guanfu Museum (Kouji Ichikawa, Window Research Institute, 2018)](https://madoken.jp/en/series/3506/)
+
+<a id="kamon"></a>
+### Kamon (Japanese family crests)
+
+`kamon` · craft-tradition · 900 – now (Begun by Heian-period nobility (marks on ox-drawn carriages); spread to warrior clans in the Sengoku wars, then to merchants and artisans in the Edo period. Many Japanese companies still build logos on crests, and new kamon are still being made.) · also mon, mondokoro, Japanese family crest, Japanese heraldry
+
+Japanese emblems that identify a family, shrine, temple or institution. Drawn as flat, usually single-colour devices, often set in a circle, they reduce plants, animals, tools and natural forms to symmetrical geometry, and have marked carriages, armour, kimono, roof tiles and company logos for over a thousand years.
+
+**Places:** Kyoto (Heian court); Japan-wide under warrior and merchant households  
+**People:** Tokugawa clan (triple hollyhock); Takeda clan (four diamonds); Mitsui family (well-frame crest)  
+**Institutions:** Heian aristocratic households; samurai clans; Edo merchant houses  
+**Works to study:** Tokugawa triple-hollyhock (mitsuba aoi) crest on armour, lacquer and roof tiles; Maki-e sake bottle with Tokugawa crest, 18th century; Black formal montsuki kimono with five white crests
+
+**Principles:** Reduce a subject to a flat, single-colour silhouette; Build the form on circle and radial symmetry; Make it legible at a glance and at any size; Identity first: a mon belongs to someone; Vary by small, meaningful changes (petal count, enclosure, line weight).
+
+**Signature moves:** a natural subject reduced to a flat, symmetrical silhouette in one colour; the circle as frame, often a ring enclosing the motif; white reserved out of black, readable at a glance.
+
+**How to make it**
+
+1. Start with what the owner stands for: a plant, tool, place or a pun on the name, as merchant houses did.
+2. Draw on a construction grid of concentric circles and radial lines (3, 4, 5, 6 or 8 divisions).
+3. Build every curve from circular arcs; snap joins to the grid so the mark could be redrawn with compass and ruler.
+4. Reduce to one colour with no gradients; check the form in white-on-black and black-on-white.
+5. Add an enclosure (ring, square, diamond, hexagon) only if it helps; change line weight rather than adding detail.
+6. Test at 16 px and at billboard scale; fill gaps that close up when small.
+7. Record the construction, owner and meaning with the file, since the mark is an identity.
+
+**It never:** gradients, bevels and shading; asymmetric free-form scribbles; multiple colours inside one crest; text inside the emblem.
+
+**Starting colours:** `#f4f1ea` ground (washi white) · `#151515` ink (montsuki black) · `#b23a2c` accent (shu vermilion) · `#24324f` secondary (kon indigo) · `#b08d3c` secondary (maki-e gold)  
+**Typefaces:** Noto Serif JP for display (free: Noto Serif JP), Steady, formal Mincho for the family or company name set beside the crest.; Zen Kaku Gothic New for body (free: Zen Kaku Gothic New), Neutral gothic that does not compete with the geometry of the mark.  
+**Proportions and system:** construction on concentric circles with 3-, 4-, 5-, 6- or 8-fold radial divisions; enclosing ring 6-12% of the crest diameter; minimum gap between shapes about 3% of diameter so the mark survives at 16 px; on garments, crests sit at fixed positions (back, chest, sleeves) at about 2-4 cm diameter
+
+| Palette | Type | Composition | Texture and material | Motifs | Motion |
+| --- | --- | --- | --- | --- | --- |
+| white on black (formal kimono), black on white paper, vermilion, indigo, gold on lacquer | Mincho or brush-derived kanji, set beside the crest rather than inside it, geometric sans for modern logo adaptations | a single crest centred in a circle, repeated crests in a measured row or at fixed garment positions, crest as a seal mark in one corner | silk dyed or resist-reserved white, maki-e gold on black lacquer, fired clay roof tiles, paper stencils | wisteria, paulownia, hollyhock, plum and oak, crane and tortoiseshell hexagon, waves, moon and mountains, well frames, fans, arrows and wheels, rings and diamond lattices | almost none; at most a crest drawn by compass-like arcs or stamped in with a single, firm fade |
+
+**Axes:** ornament 4 · geometry 8 · temperature 4 · time 2 · hand 5 · volume 5 · density 3  
+**Mood:** dignified, precise, ancestral, formal, iconic  
+**Best for:** logo and mark design study (economy, symmetry, scale); heritage businesses designing their own new crest; icon systems that must read at tiny sizes; packaging seals and stamps  
+**Avoid for:** borrowing a real family's crest as decoration; any use of imperial chrysanthemum or paulownia crests; playful, loose brand voices where formality reads cold  
+**Prompt terms:** Japanese mon-style emblem, original design, flat single-colour crest in a circle, radial symmetry, white crest reserved on black silk, stylised plant silhouette, compass-drawn arcs, vector emblem  
+**Clichés to avoid:** the Tokugawa hollyhock or a chrysanthemum pasted on as 'Japanese' decoration; a crest crammed with gradients and drop shadows; random 'samurai' crests on streetwear with no owner or meaning  
+**Accessibility:** High-contrast single-colour marks are inherently legible; keep crest detail thick enough to survive at 16-24 px and give a text label wherever the crest carries meaning.  
+**Cultural note:** A kamon belongs to a family, shrine, temple or institution, so treat each one as an identity, not a pattern. Do not reproduce a specific family's crest without that family's agreement. The imperial chrysanthemum (16-petal) is reserved for the Emperor and imperial family, and the 5-7 paulownia serves as the government emblem; never use either. Shrine and temple crests are religious marks. Design new, original crests using the method, and credit the tradition.  
+
+**Influenced:** [Japonisme](historic.md#japonisme)  
+**Related:** [Wagara (traditional Japanese patterns)](world-traditions.md#wagara), [Ukiyo-e](world-traditions.md#ukiyo-e), [Flat Design](digital-ui.md#flat-design), [Corporate Modernism](postwar-postmodern.md#corporate-modernism), [Rinpa](world-traditions.md#rinpa), [Japanese postwar graphic design](modern-movements.md#japanese-postwar-graphic-design)  
+**Contrasts with:** [Rococo](historic.md#rococo), [Psychedelic](postwar-postmodern.md#psychedelic), [Grunge Typography](postwar-postmodern.md#grunge-typography)  
+**Blends well with:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Flat Design](digital-ui.md#flat-design), [Japanese postwar graphic design](modern-movements.md#japanese-postwar-graphic-design), [Wagara (traditional Japanese patterns)](world-traditions.md#wagara)
+
+**Blend treatments**
+
+| With | This style supplies | The other supplies | Treatment | Ratio |
+| --- | --- | --- | --- | --- |
+| [Swiss Style / International Typographic Style](modern-movements.md#swiss-international) | a compact, symmetrical emblem with centuries of meaning behind its method | grid layout, sans-serif hierarchy and objective clarity | Swiss grid and type for the system; an original kamon-method mark as the identity anchor. Both prize reduction, so keep everything flat. | 30/70 with Swiss as anchor |
+| [Flat Design](digital-ui.md#flat-design) | rigorous circular construction and economy of silhouette | flat interface surfaces, simple icon sets and solid colour fields | Draw icons on a kamon-style circular grid with single-colour fills; flat design handles the rest of the interface. | 40/60 with flat design as anchor |
+| [Japanese postwar graphic design](modern-movements.md#japanese-postwar-graphic-design) | the traditional emblem vocabulary and its circle-based geometry | modernist poster scale, bold colour and international typographic method | Use a large single emblem on a flat colour field with modern type, in the manner of postwar Japanese posters that pared traditional symbols down to geometry. | 40/60 with postwar graphic design as anchor |
+| [Wagara (traditional Japanese patterns)](world-traditions.md#wagara) | a single focal identity mark | all-over traditional repeat grounds | Place one original crest on a quiet field, with a wagara repeat used only as a border or lining pattern. Never let the pattern run through the crest. | 60/40 with kamon as anchor |
+
+Sources: [Kamon Chronicles: The Secrets of Japanese Family Crests (Japan House Los Angeles)](https://japanhousela.com/articles/kamon-chronicles-the-secrets-of-japanese-family-crests-shogun-tokugawa) · [Mon (emblem) (Wikipedia)](https://en.wikipedia.org/wiki/Mon_(emblem)) · [Imperial crest of Japan (Wikipedia)](https://en.wikipedia.org/wiki/Imperial_crest_of_Japan)
 
 <a id="shan-shui"></a>
 ### Shan shui
@@ -414,7 +892,7 @@ Chinese landscape painting of 'mountains and water', in ink and light colour on 
 **Cultural note:** Core to Chinese literati culture; avoid fake inscriptions and seals and do not mash it with Japanese motifs as interchangeable 'Asian' decor.  
 
 **Influenced:** [Sumi-e](world-traditions.md#sumi-e), [Chinese blue-and-white porcelain](world-traditions.md#chinese-blue-and-white)  
-**Related:** [Sumi-e](world-traditions.md#sumi-e), [Ma](world-traditions.md#ma-negative-space)  
+**Related:** [Sumi-e](world-traditions.md#sumi-e), [Ma](world-traditions.md#ma-negative-space), [Chinese calligraphy](techniques-type.md#chinese-calligraphy)  
 **Contrasts with:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Brutalist Web Design](digital-ui.md#brutalist-web), [Cyberpunk](digital-ui.md#cyberpunk)  
 **Blends well with:** [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Ethereal](digital-ui.md#ethereal), [Sumi-e](world-traditions.md#sumi-e), [Watercolour](techniques-type.md#watercolor)
 
@@ -428,6 +906,65 @@ Chinese landscape painting of 'mountains and water', in ink and light colour on 
 | [Watercolour](techniques-type.md#watercolor) | vertical distances and mist layering | transparent wet washes and paper-white light | Paint in watercolor on cold-press paper but compose in three Chinese distances; keep pigments low-chroma. | 60/40 with shan-shui as anchor |
 
 Sources: [Travelers Among Mountains and Streams (Britannica)](https://www.britannica.com/topic/Travelers-Among-Mountains-and-Streams) · [Travelers Among Mountains and Streams, Fan Kuan (National Palace Museum)](https://theme.npm.edu.tw/exh104/npmforfun/en/Selection/Selection2.html)
+
+<a id="wayang-kulit"></a>
+### Wayang kulit
+
+`wayang-kulit` · craft-tradition · 1000 – now (UNESCO describes wayang as flourishing at the royal courts of Java and Bali for some ten centuries; proclaimed a Masterpiece in 2003 and inscribed on the Representative List in 2008. Still performed, under pressure from rapid social change.) · also Javanese shadow puppetry, Balinese shadow puppetry, wayang kulit purwa, wayang kulit parwa, wayang puppet theatre
+
+Flat puppets cut from buffalo hide, finely pierced, painted and gilded, then cast as shadows on a lit screen by a dalang who voices every role. Elongated, stylised profiles and lace-like perforation make one figure work both as coloured object and as shadow.
+
+**Places:** Java (especially Central Java); Bali; later Lombok, Madura, Sumatra and Borneo  
+**People:** Dalang (master puppeteers), mostly unnamed in collections  
+**Institutions:** Royal courts of Java and Bali; Village and temple performance contexts  
+**Works to study:** Evil male character puppet, pierced, painted and gilt buffalo hide, late 19th-early 20th c. (V&A S.381-1999)
+
+**Principles:** Design for two readings: a painted, gilded object and a pure perforated shadow; Use extreme stylised profile: long arms, angled heads, character told by shape; Pierce the hide so light defines costume and ornament; Let face shape, eyes and nose signal character, from refined to coarse; Articulate only what moves: shoulders and elbows on slender rods.
+
+**Signature moves:** an elongated figure in strict profile whose costume is drawn by perforation, readable as pure shadow; the same figure shown twice: gilded colour object and soft shadow on a warm lit screen; two figures facing across a wide horizontal band of light.
+
+**How to make it**
+
+1. Decide whether you are drawing original figures inspired by wayang (preferred) or commissioning a puppet maker; do not copy a specific character for branding.
+2. Draw the figure in strict profile with long arms, a stylised head and a clear silhouette that reads at a glance.
+3. Plan perforation as a pattern of small punched holes and slots that describe jewellery, headdress and cloth.
+4. Render two states: shadow on a cream lit screen, and painted object in gold, red, blue and black.
+5. Compose on one horizontal plane with figures close to the screen; add a soft glow from a single central light.
+6. Keep text outside the screen area, set in a plain face; use Javanese or Balinese script only for real, checked text.
+7. Have an Indonesian artist or dalang review character choices and story use.
+
+**It never:** three-quarter or frontal views; solid unperforated silhouettes; mixing with Chinese or Turkish shadow-play forms; horror styling; text set over shadows.
+
+**Starting colours:** `#efe3c8` ground (lit screen cream) · `#1e1712` ink (shadow black-brown) · `#b8892e` accent (gilt (ornament only, 2.48:1 on ground)) · `#a3261f` secondary (puppet red) · `#2f4f7a` secondary (puppet blue)  
+**Typefaces:** Noto Sans Javanese for secondary (free: Noto Sans Javanese), Correct shaping for real Javanese-script text; never as decoration.; Noto Sans Balinese for secondary (free: Noto Sans Balinese), For real Balinese-script text when the project is Balinese.; Cormorant Garamond for display (free: Cormorant Garamond), High-contrast serif titles that echo the sharp, tapered silhouettes without imitating them.; Noto Sans for body (free: Noto Sans), Plain body text beside imagery; keeps the figures as the only ornament.  
+**Proportions and system:** figures tall and narrow, roughly 1:2 to 1:3 width to height, arms reaching near the feet; screen as a long horizontal band, about 2:1 to 3:1; perforation holes about 1/100 to 1/60 of figure height, grouped into bands; a single central light source; shadow edge softness increases with distance from the screen
+
+| Palette | Type | Composition | Texture and material | Motifs | Motion |
+| --- | --- | --- | --- | --- | --- |
+| shadow black-brown, lit screen cream, gold, red, blue, black body paint | Javanese and Balinese scripts where text is authentic, high-contrast serif or plain sans that stays out of the figure's way | figures in strict profile on a single plane, a backlit screen with figures pressed close, confrontation pairs facing each other, long horizontal stage band | water buffalo hide, buffalo horn control rods, fine punched perforation, gold leaf and bright paint, soft-edged shadows from a single lamp | elongated hero and ogre profiles, headdresses and armlets rendered as perforated lace, comic attendant figures (punakawan), figures from the Ramayana and Mahabharata | figures slide flat across a screen, arms swing on pivots, and the shadow softens or sharpens as the puppet moves toward or away from the lamp |
+
+**Axes:** ornament 9 · geometry 4 · temperature 7 · time 1 · hand 10 · volume 6 · density 7  
+**Mood:** dramatic, mythic, intricate, theatrical, nocturnal  
+**Best for:** Indonesian cultural and performing-arts programmes; storytelling and title sequences made with Indonesian artists; silhouette and shadow-based illustration studies; museum and education materials; theatre posters  
+**Avoid for:** mascots or logos for unrelated brands; jokes or parody of specific characters; Halloween or 'spooky' themes; dense interfaces  
+**Prompt terms:** Javanese shadow puppet, pierced buffalo hide puppet, backlit screen shadow play, gilded painted leather puppet in profile, perforated silhouette ornament, single oil-lamp shadow  
+**Clichés to avoid:** generic 'Asian shadow puppet' mixing Javanese, Chinese and Turkish forms; solid black silhouettes with no perforation; using wayang figures as tourist decoration with no story; treating the dalang's art as a children's craft  
+**Accessibility:** Shadow imagery is low-detail and low-contrast by nature; never put text over shadows or perforation. Gold (2.48:1 on screen cream) is ornament only. Flickering-lamp animation must be gentle and respect reduced-motion settings.  
+**Cultural note:** Wayang is a living Indonesian theatre (UNESCO 2008) that has long served ritual as well as entertainment for Javanese, Sundanese and Balinese communities; the lamp stands for the sun and the screen for the wider world. Characters come from Hindu epics, local myth and Islamic tales, and many carry moral and spiritual weight, so do not mock, distort or recombine specific characters, and do not use performance-ritual imagery on trivial products. Puppet makers and dalang are living practitioners: commission and credit Indonesian artists, name Java or Bali and the form (purwa, parwa) rather than 'Asian', and prefer original figures over copying museum puppets.  
+
+**Related:** [Batik](world-traditions.md#batik), [Paper-Cut](techniques-type.md#paper-cut), [Khmer Angkor relief and ornament](world-traditions.md#khmer-angkor), [Lai Thai](world-traditions.md#lai-thai), [Line Art](techniques-type.md#line-art)  
+**Contrasts with:** [Glassmorphism](digital-ui.md#glassmorphism), [Claymorphism](digital-ui.md#claymorphism), [Flat Design](digital-ui.md#flat-design), [Bento Grid](digital-ui.md#bento-grid)  
+**Blends well with:** [Paper-Cut](techniques-type.md#paper-cut), [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Batik](world-traditions.md#batik)
+
+**Blend treatments**
+
+| With | This style supplies | The other supplies | Treatment | Ratio |
+| --- | --- | --- | --- | --- |
+| [Paper-Cut](techniques-type.md#paper-cut) | the profile figure vocabulary and the lit-screen shadow staging | cut-paper craft, layered depth and negative-space cutting | Cut original figures from paper with perforated detail and backlight them; credit wayang as the inspiration in notes. | 50/50 |
+| [Editorial Minimal](postwar-postmodern.md#editorial-minimal) | one dramatic shadow image | grid, white space and quiet type | A full-bleed shadow image opens the piece; text runs on plain ground below or beside it, never over the screen. | 30/70 with editorial-minimal as anchor |
+| [Batik](world-traditions.md#batik) | figure and shadow theatre | Javanese wax-resist cloth pattern | Both are Javanese; use a batik ground as a border or backdrop band while wayang-inspired figures stay in a clean lit area. Keep both region-specific and credited. | 60/40 with wayang-kulit as anchor |
+
+Sources: [Wayang puppet theatre (UNESCO Intangible Cultural Heritage, inscribed 2008)](https://ich.unesco.org/en/RL/wayang-puppet-theatre-00063) · [Introduction to Puppet Theater (Wayang) of Indonesia (Asian Art Museum, San Francisco)](https://education.asianart.org/resources/introduction-to-puppet-theater-wayang-of-indonesia/) · [Indonesian shadow puppet, S.381-1999 (Victoria and Albert Museum)](https://collections.vam.ac.uk/item/O35241/indonesian-shadow-puppet-shadow-puppet-unknown/)
 
 <a id="zellige"></a>
 ### Zellige
@@ -476,7 +1013,7 @@ Mosaic made of small hand-chiselled pieces of glazed terracotta set into plaster
 
 **Influenced by:** [Islamic geometric pattern](world-traditions.md#islamic-geometric)  
 **Influenced:** [Talavera poblana](world-traditions.md#talavera)  
-**Related:** [Islamic geometric pattern](world-traditions.md#islamic-geometric), [Talavera poblana](world-traditions.md#talavera)  
+**Related:** [Islamic geometric pattern](world-traditions.md#islamic-geometric), [Talavera poblana](world-traditions.md#talavera), [Iznik and Ottoman court ornament](world-traditions.md#iznik-ottoman)  
 **Contrasts with:** [Brutalism (architecture)](postwar-postmodern.md#brutalism-architecture), [Neumorphism](digital-ui.md#neumorphism)  
 **Blends well with:** [Bohemian](lifestyle-aesthetics.md#bohemian), [Art Deco](modern-movements.md#art-deco), [Mid-Century Modern](postwar-postmodern.md#mid-century-modern), [Luxury Typography](techniques-type.md#luxury-typography)
 
@@ -537,7 +1074,7 @@ Cloth patterned by drawing hot wax with a spouted canting or copper stamp, dyein
 **Cultural note:** UNESCO-listed Indonesian heritage; some court patterns were historically restricted to royalty, so use pattern names correctly and credit makers.  
 
 **Influenced:** [Art Nouveau](modern-movements.md#art-nouveau), [Psychedelic](postwar-postmodern.md#psychedelic)  
-**Related:** [Ajrakh](indian-roots.md#ajrakh), [Kalamkari](indian-roots.md#kalamkari), [Bògòlanfini (mudcloth)](world-traditions.md#mudcloth)  
+**Related:** [Ajrakh](indian-roots.md#ajrakh), [Kalamkari](indian-roots.md#kalamkari), [Bògòlanfini (mudcloth)](world-traditions.md#mudcloth), [Shibori](world-traditions.md#shibori), [Wayang kulit](world-traditions.md#wayang-kulit)  
 **Contrasts with:** [Flat Design](digital-ui.md#flat-design), [Neumorphism](digital-ui.md#neumorphism)  
 **Blends well with:** [Bohemian](lifestyle-aesthetics.md#bohemian), [Art Nouveau](modern-movements.md#art-nouveau), [Watercolour](techniques-type.md#watercolor), [Line Art](techniques-type.md#line-art)
 
@@ -551,6 +1088,66 @@ Cloth patterned by drawing hot wax with a spouted canting or copper stamp, dyein
 | [Line Art](techniques-type.md#line-art) | dyed fields and crackle | clean contour | Line drawing as the canting line; fill with dyed tones afterwards. | 50/50 |
 
 Sources: [Indonesian Batik (UNESCO Intangible Cultural Heritage)](https://ich.unesco.org/en/RL/batik-of-indonesia-a-living-tradition-00170) · [Batik makes UNESCO list heritage (The Jakarta Post)](https://www.thejakartapost.com/news/2009/10/03/batik-makes-unesco-list-heritage.html)
+
+<a id="lai-thai"></a>
+### Lai Thai
+
+`lai-thai` · craft-tradition · 1250 – now (Takes shape from Sukhothai (13th-15th c.) through Ayutthaya (15th-18th c.) to Rattanakosin (from the late 18th c.). Lai rot nam gold-on-black lacquer peaks in the 17th-early 18th centuries. Still practised and taught.) · also ลายไทย, Thai traditional pattern, lai kranok, kanok pattern
+
+The Thai ornamental language built from flame-like kranok motifs, scrolling vines and lotus forms that taper into fine points. Used on temple gables, doors, manuscript cabinets and murals, it is most iconic as gold on black lacquer.
+
+**Places:** Sukhothai, Ayutthaya and Bangkok (Rattanakosin), Thailand; Lanna (northern Thailand)  
+**People:** Silpa Bhirasri (modern art education); Chalermchai Kositpipat (modern use of traditional motifs)  
+**Institutions:** Buddhist monasteries and royal workshops  
+**Works to study:** Lai rot nam window panels, Wat Suthat, Bangkok; Manuscript storage cabinets, gold and lacquer on wood, Ratanakosin period (The Met, 1971 and 1968 bequests)
+
+**Principles:** Build from the kranok: a pointed, flame-like triangle whose apex is controlled, never overstated; Fill every field with scrolling growth, leaving rhythmic gaps between tips; Keep strict bilateral symmetry on panels and gables; Grow motifs into figures: tips turn into flowers, birds, celestial beings; Gold on dark ground reads as sacred and royal; use it with that weight.
+
+**Signature moves:** gold kranok vines on a black ground, mirrored about a central axis; flame-tipped scrolls filling a tall panel edge to edge with rhythmic pointed gaps; a red or green framing band edged in gold around a gilded field.
+
+**How to make it**
+
+1. Decide the use and check it against the cultural note; plan on abstract vine and kranok forms only, no Buddha or royal imagery.
+2. Set a tall panel or border and draw its central axis; everything will mirror.
+3. Draw the main stem as a scroll, then add kranok sam tua units along it, keeping each apex fine and consistent.
+4. Fill remaining space with smaller kranok and lotus buds so tips point in the direction of growth; keep even gaps.
+5. Render in gold on black lacquer, or gold on a deep red; a thin gold rule frames the panel.
+6. Set Thai text in a proper Thai typeface on a plain panel; never decorate Latin letters with kranok tips.
+7. Have a Thai designer or artist review the motif and its placement before release.
+
+**It never:** Buddha images as decoration; royal emblems or garuda used without authority; asymmetry on formal panels; gradient 'gold' with plastic shine; pan-Asian mixing with Chinese dragons or Japanese waves.
+
+**Starting colours:** `#16120f` ground (black lacquer (rak)) · `#d4ad55` ink (gold leaf) · `#8e1f1b` accent (temple red (bands and fields only, 2.09:1 on black)) · `#1f4d3a` secondary (deep green lacquer (fields only)) · `#e2dccd` secondary (mother-of-pearl)  
+**Typefaces:** Noto Serif Thai for body (free: Noto Serif Thai), Looped Thai serif with correct shaping for reading text.; Taviraj for display (free: Taviraj), Formal Thai/Latin serif with traditional loops, suited to headings.; Charm for lettering (free: Charm), Thai calligraphic-style face for short titles; not for body text.; Sarabun for secondary (free: Sarabun), Plain Thai/Latin face for UI and captions.  
+**Proportions and system:** panels on a central mirror axis; door leaves roughly 1:3 portrait; border bands about 1/10 to 1/8 of panel width, framed by thin gold rules; motif tips spaced so gaps are about equal to the tip width; gold covering roughly 40-60% of the field in lai rot nam work
+
+| Palette | Type | Composition | Texture and material | Motifs | Motion |
+| --- | --- | --- | --- | --- | --- |
+| gold leaf, black lacquer, temple red, deep green, mother-of-pearl white | Thai script with traditional looped forms, decorative Thai display faces with flame-like terminals | mirror-symmetric panels, tall door and window leaves, borders of repeating kranok bands, dense all-over fill with figures nested in vines | gold leaf on black lacquer (lai rot nam), carved and gilded wood, stucco, glass mosaic, mother-of-pearl inlay | kranok sam tua (three-part 'mother' kranok), lotus, flame, scrolling vine, celestial adorants (thep phanom), Ramakien scenes | a slow gold shimmer or reveal along a vine; motifs unfurl along their growth line |
+
+**Axes:** ornament 10 · geometry 4 · temperature 8 · time 1 · hand 9 · volume 8 · density 9  
+**Mood:** sacred, regal, flowing, opulent, festive  
+**Best for:** Thai cultural institutions and festivals; Thai hospitality and dining when made with Thai artists; borders and frames for formal invitations; luxury packaging where the brand is Thai; heritage book design  
+**Avoid for:** footwear, floor mats, bins or alcohol labels using sacred figures; fast-food 'Thai' clichés by non-Thai brands; dense UI where ornament competes with content  
+**Prompt terms:** Lai Thai ornament, kranok flame motif, gold leaf on black lacquer, lai rot nam panel, Thai temple door pattern, symmetrical scrolling vine, Ayutthaya style gilded design  
+**Clichés to avoid:** gold-and-purple elephant-and-Buddha-head décor for tourist marketing; Buddha images used as interior ornament or on products; kranok tips added to Latin type as 'Thai style'; every surface gold until nothing reads  
+**Accessibility:** Gold on black lacquer reaches about 8.8:1, which is fine, but dense ornament behind text is not; keep text on solid panels, and avoid red or green on black for text (about 2:1).  
+**Cultural note:** Lai Thai grew up mainly in service of Buddhism and the monarchy, and much of it sits on temples, scripture cabinets and royal objects. Buddha images, Buddha heads, celestial beings and scenes of the Buddha's life are devotional: do not put them on products used below the waist, on floors, as tattoo or interior décor, or near alcohol. Ramakien scenes (the Thai Ramayana) also carry Hindu-Buddhist meaning. Royal emblems are protected and must not be used. Living artisans work in gilding, lacquer and temple painting; commission and credit Thai artists, and use only the abstract vine and kranok vocabulary for general branding.  
+
+**Influenced by:** [Khmer Angkor relief and ornament](world-traditions.md#khmer-angkor)  
+**Related:** [Khmer Angkor relief and ornament](world-traditions.md#khmer-angkor), [Vietnamese lacquer painting](world-traditions.md#vietnamese-lacquer), [Acanthus ornament](historic.md#acanthus), [Dravida Temple Architecture](indian-roots.md#dravidian-temple), [Illuminated Manuscript](historic.md#illuminated-manuscript), [Wayang kulit](world-traditions.md#wayang-kulit)  
+**Contrasts with:** [Minimalism](postwar-postmodern.md#minimalism), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Flat Design](digital-ui.md#flat-design), [Bauhaus](modern-movements.md#bauhaus)  
+**Blends well with:** [Art Deco](modern-movements.md#art-deco), [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Luxury Typography](techniques-type.md#luxury-typography)
+
+**Blend treatments**
+
+| With | This style supplies | The other supplies | Treatment | Ratio |
+| --- | --- | --- | --- | --- |
+| [Art Deco](modern-movements.md#art-deco) | flowing flame-tipped ornament and gold-on-black ceremony | geometric framing, stepped forms and streamlined type | Deco geometry sets the frames and layout; Lai Thai vines fill one panel or border. Keep a single gold. | 40/60 with art-deco as anchor |
+| [Editorial Minimal](postwar-postmodern.md#editorial-minimal) | a single rich ornamental band or panel | calm grid and generous white space | One Lai Thai border or section header in gold on black inside an otherwise quiet layout; text on plain ground. | 15/85 with editorial-minimal as anchor |
+| [Luxury Typography](techniques-type.md#luxury-typography) | ornamental frames and gold-on-black material cues | high-contrast refined type and spacing | Type leads; Lai Thai appears as a thin frame or corner ornament, abstract vines only. | 25/75 with luxury-typography as anchor |
+
+Sources: [Kranok pattern (Wikipedia)](https://en.wikipedia.org/wiki/Kranok_pattern) · [Lai Thai and Thai traditional art (Thailand Foundation)](https://thailandfoundation.or.th/?p=528653) · [Lai rot nam (Wikipedia)](https://en.wikipedia.org/wiki/Lai_rot_nam) · [Manuscript Storage Cabinet, Thailand (Bangkok), Ratanakosin period (The Met)](https://www.metmuseum.org/art/collection/search/37656)
 
 <a id="persian-miniature"></a>
 ### Persian miniature
@@ -598,8 +1195,8 @@ Jewel-coloured illustration for courtly books of poetry and epic, made by royal 
 **Cultural note:** Avoid Orientalist exoticism; some manuscripts carry religious content, so treat calligraphy as text with meaning, not texture.  
 
 **Influenced by:** [Islamic geometric pattern](world-traditions.md#islamic-geometric)  
-**Influenced:** [Mughal Painting](indian-roots.md#mughal), [Rajput (Rajasthani) Painting](indian-roots.md#rajput-miniature), [Pahari Painting](indian-roots.md#pahari-miniature)  
-**Related:** [Mughal Painting](indian-roots.md#mughal), [Rajput (Rajasthani) Painting](indian-roots.md#rajput-miniature), [Islamic geometric pattern](world-traditions.md#islamic-geometric)  
+**Influenced:** [Mughal Painting](indian-roots.md#mughal), [Rajput (Rajasthani) Painting](indian-roots.md#rajput-miniature), [Pahari Painting](indian-roots.md#pahari-miniature), [Iznik and Ottoman court ornament](world-traditions.md#iznik-ottoman), [Tezhip (Ottoman illumination)](world-traditions.md#tezhip)  
+**Related:** [Mughal Painting](indian-roots.md#mughal), [Rajput (Rajasthani) Painting](indian-roots.md#rajput-miniature), [Islamic geometric pattern](world-traditions.md#islamic-geometric), [Tezhip (Ottoman illumination)](world-traditions.md#tezhip)  
 **Contrasts with:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Minimalism](postwar-postmodern.md#minimalism), [Brutalist Web Design](digital-ui.md#brutalist-web)  
 **Blends well with:** [Art Nouveau](modern-movements.md#art-nouveau), [Luxury Typography](techniques-type.md#luxury-typography), [Filigree](historic.md#filigree), [Bohemian](lifestyle-aesthetics.md#bohemian)
 
@@ -613,6 +1210,66 @@ Jewel-coloured illustration for courtly books of poetry and epic, made by royal 
 | [Bohemian](lifestyle-aesthetics.md#bohemian) | pattern-on-pattern richness and garden imagery | layered textiles, plants and travel-collected feel | Use miniature-derived prints on textiles in a bohemian interior; credit the source and avoid the Orientalist souvenir look. | 40/60 with bohemian as anchor |
 
 Sources: [The Shahnama of Shah Tahmasp: The Persian Book of Kings (Met Publications)](https://www.metmuseum.org/met-publications/the-shahnama-of-shah-tahmasp-the-persian-book-of-kings) · [Art of the Islamic World, featured works (The Met educators)](https://www.metmuseum.org/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-five/chapter-three/featured-works-of-art)
+
+<a id="tezhip"></a>
+### Tezhip (Ottoman illumination)
+
+`tezhip` · craft-tradition · 1300 – now (Early Anatolian examples from 14th-century Konya; classical Ottoman court style from Mehmed II and Bayezid II; saz and naturalistic flower styles under Süleyman (c. 1520-1566); Rococo-tinged florals in the Tulip Period (1718-1730). Declined with printing in the 19th century and was revived in the 20th by Süheyl Ünver, Rikkat Kunt and others; practised today.) · also Ottoman illumination, Turkish illumination, tezhib, müzehhep work
+
+The Ottoman art of decorating manuscript pages with burnished gold and fine colour. Distinct from figurative miniature painting, it frames Qur'ans, poetry, edicts and calligraphy with symmetrical rumi and hatayi scrolls, cloud bands and later naturalistic flowers, laid out on half or quarter symmetry.
+
+**Places:** Konya, Anatolia; Istanbul, Topkapı Palace workshops  
+**People:** Baba Nakkaş; Şahkulu; Kara Memi; Ali Üsküdari; Süheyl Ünver; Rikkat Kunt  
+**Institutions:** Ottoman palace design workshop (nakkaşhane); Academy of Fine Arts, Istanbul (20th-century revival)  
+**Works to study:** Qur'an probably made for Selim I, 'Lapis and Gold' (Istanbul, 1517); Divan-i Muhibbi illuminated by Kara Memi (Istanbul, 1566); Hilye-i Şerif (c. 1725)
+
+**Principles:** Ornament serves the text: it frames, opens and divides, never competes; Build designs on half or quarter symmetry from a single drawn unit; Gold first and burnished, then colour, then fine outline; Hierarchy by richness: the opening pages are fully worked, later pages only edged; Non-figurative vocabulary of scrolls, palmettes, blossoms and clouds.
+
+**Signature moves:** burnished gold scrolls with fine dark outlines framing a calm text block; a lapis-and-gold base with small notes of red, green and pink; half- or quarter-symmetric medallions and corner pieces.
+
+**How to make it**
+
+1. Start from the text block and decide the frame hierarchy: opening spread fully illuminated, later pages only edged or marked.
+2. Draw one quarter (or half) of the design on tracing paper: a rumi or hatayi scroll from a central axis, and mirror it to complete the medallion or border.
+3. Transfer the drawing and lay the gold first; burnish it to a shine before any colour.
+4. Fill grounds in lapis navy and small fields in red, green or pink, one area at a time.
+5. Outline every form in fine dark or gold line and add the tiny hair-line details last.
+6. In digital work, use a flat gold with a subtle sheen texture rather than a gradient, and keep the text area plain.
+
+**It never:** figurative scenes (those belong to miniature painting); asymmetric scatter of motifs in classical work; ornament placed over the text; heavy shadows, bevels or 3D effects; loud, high-chroma neon colour.
+
+**Starting colours:** `#efe3c4` ground (polished ivory paper) · `#1c2a5e` ink (lapis navy) · `#b08a2e` accent (burnished gold) · `#a8322d` secondary (vermilion) · `#3f6b4a` secondary (leaf green) · `#c96b7a` signal (rose pink)  
+**Typefaces:** Cormorant Garamond for display (free: Cormorant Garamond), Fine, high-contrast old style that matches the hairline delicacy of gold outlines.; EB Garamond for body (free: EB Garamond), Readable old-style text with true small caps for headings inside cartouches.; Amiri for script (free: Amiri), Naskh for genuine Arabic-script text only; commission a calligrapher for anything ceremonial.  
+**Proportions and system:** text block centred in the page with borders stepping outward in 2-3 bands; designs built from a quarter unit mirrored on two axes; outlines at hairline weight (about 0.25-0.5 pt at print size); gold covers 20-40% of an illuminated frame
+
+| Palette | Type | Composition | Texture and material | Motifs | Motion |
+| --- | --- | --- | --- | --- | --- |
+| burnished gold, lapis navy, ivory paper, vermilion red, soft green, pink and turquoise accents | Ottoman calligraphy (Naskh, Thuluth) as the centre the ornament serves, for Latin, a refined old-style serif with real small capitals | text block framed by layered borders, medallions (shamsa) and corner pieces, headpieces and title cartouches, margin ornaments marking divisions | burnished gold leaf paste, polished paper, fine-brush pigment, gold-dusted or marbled margins | rumi split-palmette scrolls, hatayi composite blossoms, penç (five-petal rosettes), cloud bands (bulut), shamsa sun medallions, saz leaves, naturalistic tulips, carnations, roses and hyacinths (later styles) | almost none: gentle reveals of a frame or a gold glint; no spinning or sliding ornament |
+
+**Axes:** ornament 10 · geometry 6 · temperature 6 · time 1 · hand 10 · volume 4 · density 9  
+**Mood:** reverent, precious, ceremonial, meticulous, serene  
+**Best for:** book design, title pages and certificates; invitations and ceremonial stationery; premium packaging frames and labels; cultural and heritage institutions  
+**Avoid for:** fast, playful consumer UI; products where ornament would be crumpled or discarded; data-heavy layouts  
+**Prompt terms:** Ottoman tezhip illumination, burnished gold rumi scrolls, lapis blue and gold manuscript border, hatayi blossoms, cloud band ornament, symmetrical shamsa medallion, fine gold outline on ivory paper, 16th-century Istanbul court manuscript  
+**Clichés to avoid:** gold clip-art arabesques around any text; fake Arabic squiggles in the centre of a 'manuscript' frame; gold gradients standing in for burnished leaf; mixing Persian, Mughal and Ottoman borders into one 'oriental' frame  
+**Accessibility:** Gold on ivory has very low contrast (about 2.5:1): never set text in gold on the paper ground; set text in lapis or black and keep gold for ornament. Dense borders should frame, not underlie, text.  
+**Cultural note:** Tezhip's highest use is framing the Qur'an and the hilye (a calligraphic description of the Prophet Muhammad); these pages and any Qur'anic text are sacred. Do not reproduce Qur'an pages, hilye or tughras as decoration, alter scripture, or put them on items that are stepped on, thrown away or tied to alcohol. Borrow the frame logic and floral vocabulary instead. Tezhip is a living craft in Türkiye taught through masters; commission a müzehhib (illuminator) for visible, lasting work and credit them.  
+
+**Influenced by:** [Persian miniature](world-traditions.md#persian-miniature), [Islamic geometric pattern](world-traditions.md#islamic-geometric)  
+**Influenced:** [Iznik and Ottoman court ornament](world-traditions.md#iznik-ottoman)  
+**Related:** [Illuminated Manuscript](historic.md#illuminated-manuscript), [Mughal Painting](indian-roots.md#mughal), [Persian miniature](world-traditions.md#persian-miniature), [Ebru (Turkish marbling)](world-traditions.md#ebru), [Iznik and Ottoman court ornament](world-traditions.md#iznik-ottoman), [Ethiopian manuscript and church painting](world-traditions.md#ethiopian-manuscript-art)  
+**Contrasts with:** [Brutalist Web Design](digital-ui.md#brutalist-web), [Punk DIY](postwar-postmodern.md#punk-diy), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international)  
+**Blends well with:** [Iznik and Ottoman court ornament](world-traditions.md#iznik-ottoman), [Luxury Typography](techniques-type.md#luxury-typography), [Editorial Minimal](postwar-postmodern.md#editorial-minimal)
+
+**Blend treatments**
+
+| With | This style supplies | The other supplies | Treatment | Ratio |
+| --- | --- | --- | --- | --- |
+| [Iznik and Ottoman court ornament](world-traditions.md#iznik-ottoman) | gilded framing, fine line and page hierarchy | big saturated glaze colour and large-scale floral fields | Same court vocabulary at two scales: tezhip frames headings and edges, Iznik colour fills feature areas. | 40/60 with Iznik as anchor |
+| [Luxury Typography](techniques-type.md#luxury-typography) | a gilded frame and ornamental cartouche | high-contrast display type, tight spacing and restraint | Set a single luxurious wordmark or title inside a simplified tezhip cartouche; keep ornament to the frame only. | 30/70 with luxury-typography as anchor |
+| [Editorial Minimal](postwar-postmodern.md#editorial-minimal) | one illuminated headpiece or border as a moment of richness | clean grid, white space and modern text setting | Use a single tezhip headpiece at the start of a chapter or page; the rest of the layout stays plain. | 15/85 with editorial-minimal as anchor |
+
+Sources: [Ottoman illumination (Wikipedia)](https://en.wikipedia.org/wiki/Ottoman_illumination) · [Art of Illumination (Tezhip), Türkiye'nin Ustaları, Traditional Arts Association](https://turkiyeninustalari.org/en/sanat-dallari/fn-altthhyb) · [The Art of the Qur'an: Treasures from the Museum of Turkish and Islamic Arts (Smithsonian National Museum of Asian Art)](https://asia-archive.si.edu/exhibition/explore-discover/)
 
 <a id="chinese-blue-and-white"></a>
 ### Chinese blue-and-white porcelain
@@ -659,8 +1316,8 @@ White porcelain painted with cobalt under a clear glaze, perfected at Jingdezhen
 **Cultural note:** Chinese imperial and dragon motifs had rank meanings; avoid fake reign marks and caricature 'chinoiserie'.  
 
 **Influenced by:** [Islamic geometric pattern](world-traditions.md#islamic-geometric)  
-**Influenced:** [Talavera poblana](world-traditions.md#talavera), [Rococo](historic.md#rococo)  
-**Related:** [Talavera poblana](world-traditions.md#talavera), [Shan shui](world-traditions.md#shan-shui), [Dancheong](world-traditions.md#dancheong)  
+**Influenced:** [Talavera poblana](world-traditions.md#talavera), [Rococo](historic.md#rococo), [Iznik and Ottoman court ornament](world-traditions.md#iznik-ottoman)  
+**Related:** [Talavera poblana](world-traditions.md#talavera), [Shan shui](world-traditions.md#shan-shui), [Dancheong](world-traditions.md#dancheong), [Chinese seal carving](world-traditions.md#chinese-seal-carving), [Vietnamese lacquer painting](world-traditions.md#vietnamese-lacquer)  
 **Contrasts with:** [Memphis](postwar-postmodern.md#memphis), [Cyberpunk](digital-ui.md#cyberpunk)  
 **Blends well with:** [Scandinavian Design](lifestyle-aesthetics.md#scandinavian), [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Shabby Chic](lifestyle-aesthetics.md#shabby-chic), [Line Art](techniques-type.md#line-art)
 
@@ -722,7 +1379,7 @@ Monochrome painting in soot-based ink, brought to Japan by Zen monks from China.
 
 **Influenced by:** [Shan shui](world-traditions.md#shan-shui)  
 **Influenced:** [Ukiyo-e](world-traditions.md#ukiyo-e), [Wabi-sabi](world-traditions.md#wabi-sabi), [Minimalism](postwar-postmodern.md#minimalism)  
-**Related:** [Shan shui](world-traditions.md#shan-shui), [Ma](world-traditions.md#ma-negative-space), [Wabi-sabi](world-traditions.md#wabi-sabi)  
+**Related:** [Shan shui](world-traditions.md#shan-shui), [Ma](world-traditions.md#ma-negative-space), [Wabi-sabi](world-traditions.md#wabi-sabi), [Rinpa](world-traditions.md#rinpa), [Shodo (Japanese calligraphy)](techniques-type.md#shodo), [Chinese calligraphy](techniques-type.md#chinese-calligraphy)  
 **Contrasts with:** [Memphis](postwar-postmodern.md#memphis), [Op Art](postwar-postmodern.md#op-art), [Rococo](historic.md#rococo)  
 **Blends well with:** [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Japandi](lifestyle-aesthetics.md#japandi), [Wabi-sabi](world-traditions.md#wabi-sabi), [Line Art](techniques-type.md#line-art)
 
@@ -736,6 +1393,128 @@ Monochrome painting in soot-based ink, brought to Japan by Zen monks from China.
 | [Line Art](techniques-type.md#line-art) | pressure-variable, tonal brush stroke | clean contour drawing and isolated objects on white | Draw with line-art economy but swap the monoline for a brush that swells and dries out; no fills. | 60/40 with sumi-e as anchor |
 
 Sources: [Splashed-Ink Landscape, Josui Soen (The Met collection)](https://www.metmuseum.org/art/collection/search/78465) · [An early work by the great ink painter Sesshu? (Smarthistory)](https://smarthistory.org/?p=55428)
+
+<a id="iznik-ottoman"></a>
+### Iznik and Ottoman court ornament
+
+`iznik-ottoman` · craft-tradition · 1480 – 1700 (Fritware made at Iznik from the late 15th century; blue-and-white first (c. 1480-1520), then Golden Horn, Damascus and the polychrome phase with bole red (c. 1560-1600), declining through the 17th century. The saz style ran from Süleyman's reign to the 1590s and lingered in decorative art much later.) · also Iznik ware, Iznik tiles, saz style, saz yolu, Ottoman çini
+
+Ottoman glazed fritware and tilework made at Iznik for the court from the late 15th century. Designs drawn in the Istanbul palace studio, first under Chinese blue-and-white influence, grew into the saz style of serrated leaves and composite blossoms, then into crisp tulips, carnations and a raised tomato red.
+
+**Places:** Iznik (Nicaea), Anatolia; Istanbul, Topkapı Palace court workshops; Kütahya, Anatolia  
+**People:** Şahkulu; Kara Memi (Kara Mehmed Çelebi); Mimar Sinan; Veli Can  
+**Institutions:** Ottoman palace design workshop (nakkaşhane); Iznik potteries  
+**Works to study:** Tile revetment of the Rüstem Pasha Mosque, Istanbul (c. 1563); Süleymaniye Mosque tiles, Istanbul (completed 1557); Topkapı Palace Circumcision Room tiles; Sultan Ahmed Mosque tiles (1616)
+
+**Principles:** Draw centrally, make locally: one court studio sets the pattern, many surfaces carry it; Cover the field with an all-over floral scroll rather than isolated motifs; Pair a disciplined repeat with lively, naturalistic flowers; Outline every form crisply and fill with flat, saturated colour on bright white; Let tiles and architecture work together as one ornamental skin.
+
+**Signature moves:** an all-over floral scroll on brilliant white, outlined crisply in dark line; cobalt and turquoise as the base pair, with one raised tomato red as the jewel; long serrated saz leaves sweeping through tulips and carnations.
+
+**How to make it**
+
+1. Choose the format: a square tile module (a 25 cm square is a good default) repeated into a field, or a framed panel with a border band.
+2. Draw one master pattern on paper first: a central stem or mirror axis, then a scrolling saz leaf that crosses the module so repeats join at the edges.
+3. Place hatayi blossoms at the stem nodes and tulips, carnations or hyacinths along the scroll; vary their sizes in three steps.
+4. Ink a crisp dark outline around every shape before any colour.
+5. Fill flat: cobalt and turquoise for most of the field, green for leaves, and a small amount of raised red only on blossom hearts and tulip petals.
+6. Frame the field with a narrow border repeat, and keep any inscription band either empty or with real, approved text.
+7. Finish with a glossy surface sheen and slight unevenness of the brush, not a vector-perfect fill.
+
+**It never:** empty white space as a compositional device; gradients, drop shadows or neon colours; pseudo-Arabic squiggles used as texture; strict geometric grid with no floral scroll; figurative portraits on the tile field.
+
+**Starting colours:** `#f6f2e8` ground (white slip) · `#1f3b7a` ink (Iznik cobalt) · `#2e8b8c` secondary (turquoise) · `#b83a2c` accent (bole tomato red) · `#2b7a4b` secondary (emerald green) · `#1b1d1f` signal (outline black)  
+**Typefaces:** Marcellus for display (free: Marcellus), Flared inscriptional capitals; calm enough to sit beside dense pattern without competing.; EB Garamond for body (free: EB Garamond), Classic old-style text face with a warm, historical colour on the page.; Amiri for script (free: Amiri), Naskh for real Arabic-script text only, correctly shaped; never as a decorative Latin substitute.  
+**Proportions and system:** square tile module repeated on a strict grid; a pattern repeat of 1, 2 or 4 tiles; border band about 1/6 to 1/8 of the panel's short side; outline weight about 1-1.5% of the tile width; red limited to roughly 5-10% of the field
+
+| Palette | Type | Composition | Texture and material | Motifs | Motion |
+| --- | --- | --- | --- | --- | --- |
+| brilliant white slip, cobalt blue, turquoise, raised bole (tomato) red, emerald or sage green, black outline | Ottoman Naskh and Thuluth calligraphy in inscription bands (real text only), for Latin text, an inscriptional serif with calm proportions | all-over repeating tile fields, framed panels with border bands, mirror-symmetric central stems, vase or cypress compositions in arched niches | glossy transparent glaze over quartz fritware, slight relief where the red sits proud, hand-painted brush outlines, tile grout grid | saz leaves (long, serrated, curling), hatayi composite blossoms, tulips, carnations, hyacinths and roses, cypress trees, rumi split-leaf arabesques, cloud bands | slow, even pans along a tiled wall; patterns can unfurl stem by stem, never bounce |
+
+**Axes:** ornament 9 · geometry 4 · temperature 5 · time 2 · hand 8 · volume 7 · density 8  
+**Mood:** luxuriant, festive, courtly, fresh, devotional  
+**Best for:** hospitality and restaurant interiors with Turkish or Levantine roots; premium packaging for tea, coffee, sweets and textiles; museum and heritage communication; pattern libraries and surface design  
+**Avoid for:** dense data interfaces; minimal tech products; throwaway or disposable items that would carry inscriptions  
+**Prompt terms:** Iznik tile panel, cobalt and turquoise underglaze on white fritware, raised tomato-red bole, serrated saz leaves, Ottoman tulips and carnations, 16th-century Ottoman ceramic, glossy glaze, crisp black outline, floral tile revetment  
+**Clichés to avoid:** generic 'Turkish blue' tourist plates mixed with evil-eye charms; random flowers in turquoise with no structure or outline discipline; Iznik red used as flat brick colour; tiles collaged with mosque domes and fezzes  
+**Accessibility:** Busy all-over pattern behind text destroys legibility; keep patterns to borders or image areas and set text on the plain white or cobalt ground. Red and green carry meaning only with labels, never colour alone.  
+**Cultural note:** Iznik tiles line mosques, tombs and the palace, and many mosque panels carry Qur'anic and other religious inscriptions in Arabic script: never reproduce those inscriptions as decoration, alter them, or place them on floors, footwear, bins or packaging that is thrown away. Floral repeats are the safer borrowing. Name the tradition as Ottoman or Iznik, not 'Arabian' or 'Moroccan', and for lasting work commission living Turkish çini (tile) artists.  
+
+**Influenced by:** [Chinese blue-and-white porcelain](world-traditions.md#chinese-blue-and-white), [Persian miniature](world-traditions.md#persian-miniature), [Tezhip (Ottoman illumination)](world-traditions.md#tezhip)  
+**Related:** [Tezhip (Ottoman illumination)](world-traditions.md#tezhip), [Islamic geometric pattern](world-traditions.md#islamic-geometric), [Zellige](world-traditions.md#zellige), [Talavera poblana](world-traditions.md#talavera), [Ebru (Turkish marbling)](world-traditions.md#ebru)  
+**Contrasts with:** [Minimalism](postwar-postmodern.md#minimalism), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Bauhaus](modern-movements.md#bauhaus)  
+**Blends well with:** [Islamic geometric pattern](world-traditions.md#islamic-geometric), [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Art Nouveau](modern-movements.md#art-nouveau), [Tezhip (Ottoman illumination)](world-traditions.md#tezhip)
+
+**Blend treatments**
+
+| With | This style supplies | The other supplies | Treatment | Ratio |
+| --- | --- | --- | --- | --- |
+| [Islamic geometric pattern](world-traditions.md#islamic-geometric) | the floral scroll, saturated glaze colour and naturalistic blossoms | the star-and-polygon lattice that structures a field | Use the geometric lattice as the frame and fill its larger cells with Iznik flowers; keep the lattice lines in cobalt or outline black. | 50/50, geometry as structure, Iznik as surface |
+| [Editorial Minimal](postwar-postmodern.md#editorial-minimal) | a single rich pattern band or image to carry colour and heritage | a strict grid, white space and restrained type | Run one Iznik border or full-bleed tile image per spread and keep everything else quiet; text never sits on the pattern. | 20/80 with editorial-minimal as anchor |
+| [Art Nouveau](modern-movements.md#art-nouveau) | Ottoman flower vocabulary, flat glaze colour and crisp outline | whiplash curves and organic frames | Share the love of sinuous vegetal line; let Art Nouveau shape the frame and Iznik fill it with tulips and saz leaves. Avoid mixing two full palettes. | 60/40 with Iznik as anchor |
+| [Tezhip (Ottoman illumination)](world-traditions.md#tezhip) | bold, large-scale glaze colour suited to walls and objects | fine gold line, miniature-scale detail and page framing | Both come from the same court design vocabulary: use tezhip for small, gilded framing and headings, Iznik for the large colour fields. | 60/40 with Iznik as anchor |
+
+Sources: [Tile, Iznik, 1560-1565 (Aga Khan Museum collection)](https://collections.agakhanmuseum.org/collection/artifact/tile-akm875) · [An Introduction to the Iznik industry (Ashmolean Museum, Islamic Ceramics)](https://islamicceramics.ashmolean.org/Iznik/intro.htm) · [Iznik pottery (Wikipedia)](https://en.wikipedia.org/wiki/%C4%B0znik_pottery) · [Saz style (Wikipedia)](https://en.wikipedia.org/wiki/Saz_style)
+
+<a id="kintsugi"></a>
+### Kintsugi
+
+`kintsugi` · craft-tradition · 1480 – now (Usually dated to the later 15th century and the tea culture around Ashikaga Yoshimasa; the origin story is a legend, not a documented event. Still practised by urushi lacquer workers, and widely used as a metaphor for resilience since the 2010s.) · also kintsukuroi, golden joinery, golden repair, urushi repair
+
+A Japanese way of mending broken ceramics with urushi lacquer finished in powdered gold, silver or platinum, so the break becomes a visible line instead of a hidden flaw. Tied to tea-ceremony taste, it treats damage and repair as part of an object's history and worth.
+
+**Places:** Kyoto, Japan  
+**People:** Ashikaga Yoshimasa (legendary patron)  
+**Institutions:** Urushi lacquer workshops serving the tea ceremony  
+**Works to study:** Satsuma-type tea bowl with gold lacquer repairs, 17th century, Freer Gallery of Art (F1904.323); Takatori bottle with gold lacquer repair, 1700-1800, V&A (C.12-1955); Longquan celadon wares mended in Japan with gold lacquer
+
+**Principles:** Show the repair; never disguise the break; Let the line of damage become the ornament; Value an object more for having been used, broken and kept; Use slow, natural materials (urushi lacquer cured over weeks); Add one precious material only where the break is.
+
+**Signature moves:** a single irregular gold line crossing an otherwise calm surface; the repaired object shown whole, with its break as the focal point; black lacquer, cream glaze and gold as a three-part palette.
+
+**How to make it**
+
+1. Choose one subject that has genuinely been broken or worn; the story is the repair, so it must be real.
+2. Set a calm cream or dark lacquer ground and leave most of the field empty.
+3. Draw the seam as one continuous, branching, slightly uneven line; vary its width between about 1 and 3 px at screen scale, like lacquer built up by hand.
+4. Fill the seam with matte gold (#c9a253 range), not a mirror gradient; if you need light on it, use one soft highlight.
+5. Keep text in the black ink colour and a quiet Mincho or serif; let a thin gold rule be the only other gold on the page.
+6. In photography, light the object from one side so the raised urushi seam catches light.
+7. Stop after one repair. Multiple seams everywhere read as decoration, not mending.
+
+**It never:** hiding or smoothing over the damage; metallic gold used as a general background or fill; glitter, sparkle or lens-flare effects; dense pattern around the repair.
+
+**Starting colours:** `#ebe5d9` ground (glaze cream) · `#1d1a17` ink (roiro black urushi) · `#c9a253` accent (matte kin gold) · `#a9acaa` secondary (gin silver) · `#8a3324` secondary (bengara red urushi) · `#a7b4a0` secondary (celadon glaze)  
+**Typefaces:** Shippori Mincho for display (free: Shippori Mincho), Mincho with soft ink-pooled terminals; carries the quiet, hand-finished tone of lacquer work.; Zen Old Mincho for body (free: Zen Old Mincho), Old-style Mincho with Latin glyphs; calm at text sizes for Japanese and English.; Cormorant Garamond for body-latin (free: Cormorant Garamond), Light old-style Latin serif if English text dominates; keep it at 18px and above.  
+**Proportions and system:** one repaired object filling 30-45% of the frame; the rest is ground; seam stroke 1-3 px on screen (0.3-1 mm in print), varying along its length; gold limited to under 3% of the surface area; line height 1.7 for body text; wide margins of at least 1/10 of the short side
+
+| Palette | Type | Composition | Texture and material | Motifs | Motion |
+| --- | --- | --- | --- | --- | --- |
+| glaze cream and celadon, black urushi lacquer, burnished gold, silver, bengara iron red | quiet Mincho or old-style serif, a single fine gold rule echoing a seam | one object, centred or slightly off-centre, on an even field, a single irregular line crossing the surface, large calm area around the repair | glazed stoneware and porcelain, crackle glaze, raised urushi seams, matte gold powder (not mirror foil) | branching crack lines, a rebuilt missing chip filled in gold, patchwork of fragments from different pots (yobitsugi) | a gold line drawing itself slowly along a path; no shimmer loops or sparkle |
+
+**Axes:** ornament 3 · geometry 2 · temperature 6 · time 2 · hand 9 · volume 2 · density 2  
+**Mood:** resilient, contemplative, tender, precious, quiet  
+**Best for:** ceramics, craft and restoration studios; editorial and campaigns about recovery, repair or longevity; sustainability and circular-economy brands; tea and hospitality  
+**Avoid for:** products where a visible crack implies failure (safety equipment, medical devices); loud promotions and discounting; brands that cannot support the repair metaphor with real practice  
+**Prompt terms:** kintsugi, gold lacquer repair, urushi seam, mended stoneware tea bowl, branching gold crack lines, crackle glaze, soft raking light, matte gold powder  
+**Clichés to avoid:** fake gold cracks drawn on an unbroken object; mirror-shiny gold foil lightning bolts; 'broken but beautiful' slogan with no actual repair; epoxy-and-gold-paint kits presented as the real craft  
+**Accessibility:** Gold on cream fails contrast as text; use gold only for lines and accents, set text in the black ink. Thin gold rules can vanish for low-vision users, so never carry meaning in them alone.  
+**Cultural note:** A living craft of trained urushi lacquer workers, linked to tea practice. Raw urushi is a skin irritant and real repair takes weeks; do not present quick epoxy kits as kintsugi. Credit the lacquer artist when showing real repaired pieces, and keep the resilience metaphor grounded rather than turning it into a generic slogan.  
+
+**Influenced by:** [Wabi-sabi](world-traditions.md#wabi-sabi)  
+**Related:** [Wabi-sabi](world-traditions.md#wabi-sabi), [Shibui](world-traditions.md#shibui), [Mingei](world-traditions.md#mingei), [Sashiko and Boro](world-traditions.md#sashiko-boro)  
+**Contrasts with:** [Flat Design](digital-ui.md#flat-design), [Y2K Aesthetic](digital-ui.md#y2k), [High-Tech Architecture](postwar-postmodern.md#high-tech-architecture)  
+**Blends well with:** [Wabi-sabi](world-traditions.md#wabi-sabi), [Japandi](lifestyle-aesthetics.md#japandi), [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Old Money / Quiet Luxury](lifestyle-aesthetics.md#quiet-luxury)
+
+**Blend treatments**
+
+| With | This style supplies | The other supplies | Treatment | Ratio |
+| --- | --- | --- | --- | --- |
+| [Wabi-sabi](world-traditions.md#wabi-sabi) | one precious, deliberate line that dignifies damage | the wider sensibility of worn, humble and impermanent things | Use wabi-sabi for palette, material and composition; let a single gold-mended object be the focal point. Do not add gold anywhere else. | 30/70 with wabi-sabi as anchor |
+| [Japandi](lifestyle-aesthetics.md#japandi) | a story of repair and a small, warm metallic accent | calm interiors, light timber and functional Scandinavian-Japanese forms | Japandi sets the room and layout; a mended ceramic or gold seam detail adds narrative. Keep the gold to one object per view. | 20/80 with Japandi as anchor |
+| [Editorial Minimal](postwar-postmodern.md#editorial-minimal) | a single gestural line and the tactile presence of lacquer and glaze | strict grid, serif-plus-sans hierarchy and large quiet photography | Editorial grid and type; kintsugi photography and a thin gold rule as the only ornament. The tension is a precise grid against an irregular seam. | 30/70 with editorial-minimal as anchor |
+| [Old Money / Quiet Luxury](lifestyle-aesthetics.md#quiet-luxury) | visible craft time and an honest reason for gold | restrained palettes, fine materials and the absence of logos | Quiet-luxury restraint throughout; kintsugi gold appears only as a real repair or a fine seam line, never as a logo treatment. | 30/70 with quiet-luxury as anchor |
+
+Sources: [Object Lesson: Kintsugi reflects beauty in flaws, strength in healing (New Orleans Museum of Art)](https://noma.org/kintsugi-reflects-beauty-in-flaws-strength-in-healing/) · [Kintsugi (Wikipedia)](https://en.wikipedia.org/wiki/Kintsugi)
 
 <a id="wabi-sabi"></a>
 ### Wabi-sabi
@@ -783,9 +1562,9 @@ A Japanese sensibility, shaped by Zen and the rustic tea ceremony, that finds be
 **Cultural note:** Rooted in Zen and Japanese tea practice; avoid reducing it to a beige interior trend, and credit its origins when using it as a brand story.  
 
 **Influenced by:** [Sumi-e](world-traditions.md#sumi-e)  
-**Influenced:** [Japandi](lifestyle-aesthetics.md#japandi), [Mingei](world-traditions.md#mingei), [Minimalism](postwar-postmodern.md#minimalism)  
-**Related:** [Shibui](world-traditions.md#shibui), [Ma](world-traditions.md#ma-negative-space), [Mingei](world-traditions.md#mingei)  
-**Contrasts with:** [Rococo](historic.md#rococo), [Memphis](postwar-postmodern.md#memphis), [Y2K Aesthetic](digital-ui.md#y2k), [Kitsch](postwar-postmodern.md#kitsch)  
+**Influenced:** [Japandi](lifestyle-aesthetics.md#japandi), [Mingei](world-traditions.md#mingei), [Minimalism](postwar-postmodern.md#minimalism), [Kintsugi](world-traditions.md#kintsugi)  
+**Related:** [Shibui](world-traditions.md#shibui), [Ma](world-traditions.md#ma-negative-space), [Mingei](world-traditions.md#mingei), [Kintsugi](world-traditions.md#kintsugi), [Shodo (Japanese calligraphy)](techniques-type.md#shodo), [Sashiko and Boro](world-traditions.md#sashiko-boro)  
+**Contrasts with:** [Rococo](historic.md#rococo), [Memphis](postwar-postmodern.md#memphis), [Y2K Aesthetic](digital-ui.md#y2k), [Kitsch](postwar-postmodern.md#kitsch), [Rinpa](world-traditions.md#rinpa), [Superflat](postwar-postmodern.md#superflat)  
 **Blends well with:** [Japandi](lifestyle-aesthetics.md#japandi), [Scandinavian Design](lifestyle-aesthetics.md#scandinavian), [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Arts and Crafts](modern-movements.md#arts-and-crafts)
 
 **Blend treatments**
@@ -798,6 +1577,65 @@ A Japanese sensibility, shaped by Zen and the rustic tea ceremony, that finds be
 | [Arts and Crafts](modern-movements.md#arts-and-crafts) | restraint, emptiness and acceptance of flaw | the ethic of visible handwork and honest materials, richer pattern | Share the craft ethic; use wabi-sabi composition (one object, space) and borrow Arts and Crafts material warmth, keeping its dense repeat patterns to a small border at most. | 70/30 with wabi-sabi as anchor |
 
 Sources: [The Japanese Tea Ceremony (Heilbrunn Timeline, The Met)](https://www.metmuseum.org/toah/hd/jtea/hd_jtea.htm) · [Tea ceremony (Britannica)](https://www.britannica.com/topic/tea-ceremony)
+
+<a id="ebru"></a>
+### Ebru (Turkish marbling)
+
+`ebru` · technique · 1539 – now (Earliest Ottoman example cited is marbled margins on a manuscript of 1539-40; the present Turkish lineage traces to a mid-19th-century Naqshbandi lodge in Sultantepe, Istanbul. Inscribed by UNESCO on the Representative List of Intangible Cultural Heritage in 2014; a living practice.) · also Turkish marbling, Turkish paper marbling, abri, ebrû
+
+A Turkish way of making patterned paper by floating natural pigments, mixed with ox gall, on a thickened water bath, combing or drawing them into veins, waves and flowers, then lifting each unique print onto paper. Long used for bookbinding, calligraphy margins and grounds, and transmitted from master to apprentice.
+
+**Places:** Istanbul; Ottoman Anatolia; Persianate world (as abri)  
+**People:** Hatip Mehmed Efendi (d. 1773); Edhem Efendi (d. 1904); Necmeddin Okyay (1885-1976); Mustafa Düzgünman (1920-1990)  
+**Institutions:** Sultantepe Naqshbandi lodge, Üsküdar; master-apprentice workshops in Türkiye  
+**Works to study:** Hatip designs attributed to Hatip Mehmed Efendi; Necmeddin Okyay's floral ebru; yazılı ebru (resist-written marbling with calligraphy)
+
+**Principles:** Every sheet is a single monoprint; no two are the same; Let fluid behaviour do most of the drawing, then guide it with comb, stylus and drop; Build patterns in layers of dropped colour, from ground drops to fine veins; Work with natural pigments and a restrained palette; Serve the book and the calligraphy: marbling frames, lines and binds.
+
+**Signature moves:** soft-edged colour drops combed into veins and waves, unique to each sheet; a cream paper ground with indigo, earth red and ochre; marbled margins framing a plain panel of text or calligraphy.
+
+**How to make it**
+
+1. Decide where marbling lives: covers, endpapers, margins or an image field. Text always gets its own plain panel.
+2. Prepare a thickened water bath (traditionally a plant-mucilage size) in a shallow tray.
+3. Mix each natural pigment with a few drops of ox gall so it floats and spreads; test spread on the bath.
+4. Drop the ground colours first with a brush, then smaller drops of each later colour, which push earlier ones into veins.
+5. Draw into the floating colour with a stylus or comb for waves, chevrons or flowers.
+6. Lay paper on the surface, lift it, and dry flat; every sheet is unique, so scan the best ones.
+7. In digital use, place real scanned sheets rather than generated swirls, and keep the palette to 3-5 colours.
+
+**It never:** hard-edged vector shapes; symmetry and repeat tiling; metallic gradients and gloss; text set over the pattern; fluorescent or synthetic-looking colour.
+
+**Starting colours:** `#f1ead8` ground (cream paper) · `#22304f` ink (indigo ink) · `#b5482e` accent (earth red) · `#c99a3b` secondary (ochre yellow) · `#3f8fa6` secondary (turquoise blue) · `#c2737a` signal (rose)  
+**Typefaces:** Cormorant Garamond for display (free: Cormorant Garamond), Elegant old-style display that sits calmly beside busy marbled fields.; Crimson Pro for body (free: Crimson Pro), Book-like text face suited to bound, paper-based contexts.  
+**Proportions and system:** marbled margin about 1/6 to 1/4 of the page width around a plain text panel; 3-5 colours per sheet; ground drops largest, final drops smallest; comb tooth spacing sets the pattern scale: wider for covers, finer for margins
+
+| Palette | Type | Composition | Texture and material | Motifs | Motion |
+| --- | --- | --- | --- | --- | --- |
+| cream paper, indigo and ink blue, earth red, ochre yellow, rose, turquoise | calligraphy set on or beside marbled margins, a quiet serif that leaves the pattern to speak | full-bleed pattern fields, marbled margins around a plain text panel, endpapers and cover panels, single floral motifs on a veined ground | matte pigment on paper, soft, feathered edges of floating colour, fine combed lines, visible paper fibre | stone-like dropped spots, combed waves and chevrons, spiral and comb-drawn patterns, floral ebru (tulips, carnations, daisies), veined marbling | slow, fluid drift and diffusion, like colour spreading on water; avoid fast swirl loops |
+
+**Axes:** ornament 6 · geometry 1 · temperature 5 · time 2 · hand 9 · volume 5 · density 6  
+**Mood:** fluid, calm, meditative, organic, crafted  
+**Best for:** book covers and endpapers; stationery and premium packaging wraps; backgrounds for calligraphy and certificates; wellness and craft brands  
+**Avoid for:** behind body text; precise technical diagrams; high-energy promotional layouts  
+**Prompt terms:** Turkish ebru marbled paper, floating pigment on water, combed marbling pattern, floral ebru tulip, natural pigment, ox gall, monoprint marbling, indigo and earth red veins, handmade marbled endpaper  
+**Clichés to avoid:** digital acrylic 'fluid pour' gradients called ebru; rainbow neon marbling; fake marble stone texture mistaken for marbling; swirls used behind body text  
+**Accessibility:** Marbled fields are visually busy; never set text directly on them. Use marbling for margins, covers and image areas and place text on a plain panel. Animated fluid backgrounds should be paused under reduced-motion preferences.  
+**Cultural note:** Ebru is UNESCO-recognised living heritage in Türkiye, passed on through master-apprentice training; its modern lineage is tied to a Sufi lodge and many practitioners see it as part of their identity. The marbled pattern itself is not sacred, but yazılı ebru and marbled calligraphy panels can carry religious text, which should not be copied or altered as decoration. Do not label digital fluid simulations as ebru; say 'inspired by ebru', and commission or credit living ebru artists for visible work.  
+
+**Related:** [Tezhip (Ottoman illumination)](world-traditions.md#tezhip), [Iznik and Ottoman court ornament](world-traditions.md#iznik-ottoman), [Watercolour](techniques-type.md#watercolor)  
+**Contrasts with:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Pixel Art](digital-ui.md#pixel-art), [Hard-edge Painting](postwar-postmodern.md#hard-edge)  
+**Blends well with:** [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Tezhip (Ottoman illumination)](world-traditions.md#tezhip), [Old Money / Quiet Luxury](lifestyle-aesthetics.md#quiet-luxury)
+
+**Blend treatments**
+
+| With | This style supplies | The other supplies | Treatment | Ratio |
+| --- | --- | --- | --- | --- |
+| [Editorial Minimal](postwar-postmodern.md#editorial-minimal) | one organic, handmade surface to warm a strict layout | grid, type hierarchy and white space | Use a scanned ebru sheet as a cover, divider or full-bleed image; all text stays on plain white within the editorial grid. | 20/80 with editorial-minimal as anchor |
+| [Tezhip (Ottoman illumination)](world-traditions.md#tezhip) | fluid marbled margins and grounds | gilded frames, symmetry and page hierarchy | Follow the manuscript model: marbled margins around a gilded tezhip frame, with the text in the plain centre. | 40/60 with tezhip as anchor |
+| [Old Money / Quiet Luxury](lifestyle-aesthetics.md#quiet-luxury) | a unique, hand-made pattern that signals craft | muted palette, premium materials and restraint | Use a single low-contrast ebru sheet as lining or wrap paper inside otherwise plain packaging; keep the palette to two muted tones. | 20/80 with quiet-luxury as anchor |
+
+Sources: [Ebru, Turkish art of marbling (UNESCO Intangible Cultural Heritage, 2014)](https://ich.unesco.org/en/RL/ebru-turkish-art-of-marbling-00644) · [Paper marbling (Wikipedia)](https://en.wikipedia.org/wiki/Paper_marbling) · [Ottoman illumination (Wikipedia), on marbled and gold-dusted pages](https://en.wikipedia.org/wiki/Ottoman_illumination)
 
 <a id="talavera"></a>
 ### Talavera poblana
@@ -845,7 +1683,7 @@ Tin-glazed earthenware from Puebla and Tlaxcala, descended from Spanish majolica
 **Cultural note:** 'Talavera' is a protected Denomination of Origin for certified workshops in Puebla and Tlaxcala; do not label imitations as Talavera.  
 
 **Influenced by:** [Zellige](world-traditions.md#zellige), [Islamic geometric pattern](world-traditions.md#islamic-geometric), [Chinese blue-and-white porcelain](world-traditions.md#chinese-blue-and-white)  
-**Related:** [Chinese blue-and-white porcelain](world-traditions.md#chinese-blue-and-white), [Zellige](world-traditions.md#zellige), [Otomi tenango embroidery](world-traditions.md#mexican-folk-otomi)  
+**Related:** [Chinese blue-and-white porcelain](world-traditions.md#chinese-blue-and-white), [Zellige](world-traditions.md#zellige), [Otomi tenango embroidery](world-traditions.md#mexican-folk-otomi), [Iznik and Ottoman court ornament](world-traditions.md#iznik-ottoman)  
 **Contrasts with:** [Brutalism (architecture)](postwar-postmodern.md#brutalism-architecture), [Cyberpunk](digital-ui.md#cyberpunk)  
 **Blends well with:** [Bohemian](lifestyle-aesthetics.md#bohemian), [Modern Farmhouse](lifestyle-aesthetics.md#farmhouse), [Flat Illustration](techniques-type.md#flat-illustration), [Southwest / Wild West](lifestyle-aesthetics.md#southwest-wild-west)
 
@@ -889,7 +1727,7 @@ Narrow strips of silk or cotton woven on a double-heddle loom and sewn edge to e
 **It never:** curved or freeform shapes not buildable on a loom; one continuous width without strip seams; washed-out pastel recolours presented as authentic kente; random stripes with no pattern logic.
 
 **Starting colours:** `#f3c33c` ground (gold yellow silk) · `#141414` ink (black yarn) · `#1f7a3d` accent (green) · `#c4282a` accent (red) · `#1f4e9a` secondary (blue) · `#f5f1e8` secondary (white)  
-**Typefaces:** Big Shoulders Display for display (free: Big Shoulders Display), Tall, block-built letters echo strip structure.; Work Sans for body (free: Work Sans), Neutral grotesque that leaves pattern to the cloth.  
+**Typefaces:** Big Shoulders Display for display (free: Big Shoulders), Tall, block-built letters echo strip structure.; Work Sans for body (free: Work Sans), Neutral grotesque that leaves pattern to the cloth.  
 **Proportions and system:** strip width about 8-11 cm; full cloth 20-24 strips; blocks alternate warp stripe and weft motif along each strip; adjacent strips offset by one block to make a checkerboard
 
 | Palette | Type | Composition | Texture and material | Motifs | Motion |
@@ -919,6 +1757,66 @@ Narrow strips of silk or cotton woven on a double-heddle loom and sewn edge to e
 | [Flat Design](digital-ui.md#flat-design) | pattern and colour meaning | clean UI fields and icons | Use a kente band as header or accent; UI stays flat. Check contrast of gold with text. | 20/80 with flat-design as anchor |
 
 Sources: [Kente textile (V&A collections)](https://collections.vam.ac.uk/item/O164606/kente-textile-unknown) · [Kente man's cloth, Af1934,0307.165 (British Museum)](https://www.britishmuseum.org/collection/object/E_Af1934-0307-165)
+
+<a id="rinpa"></a>
+### Rinpa
+
+`rinpa` · movement · 1600 – 1900 (Begun in early 17th-century Kyoto by Hon'ami Koetsu and Tawaraya Sotatsu, consolidated around 1700 by Ogata Korin and Ogata Kenzan, revived in Edo by Sakai Hoitsu in the early 19th century, then folded into Nihonga. Not a hereditary school: the name was coined in the Meiji period. Rinpa-style design is still popular.) · also Rimpa, Rinpa school, Sotatsu-Korin school, Koetsu school
+
+A Kyoto-born decorative painting and design lineage that revived courtly Yamato-e themes with flat, bold, simplified nature set against broad fields of gold and silver leaf. Its artists moved freely between screens, fans, lacquer, ceramics and kimono, and prized pooled-ink effects and graphic abstraction.
+
+**Places:** Kyoto (Takagamine artists' community); Edo (19th-century revival)  
+**People:** Hon'ami Koetsu; Tawaraya Sotatsu; Ogata Korin; Ogata Kenzan; Sakai Hoitsu; Kamisaka Sekka  
+**Institutions:** Sotatsu's Kyoto painting workshop; merchant and court patrons of Kyoto  
+**Works to study:** Tawaraya Sotatsu, Wind and Thunder Gods screens (National Treasure, Kyoto National Museum); Ogata Korin, Red and White Plum Blossoms, c. 1714-15 (MOA Museum of Art, Atami); Sakai Hoitsu, Summer and Autumn Grasses (Tokyo National Museum); Sotatsu and Koetsu, Anthology with Cranes handscroll (gold and silver design with waka calligraphy)
+
+**Principles:** Flatten and simplify natural forms into bold shapes; Let an unbroken gold or silver ground do the work of space; Crop motifs at the edge and leave large voids; Use pooled, wet-in-wet colour (tarashikomi) for soft gradation inside crisp silhouettes; Treat painting and craft as one design language.
+
+**Signature moves:** a few flat, bold nature motifs floating on an unbroken gold ground; a stylised stream or wave sweeping across the whole width; pooled, blurred colour inside crisp silhouettes (tarashikomi).
+
+**How to make it**
+
+1. Choose a seasonal subject (irises, plum, autumn grasses, waves) and simplify it to bold silhouettes.
+2. Lay a matte gold ground; on screen, suggest real leaf with a faint square grid of 8-12 cm-equivalent tiles at 2-4% opacity.
+3. Compose wide: set the work across a 2:1 or wider field, or as a pair of panels, with motifs crowded to one side and a void on the other.
+4. Crop at least one motif at the frame edge so the scene continues beyond it.
+5. Paint motifs in two or three flat mineral colours; inside each, add a soft pooled-ink gradient to mimic tarashikomi.
+6. Use one sweeping curve (stream, wave, branch) to tie the panels together.
+7. Set any text in a refined Mincho or kana-style lettering in sumi ink, in a quiet corner of the gold.
+
+**It never:** linear perspective and deep realistic space; photographic shading; busy all-over filling of the gold ground; hard, mechanical geometric ornament.
+
+**Starting colours:** `#d2b26a` ground (matte gold leaf) · `#1e1c1a` ink (sumi ink) · `#2e6a4e` accent (malachite green (rokusho)) · `#264f8c` secondary (azurite blue (gunjo)) · `#f4efe4` secondary (gofun shell white) · `#b8423a` secondary (plum red)  
+**Typefaces:** Shippori Mincho B1 for display (free: Shippori Mincho B1), High-contrast Mincho with brush-like modulation; sits gracefully on gold.; Zen Old Mincho for body (free: Zen Old Mincho), Classical, readable Mincho for supporting text.; kana calligraphy for lettering, For hero lettering, commission a calligrapher in the flowing kana manner rather than using a font.  
+**Proportions and system:** panoramic 2:1 to 3:1 frames, or a pair of six-panel screens; motifs occupy 30-50% of the field, massed to one side; gold-leaf grid squares about 1/12 of the field height; one sweeping curve crossing at least two-thirds of the width
+
+| Palette | Type | Composition | Texture and material | Motifs | Motion |
+| --- | --- | --- | --- | --- | --- |
+| gold leaf, silver leaf (often tarnished dark), malachite green, azurite and lapis blue, gofun shell white, plum red | flowing kana calligraphy written over painted grounds, elegant Mincho for modern use | few large motifs on a vast flat ground, dramatic diagonal or S-curve stream across a pair of screens, motifs cropped by the frame edge, asymmetric balance between left and right panels | gold and silver leaf in a visible square grid, mineral pigments on paper and silk, maki-e lacquer, painted stoneware | irises and plum blossoms, stylised waves and streams, autumn grasses and the four seasons, cranes and deer, wind and thunder gods | slow parallax across a wide panorama, like walking past a folding screen; gold catches light as the view shifts |
+
+**Axes:** ornament 7 · geometry 4 · temperature 7 · time 2 · hand 8 · volume 6 · density 4  
+**Mood:** opulent, seasonal, graceful, bold, poetic  
+**Best for:** luxury packaging and seasonal gift ranges; hospitality, ryokan and restaurant identity; textile, lacquer and ceramic decoration; wide hero banners and panoramic layouts  
+**Avoid for:** utility interfaces and dense information; budget or discount brands where gold reads cheap; small-screen layouts that lose the wide composition  
+**Prompt terms:** Rinpa style, gold leaf ground, flat stylised irises, tarashikomi pooled ink, malachite green and azurite blue, pair of folding screens, stylised stream, cropped motif at edge  
+**Clichés to avoid:** gold gradient backgrounds filled edge-to-edge with cherry blossom; Korin's irises copied wholesale onto products; glossy fake metallic textures with no leaf grid  
+**Accessibility:** Real gold leaf shifts with light and can glare; on screen use a matte gold. Body text must sit in the sumi ink colour, not the greens or blues, which fall below 4.5:1 on gold.  
+**Cultural note:** Rinpa masterworks such as the Wind and Thunder Gods screens are National Treasures and some depict deities; reference their method (flat motifs, gold ground, pooled colour) rather than lifting the images, and avoid placing deity figures on trivial products. Credit Sotatsu, Korin and the lineage when the debt is strong.  
+
+**Related:** [Ukiyo-e](world-traditions.md#ukiyo-e), [Wagara (traditional Japanese patterns)](world-traditions.md#wagara), [Kamon (Japanese family crests)](world-traditions.md#kamon), [Sumi-e](world-traditions.md#sumi-e), [Japanese postwar graphic design](modern-movements.md#japanese-postwar-graphic-design), [Shodo (Japanese calligraphy)](techniques-type.md#shodo)  
+**Contrasts with:** [Wabi-sabi](world-traditions.md#wabi-sabi), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Brutalist Web Design](digital-ui.md#brutalist-web)  
+**Blends well with:** [Art Nouveau](modern-movements.md#art-nouveau), [Art Deco](modern-movements.md#art-deco), [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Wagara (traditional Japanese patterns)](world-traditions.md#wagara)
+
+**Blend treatments**
+
+| With | This style supplies | The other supplies | Treatment | Ratio |
+| --- | --- | --- | --- | --- |
+| [Art Nouveau](modern-movements.md#art-nouveau) | flat gold grounds, cropped nature motifs and pooled colour | whiplash lines, European poster formats and ornamental lettering | Take Rinpa composition and gold ground, and Art Nouveau curvature in borders and type; both prize flattened, stylised nature. Keep the Rinpa voids. | 50/50 |
+| [Art Deco](modern-movements.md#art-deco) | organic seasonal motifs and luminous leaf grounds | geometric stylisation, metallic lines and architectural symmetry | Deco frames and type; Rinpa motifs inside the frames on gold. Tension is organic flow against stepped geometry. | 40/60 with Art Deco as anchor |
+| [Editorial Minimal](postwar-postmodern.md#editorial-minimal) | one spectacular panoramic image or gold field | strict grid, restrained type and white space | Editorial layout throughout, with Rinpa reserved for a single full-bleed spread or hero. The minimal frame makes the gold read as precious. | 30/70 with editorial-minimal as anchor |
+| [Wagara (traditional Japanese patterns)](world-traditions.md#wagara) | large-scale pictorial composition | small traditional repeat patterns for linings, borders and textiles | Rinpa image as the hero; a quiet seigaiha or asanoha repeat in one colour for borders or packaging interiors. | 70/30 with Rinpa as anchor |
+
+Sources: [Tawaraya Sotatsu and the Rinpa School (Japan Tourism Agency multilingual commentary database)](https://www.mlit.go.jp/tagengo-db/en/R1-01716.html) · [The aesthetic sensibilities of Kyoto (Kyoto National Museum on Google Arts & Culture)](https://artsandculture.google.com/story/vwXR55z4dHcuKg) · [Rinpa school (Wikipedia)](https://en.wikipedia.org/wiki/Rinpa_school)
 
 <a id="shibui"></a>
 ### Shibui
@@ -966,7 +1864,7 @@ A Japanese word for refined, understated beauty: subtle, slightly astringent, qu
 
 **Influenced by:** [Wabi-sabi](world-traditions.md#wabi-sabi)  
 **Influenced:** [Mid-Century Modern](postwar-postmodern.md#mid-century-modern), [Japandi](lifestyle-aesthetics.md#japandi)  
-**Related:** [Wabi-sabi](world-traditions.md#wabi-sabi), [Mingei](world-traditions.md#mingei), [Ma](world-traditions.md#ma-negative-space)  
+**Related:** [Wabi-sabi](world-traditions.md#wabi-sabi), [Mingei](world-traditions.md#mingei), [Ma](world-traditions.md#ma-negative-space), [Kintsugi](world-traditions.md#kintsugi)  
 **Contrasts with:** [Kitsch](postwar-postmodern.md#kitsch), [Y2K Aesthetic](digital-ui.md#y2k), [Memphis](postwar-postmodern.md#memphis)  
 **Blends well with:** [Mid-Century Modern](postwar-postmodern.md#mid-century-modern), [Japandi](lifestyle-aesthetics.md#japandi), [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Luxury Typography](techniques-type.md#luxury-typography)
 
@@ -980,6 +1878,66 @@ A Japanese word for refined, understated beauty: subtle, slightly astringent, qu
 | [Luxury Typography](techniques-type.md#luxury-typography) | quiet depth instead of shine | didone refinement | Use luxury type on shibui grounds; drop the gold to an aged tone. | 40/60 with luxury-typography as anchor |
 
 Sources: [Elizabeth Gordon Papers, table of contents (Smithsonian Institution archives)](https://sirismm.si.edu/siris/gordon.html) · [Towards Organic Modernism: 1950s American Interiors (Phillips)](https://www.phillips.com/article/109163107/towards-an-organic-modern-1950s-american-interiors)
+
+<a id="sashiko-boro"></a>
+### Sashiko and Boro
+
+`sashiko-boro` · craft-tradition · 1603 – now (Both emerge from Edo-period working households, especially in cold northern regions such as Aomori, where cloth was spun, dyed, patched and re-stitched over generations. Mostly abandoned once cheap clothing arrived in the 20th century; collected and exhibited from the late 20th century and revived as craft and in fashion.) · also sashiko, boro, boroboro, kogin-zashi, hitomezashi, Japanese mended indigo textiles
+
+Two linked Japanese textile practices from working households: sashiko, running-stitch embroidery in white cotton thread on indigo cloth that reinforces and decorates, and boro, cloth patched and layered over generations until it becomes a dense indigo collage. Both turn thrift and repair into visual language.
+
+**Places:** Aomori Prefecture, including the Shimokita Peninsula; northern farming and fishing communities of Japan  
+**People:** Chuzaburo Tanaka (ethnologist and collector, 1933-2013); anonymous women makers in farming households  
+**Institutions:** Amuse Museum, Tokyo (now closed; collection tours internationally); Japan Society, New York ('Boro Textiles: Sustainable Aesthetics', 2020)  
+**Works to study:** Boro shikimono (child's sleeping mat), late 19th century; Sashiko-stitched reversible firemen's coats (hikeshi banten), late Edo to early Meiji; Kogin-zashi diamond-pattern hemp garments from Aomori
+
+**Principles:** Waste nothing; every scrap of cloth has value (mottainai); Reinforce and repair, then let the repair become the pattern; Use one simple stitch repeated with patience; Build geometric order on a grid or in long running lines; Let generations of wear, fading and patching show.
+
+**Signature moves:** white running stitches in a geometric field on deep indigo; a collage of rectangular patches in many shades of faded blue; stitch lines that cross patches and hold the layers together.
+
+**How to make it**
+
+1. Start from real cloth: indigo cotton or hemp, ideally reused, and decide what is being repaired.
+2. For sashiko, choose moyozashi (long running lines) or hitomezashi (single stitches on a grid) and a traditional pattern such as shippo, kagome or waves.
+3. Mark a grid of about 5-10 mm and stitch with thick white cotton thread, 3-4 mm stitches with 1-2 mm gaps, keeping length even but accepting the hand.
+4. For boro, layer patches of different blues and weights, roughly rectangular, overlapping at worn points, and stitch them down with lines that run across the patches.
+5. In digital work, photograph or scan real stitched cloth rather than drawing perfect vector dashes; if you must draw, vary stitch length by 10-20%.
+6. Keep colour to indigo, white and undyed fibre, with at most one red thread accent.
+7. Set type plainly on a solid indigo or cotton panel.
+
+**It never:** synthetic gloss and metallic finishes; perfectly uniform machine stitching; bright multi-colour palettes; hiding the repair.
+
+**Starting colours:** `#1f2b45` ground (deep aizome indigo) · `#f1ece0` ink (white sashiko thread) · `#4a6286` secondary (faded indigo patch) · `#8fa3b8` secondary (washed-out indigo) · `#a7473b` accent (red thread) · `#6b5b45` secondary (undyed hemp)  
+**Typefaces:** Zen Kaku Gothic New for body (free: Zen Kaku Gothic New), Sturdy, plain gothic that suits utilitarian cloth.; Klee One for display (free: Klee One), Hand-written feel for labels and short headings, like a maker's tag.  
+**Proportions and system:** stitch grid 5-10 mm; stitch 3-4 mm, gap 1-2 mm (about 5-8 stitches per inch); patch sizes varied from about 1/20 to 1/4 of the panel width; stitch lines spaced 5-15 mm across patchwork; text panels plain, at least 1/3 of a layout when patchwork fills the rest
+
+| Palette | Type | Composition | Texture and material | Motifs | Motion |
+| --- | --- | --- | --- | --- | --- |
+| deep and faded indigo, white cotton thread, undyed hemp and cotton, occasional red thread, patches in many blues | plain, sturdy gothic, hand-stitched or hand-written labels | all-over geometric stitch fields, irregular patchwork of rectangles in many blues, stitch lines crossing patch boundaries | hand-woven hemp, linen and cotton, layered quilted cloth, visible running stitches, faded and rubbed indigo | waves and mountains, shippo interlocking circles, kagome woven-bamboo star, arrow feathers and bamboo, kogin diamonds, fishing nets, stripes and checks | a stitch line drawing itself in short even dashes; patches settling into place one by one |
+
+**Axes:** ornament 4 · geometry 6 · temperature 4 · time 2 · hand 10 · volume 3 · density 6  
+**Mood:** resourceful, humble, warm, patient, resilient  
+**Best for:** repair, reuse and circular-fashion brands; workwear, denim and outdoor goods; craft workshops and sustainability campaigns; editorial about care and longevity  
+**Avoid for:** glossy luxury that would erase the poverty the craft came from; fast-fashion 'boro-look' prints; clean high-tech product interfaces  
+**Prompt terms:** sashiko white running stitch on indigo, boro patchwork indigo cotton, hitomezashi grid stitch, kogin diamond embroidery, faded layered indigo patches, hand-woven hemp texture, visible mending  
+**Clichés to avoid:** printed fake patchwork sold as boro; new cloth artificially distressed to look old; sashiko patterns machine-stitched with perfectly uniform lines  
+**Accessibility:** White thread on dark indigo gives strong contrast; keep text on plain indigo or plain cotton panels, not over busy patchwork. Faded blues next to each other are low contrast, so do not rely on them to separate information.  
+**Cultural note:** Boro is the clothing of poor farming and fishing families and many old pieces carried shame for their owners; present it with that history, not as a luxury trend. Old boro and sashiko are made by anonymous makers in northern communities, and some collections are designated cultural property; credit the region and the collection when showing them. For new work, commission living stitchers and call printed imitations 'inspired by'.  
+
+**Related:** [Shibori](world-traditions.md#shibori), [Kintsugi](world-traditions.md#kintsugi), [Kantha Embroidery](indian-roots.md#kantha), [Mingei](world-traditions.md#mingei), [Wabi-sabi](world-traditions.md#wabi-sabi), [Wagara (traditional Japanese patterns)](world-traditions.md#wagara)  
+**Contrasts with:** [Old Money / Quiet Luxury](lifestyle-aesthetics.md#quiet-luxury), [Glassmorphism](digital-ui.md#glassmorphism), [High-Tech Architecture](postwar-postmodern.md#high-tech-architecture)  
+**Blends well with:** [Shibori](world-traditions.md#shibori), [Wabi-sabi](world-traditions.md#wabi-sabi), [Gorpcore](lifestyle-aesthetics.md#gorpcore), [Mingei](world-traditions.md#mingei)
+
+**Blend treatments**
+
+| With | This style supplies | The other supplies | Treatment | Ratio |
+| --- | --- | --- | --- | --- |
+| [Shibori](world-traditions.md#shibori) | stitch geometry and layered patchwork | dyed indigo grounds with soft resist pattern | Use shibori-dyed cloth as patches or ground, then sashiko stitches across it; one shared indigo-and-white palette keeps it coherent. | 40/60 with shibori as anchor |
+| [Wabi-sabi](world-traditions.md#wabi-sabi) | a specific textile vocabulary of mending | the wider sensibility of age, humility and imperfection | Wabi-sabi composition and earth palette with one boro or sashiko textile as the focal object; keep everything else plain. | 40/60 with wabi-sabi as anchor |
+| [Gorpcore](lifestyle-aesthetics.md#gorpcore) | visible repair, indigo depth and hand reinforcement | technical outdoor garments and utilitarian function | Sashiko reinforcement at stress points on outdoor gear, with indigo patches; keep the technical silhouette and let the stitches show care and durability. | 30/70 with gorpcore as anchor |
+| [Mingei](world-traditions.md#mingei) | the textile side of everyday folk craft | the ethic and display of useful, anonymous handmade objects | Show boro and sashiko beside folk ceramics and wood in a plain setting, credited to region rather than invented makers. | 50/50 |
+
+Sources: [Something Boro, Something Blue: Collecting Japanese Folk Textiles (Papersky)](https://papersky.jp/en/boro/) · [Sashiko (Wikipedia)](https://en.wikipedia.org/wiki/Sashiko) · [Boro (textile) (Wikipedia)](https://en.wikipedia.org/wiki/Boro_(textile))
 
 <a id="kuba-cloth"></a>
 ### Kuba cloth
@@ -1089,8 +2047,8 @@ Mass-produced woodblock prints of Edo Japan's urban pleasure culture: courtesans
 **Cultural note:** Avoid meaningless or incorrect Japanese text and geisha stereotypes; reference specific artists and periods rather than a generic 'Oriental' look.  
 
 **Influenced by:** [Sumi-e](world-traditions.md#sumi-e)  
-**Influenced:** [Impressionism](modern-movements.md#impressionism), [Art Nouveau](modern-movements.md#art-nouveau), [Vienna Secession](modern-movements.md#vienna-secession), [Anime and Manga Style](techniques-type.md#anime-manga), [Woodcut and Linocut](techniques-type.md#woodcut-linocut)  
-**Related:** [Woodcut and Linocut](techniques-type.md#woodcut-linocut), [Sumi-e](world-traditions.md#sumi-e), [Anime and Manga Style](techniques-type.md#anime-manga)  
+**Influenced:** [Impressionism](modern-movements.md#impressionism), [Art Nouveau](modern-movements.md#art-nouveau), [Vienna Secession](modern-movements.md#vienna-secession), [Anime and Manga Style](techniques-type.md#anime-manga), [Woodcut and Linocut](techniques-type.md#woodcut-linocut), [Superflat](postwar-postmodern.md#superflat)  
+**Related:** [Woodcut and Linocut](techniques-type.md#woodcut-linocut), [Sumi-e](world-traditions.md#sumi-e), [Anime and Manga Style](techniques-type.md#anime-manga), [Kamon (Japanese family crests)](world-traditions.md#kamon), [Rinpa](world-traditions.md#rinpa)  
 **Contrasts with:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Brutalist Web Design](digital-ui.md#brutalist-web), [Glassmorphism](digital-ui.md#glassmorphism)  
 **Blends well with:** [Art Nouveau](modern-movements.md#art-nouveau), [Risograph Print](techniques-type.md#risograph), [Flat Illustration](techniques-type.md#flat-illustration), [Woodcut and Linocut](techniques-type.md#woodcut-linocut)
 
@@ -1332,7 +2290,7 @@ Bamana cotton cloth, woven in strips by men and painted by women with river mud 
 **Cultural note:** Bamana women's heritage with symbolic and protective meanings; partner with and credit Malian artisans rather than selling printed imitations.  
 
 **Influenced:** [Bohemian](lifestyle-aesthetics.md#bohemian)  
-**Related:** [Adinkra](world-traditions.md#adinkra), [Kente](world-traditions.md#kente), [Kuba cloth](world-traditions.md#kuba-cloth), [Batik](world-traditions.md#batik)  
+**Related:** [Adinkra](world-traditions.md#adinkra), [Kente](world-traditions.md#kente), [Kuba cloth](world-traditions.md#kuba-cloth), [Batik](world-traditions.md#batik), [Shibori](world-traditions.md#shibori)  
 **Contrasts with:** [Glassmorphism](digital-ui.md#glassmorphism), [Y2K Aesthetic](digital-ui.md#y2k), [Aurora Gradient](digital-ui.md#aurora-gradient)  
 **Blends well with:** [Wabi-sabi](world-traditions.md#wabi-sabi), [Bohemian](lifestyle-aesthetics.md#bohemian), [Mid-Century Modern](postwar-postmodern.md#mid-century-modern), [Woodcut and Linocut](techniques-type.md#woodcut-linocut)
 
@@ -1394,7 +2352,7 @@ A movement founded by Yanagi Soetsu and potter friends that championed anonymous
 
 **Influenced by:** [Arts and Crafts](modern-movements.md#arts-and-crafts), [Wabi-sabi](world-traditions.md#wabi-sabi)  
 **Influenced:** [Mid-Century Modern](postwar-postmodern.md#mid-century-modern), [Japandi](lifestyle-aesthetics.md#japandi), [Scandinavian Design](lifestyle-aesthetics.md#scandinavian)  
-**Related:** [Wabi-sabi](world-traditions.md#wabi-sabi), [Shibui](world-traditions.md#shibui), [Arts and Crafts](modern-movements.md#arts-and-crafts)  
+**Related:** [Wabi-sabi](world-traditions.md#wabi-sabi), [Shibui](world-traditions.md#shibui), [Arts and Crafts](modern-movements.md#arts-and-crafts), [Kintsugi](world-traditions.md#kintsugi), [Shibori](world-traditions.md#shibori), [Sashiko and Boro](world-traditions.md#sashiko-boro)  
 **Contrasts with:** [Streamline Moderne](modern-movements.md#streamline-moderne), [Space Age](postwar-postmodern.md#space-age), [Glassmorphism](digital-ui.md#glassmorphism)  
 **Blends well with:** [Japandi](lifestyle-aesthetics.md#japandi), [Scandinavian Design](lifestyle-aesthetics.md#scandinavian), [Arts and Crafts](modern-movements.md#arts-and-crafts), [Woodcut and Linocut](techniques-type.md#woodcut-linocut)
 
@@ -1408,6 +2366,65 @@ A movement founded by Yanagi Soetsu and potter friends that championed anonymous
 | [Woodcut and Linocut](techniques-type.md#woodcut-linocut) | subjects and motifs from folk craft, natural dye palette | carved relief method and strong black-and-cream silhouettes | Use relief carving as the production method (like Munakata Shiko) and mingei for motif choice and indigo/persimmon colour; keep gouge marks visible. | 50/50 |
 
 Sources: [Japan Folk Crafts Museum (official site)](https://mingeikan.or.jp/a?lang=en) · [Mingei Undo, glossary (University of Idaho Library)](https://www.lib.uidaho.edu/digital/hjccc/glossary/mingei-undo.html)
+
+<a id="vietnamese-lacquer"></a>
+### Vietnamese lacquer painting
+
+`vietnamese-lacquer` · technique · 1930 – now (Lacquer (son ta) long protected and decorated architecture, objects and temple sculpture in Vietnam. As a pictorial medium it emerges at the Ecole des Beaux-Arts de l'Indochine in Hanoi (founded 1925, directed by Victor Tardieu) in the 1930s, and is practised today.) · also son mai, sơn mài, son ta, Vietnamese lacquer
+
+Painting in many layers of tree-sap lacquer on prepared boards, then sanding back to reveal colour below. Black, cinnabar, yellow and browns glow beside eggshell whites, mother-of-pearl and metal leaf, giving deep, polished, jewel-like surfaces.
+
+**Places:** Hanoi, Vietnam; Thu Dau Mot (woodworking school founded 1901)  
+**People:** Victor Tardieu; Joseph Inguimberty; Nguyen Gia Tri; Pham Hau; Le Pho; Nguyen Van Ty; To Ngoc Van; Nguyen Tu Nghiem  
+**Institutions:** Ecole des Beaux-Arts de l'Indochine (EBAI), Hanoi; Musée Cernuschi, Paris (exhibition on the 20th-century revival)  
+**Works to study:** Nguyen Gia Tri, The Fairies, c. 1936; Pham Hau, Goldfish; Le Pho, Tonkin Landscape, 1932-1934; Nguyen Gia Tri, Abstraction, 1968-1969
+
+**Principles:** Build in layers and paint by subtraction: sanding reveals what lies beneath; Work within lacquer's narrow palette and let depth, not hue count, carry richness; Use eggshell and shell for whites, metal leaf for light; Polish until the surface is mirror-deep and dark areas glow; Hold traditional craft and modern pictorial composition together.
+
+**Signature moves:** a deep black field with one luminous area of cinnabar, gold or silver revealed by sanding; eggshell fragments forming whites with fine crackle lines; multi-panel screen format with a continuous scene across folds.
+
+**How to make it**
+
+1. Start from a black ground; plan the image as layers, deepest colours first.
+2. Restrict colour to black, cinnabar, orpiment yellow, browns, eggshell white and one metal leaf.
+3. Place whites with eggshell mosaic or shell; let the cracks show.
+4. Lay metal leaf under translucent colour where you want inner light.
+5. 'Sand back' digitally by revealing lower layers in soft-edged patches; avoid hard vector shapes.
+6. Finish with a deep, even gloss feel and keep text on plain black or eggshell panels in a face with full Vietnamese diacritic support.
+7. Credit the medium and, for any real artwork, the artist by name.
+
+**It never:** bright pastel or neon colour; plastic-shine gradients pretending to be lacquer; dragons and lanterns as shorthand for Vietnam; evenly tiled fake eggshell; fonts that break Vietnamese diacritics.
+
+**Starting colours:** `#120e0c` ground (black lacquer) · `#ece4d2` ink (eggshell white) · `#a8231c` accent (cinnabar lacquer (areas only, 2.67:1 on black)) · `#c99a2e` secondary (orpiment yellow) · `#6b3b22` secondary (lacquer brown) · `#b9b6ae` metal (silver leaf)  
+**Typefaces:** Be Vietnam Pro for body (free: Be Vietnam Pro), Designed with Vietnamese diacritics in mind; clean body and UI text.; Playfair Display for display (free: Playfair Display), High-contrast serif with Vietnamese support; pairs with the glossy, formal surface.; Noto Serif for secondary (free: Noto Serif), Reliable Vietnamese-capable serif for captions and long text.  
+**Proportions and system:** portrait panels or multi-panel folding screens forming one wide scene; 60-75% of the surface dark ground, with luminous areas as focal points; eggshell fragments a few millimetres across, cracks irregular; at least 6-7 conceptual layers from ground to surface
+
+| Palette | Type | Composition | Texture and material | Motifs | Motion |
+| --- | --- | --- | --- | --- | --- |
+| black lacquer, cinnabar red, orpiment yellow, lacquer browns, eggshell white, silver and gold leaf | Vietnamese with full diacritics in a well-built face, elegant serif display with modest contrast | folding multi-panel screens, figures and landscapes in flat layered planes, large dark fields with luminous focal areas, later abstraction built from layered colour | lacquer on wood wrapped in hemp or cotton, duck-eggshell mosaic with craquelure-like cracks, mother-of-pearl inlay, silver and gold leaf, high polish from fine abrasives | women in gardens, village and Tonkin landscapes, fairies and legends, goldfish and plants, abstract fields of colour | a slow sheen moving across a polished surface; reveals by wiping away a dark layer |
+
+**Axes:** ornament 6 · geometry 4 · temperature 8 · time 3 · hand 9 · volume 6 · density 5  
+**Mood:** luminous, deep, elegant, nocturnal, refined  
+**Best for:** Vietnamese cultural, hospitality and dining brands made with Vietnamese artists; luxury and gift packaging; dark-mode interfaces wanting depth without gradients; exhibition and auction catalogues; book covers  
+**Avoid for:** bright, airy daytime brands; quick-turn digital imitations sold as son mai; tiny text on textured eggshell areas  
+**Prompt terms:** Vietnamese son mai lacquer painting, black and cinnabar lacquer, eggshell inlay craquelure, silver leaf under polished lacquer, layered sanded lacquer surface, mother-of-pearl inlay panel, folding lacquer screen  
+**Clichés to avoid:** glossy red-and-black 'Asian' restaurant panels with gold dragons; conical hats and lotus as default subjects; fake digital eggshell texture tiled evenly; souvenir mass-produced panels presented as fine art  
+**Accessibility:** Eggshell white on black lacquer gives 15.17:1, but cinnabar and brown on black are about 2-2.7:1, so use them only for areas and marks, not text. Avoid text over eggshell mosaic or leaf, which breaks letterforms.  
+**Cultural note:** Son mai is a Vietnamese art with a living community of painters and craft workshops; its modern form was shaped at a French colonial art school (EBAI), so name both the Vietnamese masters and that history. Credit Vietnamese artists by name, commission real lacquer work for anything lasting, and label digital imitations as 'inspired by son mai'. Lacquer also appears on temple sculpture and religious objects; treat such pieces as devotional, not décor.  
+
+**Related:** [Lai Thai](world-traditions.md#lai-thai), [Art Deco](modern-movements.md#art-deco), [Mixed Media](techniques-type.md#mixed-media), [Chinese blue-and-white porcelain](world-traditions.md#chinese-blue-and-white)  
+**Contrasts with:** [Risograph Print](techniques-type.md#risograph), [Flat Design](digital-ui.md#flat-design), [Neo-Brutalism](digital-ui.md#neo-brutalism), [Kawaii](lifestyle-aesthetics.md#kawaii)  
+**Blends well with:** [Art Deco](modern-movements.md#art-deco), [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Mid-Century Modern](postwar-postmodern.md#mid-century-modern)
+
+**Blend treatments**
+
+| With | This style supplies | The other supplies | Treatment | Ratio |
+| --- | --- | --- | --- | --- |
+| [Art Deco](modern-movements.md#art-deco) | deep layered lacquer surface, eggshell and leaf | geometric composition, stepped forms and streamlined type | Deco geometry and type on a son mai-style black field; eggshell and silver fill geometric shapes. Asian lacquer also fed Paris Art Deco (Jean Dunand trained with Seizo Sugawara), so the pairing has a real lineage. | 50/50 |
+| [Editorial Minimal](postwar-postmodern.md#editorial-minimal) | one rich, luminous image or panel | calm grid and quiet type | A lacquer artwork or texture as the single hero image in a strict layout; rest on plain eggshell ground. | 25/75 with editorial-minimal as anchor |
+| [Mid-Century Modern](postwar-postmodern.md#mid-century-modern) | deep black and cinnabar surface and hand-layered depth | organic modern forms and warm wood furniture vocabulary | Use son mai panels as accents on mid-century furniture or layouts; keep shapes simple and organic. | 30/70 with mid-century-modern as anchor |
+
+Sources: [The revival of Vietnamese lacquer in the 20th century (Les Amis du Musée Cernuschi)](https://amis-musee-cernuschi.org/en/le-renouveau-de-la-laque-vietnamienne-au-20emesiecle/) · [Lacquer painting (Wikipedia)](https://en.wikipedia.org/wiki/Lacquer_painting)
 
 <a id="mexican-folk-otomi"></a>
 ### Otomi tenango embroidery
@@ -1453,7 +2470,7 @@ Dense embroidery of animals, birds, plants and people stitched in bright floss o
 **Accessibility:** Saturated multicolour fields are busy; never put text over them.  
 **Cultural note:** Community-owned Otomi heritage repeatedly appropriated by global brands; Hidalgo has moved to protect it. Work with, credit and pay Tenango de Doria artisans.  
 
-**Related:** [Talavera poblana](world-traditions.md#talavera), [Phulkari](indian-roots.md#phulkari), [Kantha Embroidery](indian-roots.md#kantha)  
+**Related:** [Talavera poblana](world-traditions.md#talavera), [Phulkari](indian-roots.md#phulkari), [Kantha Embroidery](indian-roots.md#kantha), [Mexican Muralism](modern-movements.md#mexican-muralism), [Mesoamerican glyphic and codex art](world-traditions.md#mesoamerican-glyphic)  
 **Contrasts with:** [Minimalism](postwar-postmodern.md#minimalism), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Japandi](lifestyle-aesthetics.md#japandi)  
 **Blends well with:** [Flat Illustration](techniques-type.md#flat-illustration), [Bohemian](lifestyle-aesthetics.md#bohemian), [Cottagecore](lifestyle-aesthetics.md#cottagecore), [Pop Art](postwar-postmodern.md#pop-art)
 

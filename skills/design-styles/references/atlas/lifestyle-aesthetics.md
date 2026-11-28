@@ -536,8 +536,8 @@ A Japanese culture of cuteness that took modern form in the 1970s through school
 
 **Influenced by:** [Anime and Manga Style](techniques-type.md#anime-manga), [Anthropomorphic Illustration](lifestyle-aesthetics.md#anthropomorphic)  
 **Influenced:** [Coquette](lifestyle-aesthetics.md#coquette), [Y2K Aesthetic](digital-ui.md#y2k)  
-**Related:** [Anime and Manga Style](techniques-type.md#anime-manga), [Flat Illustration](techniques-type.md#flat-illustration), [Claymorphism](digital-ui.md#claymorphism), [Barbiecore](lifestyle-aesthetics.md#barbiecore)  
-**Contrasts with:** [Goth (Gothic Subculture)](lifestyle-aesthetics.md#gothic-subculture), [Dark Academia](lifestyle-aesthetics.md#dark-academia), [Brutalism (architecture)](postwar-postmodern.md#brutalism-architecture)  
+**Related:** [Anime and Manga Style](techniques-type.md#anime-manga), [Flat Illustration](techniques-type.md#flat-illustration), [Claymorphism](digital-ui.md#claymorphism), [Barbiecore](lifestyle-aesthetics.md#barbiecore), [Superflat](postwar-postmodern.md#superflat)  
+**Contrasts with:** [Goth (Gothic Subculture)](lifestyle-aesthetics.md#gothic-subculture), [Dark Academia](lifestyle-aesthetics.md#dark-academia), [Brutalism (architecture)](postwar-postmodern.md#brutalism-architecture), [Vietnamese lacquer painting](world-traditions.md#vietnamese-lacquer)  
 **Blends well with:** [Flat Illustration](techniques-type.md#flat-illustration), [Pixel Art](digital-ui.md#pixel-art), [Claymorphism](digital-ui.md#claymorphism), [Scrapbook](lifestyle-aesthetics.md#scrapbook)
 
 **Blend treatments**
@@ -823,7 +823,7 @@ A retro-futurist genre and look, named in 2001, that imagines the 1920s–1940s 
 **It never:** brass gears and Victorian ornament (that is steampunk); pastels and soft rounded forms; digital screens, LEDs and contemporary technology; real Nazi, fascist or wartime insignia; gentle, intimate domestic scenes.
 
 **Starting colours:** `#e6dcc2` ground (poster cream) · `#22262a` ink (gunmetal black) · `#5b5e3a` secondary (olive drab) · `#9a4a24` accent (rust) · `#6e1f1f` accent (oxblood) · `#d9b44a` signal (nicotine yellow)  
-**Typefaces:** Futura for display (free: Jost), 1927 geometric sans of the machine age.; condensed Chicago-style display for display (free: Big Shoulders Display), Tall stacked capitals for poster headlines.; stencil capitals for lettering (free: Allerta Stencil), Military crate and hull marking.  
+**Typefaces:** Futura for display (free: Jost), 1927 geometric sans of the machine age.; condensed Chicago-style display for display (free: Big Shoulders), Tall stacked capitals for poster headlines.; stencil capitals for lettering (free: Allerta Stencil), Military crate and hull marking.  
 **Proportions and system:** low vanishing point, horizon at lower third or below; radiating lines at even angular intervals (10-15 degrees); headlines in condensed caps at 15-25% of poster height; 3-4 flat inks plus paper
 
 | Palette | Type | Composition | Texture and material | Motifs | Motion |
@@ -1302,7 +1302,7 @@ A fan-born offshoot of dark academia that adds the occult: spell books, potions,
 **It never:** bright daylight or white backgrounds; cartoon wizards, sparkles and children's fantasy styling; neon purple fog as the only effect; sans-serif modern UI typography; direct reuse of franchise crests, houses or logos.
 
 **Starting colours:** `#141a2e` ground (midnight navy) · `#ead9b4` ink (candlelit parchment) · `#4a2140` secondary (deep plum) · `#5c1a1b` accent (oxblood) · `#b08d45` metal (tarnished gold) · `#e3a046` signal (candle amber)  
-**Typefaces:** Textura blackletter for display (free: UnifrakturCook), Gothic titling for spell-book covers and headings.; Garamond for body (free: EB Garamond), Classical book voice for text set light on dark.; Trajan-style Roman capitals for display (free: Cinzel), Inscriptional capitals for crests and engraved labels.; quill italic hand for lettering (free: IM Fell DW Pica Italic), Handwritten annotation voice; captions only.  
+**Typefaces:** Textura blackletter for display (free: UnifrakturCook), Gothic titling for spell-book covers and headings.; Garamond for body (free: EB Garamond), Classical book voice for text set light on dark.; Trajan-style Roman capitals for display (free: Cinzel), Inscriptional capitals for crests and engraved labels.; quill italic hand for lettering (free: IM Fell DW Pica), Handwritten annotation voice; captions only.; use its italic  
 **Proportions and system:** bilateral symmetry on a central vertical axis, often inside an arch or circle; 75-85% dark field with one or two warm light pools; gold linework at hairline to 1pt weight against heavy dark masses; circle subdivisions in 12 (zodiac) or 8 (moon phases) for diagrams
 
 | Palette | Type | Composition | Texture and material | Motifs | Motion |
@@ -1618,7 +1618,7 @@ An online aesthetic that imitates inherited wealth through restraint: unbranded 
 
 **Influenced by:** [Georgian](historic.md#georgian), [Regency](historic.md#regency), [Editorial Minimal](postwar-postmodern.md#editorial-minimal)  
 **Related:** [Dark Academia](lifestyle-aesthetics.md#dark-academia), [Coastal Grandmother](lifestyle-aesthetics.md#coastal-grandmother), [Nautical](lifestyle-aesthetics.md#nautical), [Luxury Typography](techniques-type.md#luxury-typography)  
-**Contrasts with:** [Barbiecore](lifestyle-aesthetics.md#barbiecore), [Y2K Aesthetic](digital-ui.md#y2k), [Punk DIY](postwar-postmodern.md#punk-diy), [Bohemian](lifestyle-aesthetics.md#bohemian)  
+**Contrasts with:** [Barbiecore](lifestyle-aesthetics.md#barbiecore), [Y2K Aesthetic](digital-ui.md#y2k), [Punk DIY](postwar-postmodern.md#punk-diy), [Bohemian](lifestyle-aesthetics.md#bohemian), [Superflat](postwar-postmodern.md#superflat), [Sashiko and Boro](world-traditions.md#sashiko-boro), [Mexican Muralism](modern-movements.md#mexican-muralism)  
 **Blends well with:** [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Luxury Typography](techniques-type.md#luxury-typography), [Nautical](lifestyle-aesthetics.md#nautical), [Japandi](lifestyle-aesthetics.md#japandi)
 
 **Blend treatments**

@@ -2,14 +2,14 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/hero-dark.svg">
-  <img src="docs/hero-light.svg" width="100%" alt="Kosha, कोश: a treasury, and a sheath that holds. 16 agent skills in 5 nested layers drawn as rings that touch at the base: make, voice, think, judgement, system.">
+  <img src="docs/hero-light.svg" width="100%" alt="Kosha, कोश: a treasury, and a sheath that holds. 19 agent skills in 5 nested layers drawn as rings that touch at the base: make, voice, think, judgement, system.">
 </picture>
 </p>
 <!-- kosha:hero:end -->
 
 # Kosha: agent skills for running real design projects with AI
 
-Kosha (कोश, *kośa*) is Sanskrit for a treasury, and for a sheath that holds something inside it. This one holds <!-- kosha:count:start -->16 skills in 5 layers<!-- kosha:count:end --> that Claude Code, Codex and other AI agents use while doing project work: design styles, motion design, slides, logo marks, image direction, project storytelling, research, design reasoning, writing, quality gates and the harness that runs it all. Each skill is a folder with a `SKILL.md` the agent reads and follows, written to a senior practitioner's standard and checked before it ships.
+Kosha (कोश, *kośa*) is Sanskrit for a treasury, and for a sheath that holds something inside it. This one holds <!-- kosha:count:start -->19 skills in 5 layers<!-- kosha:count:end --> that Claude Code, Codex and other AI agents use while doing project work: design styles, motion design, slides, logo marks, image direction, project storytelling, research, design reasoning, writing, quality gates and the harness that runs it all. Each skill is a folder with a `SKILL.md` the agent reads and follows, written to a senior practitioner's standard and checked before it ships.
 
 ```sh
 npx kosha-skills add --all
@@ -39,6 +39,7 @@ Skills load only when the work calls for them, so every skill can sit installed 
 - [Install](#install)
 - [The five layers](#the-five-layers)
 - [Featured: design-styles](#featured-design-styles)
+- [Featured: from a brand guide to a design system](#featured-from-a-brand-guide-to-a-design-system)
 - [Featured: motion-design](#featured-motion-design)
 - [How it works](#how-it-works)
 - [Commands](#commands)
@@ -74,7 +75,7 @@ Pick one way per machine. The plugin route keeps its own copy under Claude Code'
 <!-- kosha:terminal:start -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/terminal-dark.svg">
-  <img src="docs/terminal-light.svg" width="100%" alt="The output of npx kosha-skills list: 16 skills grouped under Make, Voice, Think, Judgement, System, each with the first sentence of its description.">
+  <img src="docs/terminal-light.svg" width="100%" alt="The output of npx kosha-skills list: 19 skills grouped under Make, Voice, Think, Judgement, System, each with the first sentence of its description.">
 </picture>
 <!-- kosha:terminal:end -->
 
@@ -85,7 +86,7 @@ The Taittiriya Upanishad describes a person as five sheaths, each one inside the
 <!-- kosha:layers:start -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/layers-dark.svg">
-  <img src="docs/layers-light.svg" width="100%" alt="5 nested panels, one per layer, each listing its skills. Make holds motion-design, presentation-design, geometric-logo-blueprint, cinematic-image-craft, emotional-prompt-craft, creative-standard. Voice holds bespoke, project-storytelling, headline-craft, writing-standard. Think holds design-styles, research-standard, design-standard. Judgement holds slop-guard, coding-standard. System holds harness-atelier.">
+  <img src="docs/layers-light.svg" width="100%" alt="5 nested panels, one per layer, each listing its skills. Make holds motion-design, presentation-design, geometric-logo-blueprint, cinematic-image-craft, emotional-prompt-craft, creative-standard. Voice holds bespoke, project-storytelling, headline-craft, writing-standard. Think holds design-styles, color-palette, type-pairing, research-standard, design-standard. Judgement holds slop-guard, coding-standard. System holds design-system, harness-atelier.">
 </picture>
 <!-- kosha:layers:end -->
 
@@ -116,11 +117,13 @@ Keeps writing in a real person's voice.
 
 #### Think · *manomaya*
 
-Research that holds up, design reasoning before any screen, and an atlas of styles to choose and blend from.
+Research that holds up, design reasoning before any screen, and an atlas of styles, palettes and type pairings to choose from, woven with any brand guide.
 
 | Skill | What it does |
 | --- | --- |
-| [`design-styles`](skills/design-styles/SKILL.md) | Choose, blend and apply visual styles with taste, for any design or creative work, from a sourced knowledge graph of 200+ styles across history, movements, digital UI, lifestyle aesthetics, world craft traditions and Indian roots (Mughal and Rajput miniature, Madhubani, Warli, Gond, Kalamkari, Ajrakh, Indo-Saracenic, Indian modernism and more). |
+| [`design-styles`](skills/design-styles/SKILL.md) | Choose, blend and apply visual styles with taste for any design or creative work, from a sourced knowledge graph of 270+ styles: history, movements, digital UI, lifestyle aesthetics, Indian roots (Madhubani, Warli, Kalamkari, Indo-Saracenic, Indian modernism) and world traditions (kintsugi, Rinpa, shodō, Chinese calligraphy, Iznik, Mexican muralism and more). |
+| [`color-palette`](skills/color-palette/SKILL.md) | Build, check and hand off colour palettes for any interface, brand, illustration, deck or print work, from a design style, a brand guide or a few colours. |
+| [`type-pairing`](skills/type-pairing/SKILL.md) | Choose and justify typefaces for any design work, from a merged library of about 2,250 families (Google Fonts, Fontshare, Fontsource, Adobe Fonts, foundries) with curated classes, scripts, weights, axes and licences. |
 | [`research-standard`](skills/research-standard/SKILL.md) | Enforce a senior-practitioner bar for analytical rigor on any research, analysis, or insight-gathering task. |
 | [`design-standard`](skills/design-standard/SKILL.md) | Enforce a senior-practitioner bar for design judgment on any UX, UI, product design, or design-strategy task. |
 
@@ -135,10 +138,11 @@ Checks AI-made work, and the code behind it, before anyone else sees it.
 
 #### System · *ānandamaya*
 
-Builds the harness the other layers run inside.
+Builds what the other layers run inside: the design system and the harness.
 
 | Skill | What it does |
 | --- | --- |
+| [`design-system`](skills/design-system/SKILL.md) | Plan, build, document, audit and evolve a design system in any tool (Figma, Framer or code), drawing on what the best consumer, enterprise and public-sector systems of the last two decades got right and wrong. |
 | [`harness-atelier`](skills/harness-atelier/SKILL.md) | Build a complete, working AI harness for a designer or design team from scratch. |
 <!-- kosha:skills:end -->
 
@@ -146,7 +150,7 @@ Builds the harness the other layers run inside.
 
 `design-styles` gives an agent the taste to choose a visual style for a purpose, blend styles with control, and make work in them without pastiche.
 
-- **An atlas of 249 styles in eight families:** historic, modern movements, postwar and postmodern, digital and interface, lifestyle and internet aesthetics, world traditions, techniques and type, and 45 Indian traditions (Mughal, Rajput and Pahari miniature, Madhubani, Warli, Gond, Kalamkari, Ajrakh, Pichwai, Indo-Saracenic, Indian modernism in art and architecture, truck art, NID-era identities and more).
+- **An atlas of 272 styles in eight families:** historic, modern movements, postwar and postmodern, digital and interface, lifestyle and internet aesthetics, techniques and type, 42 world traditions (Japan's kintsugi, shibori, kamon, Rinpa, shodō and postwar graphic design; Chinese calligraphy and seal carving; Lai Thai, wayang kulit, Khmer and Vietnamese lacquer; Iznik, tezhip and ebru; Mexican muralism, Mesoamerican glyphs, Brazilian modernism and Ethiopian manuscripts, among others), and 45 Indian traditions (Mughal, Rajput and Pahari miniature, Madhubani, Warli, Gond, Kalamkari, Ajrakh, Pichwai, Indo-Saracenic, Indian modernism in art and architecture, truck art, NID-era identities and more).
 - **Each style as a recipe:** its origin (places, people, institutions, works to study), principles, signature moves, how to make it step by step, what it never does, starting colours with contrast checked, typefaces with free alternatives, proportions, prompt terms, clichés, accessibility risks, a note on respectful use, and at least two authoritative sources.
 - **A knowledge graph:** influences, kinship, contrasts and good blends, each blend with what each style supplies, the treatment and a ratio.
 - **A method:** read the brief, shortlist by purpose, mood and seven position axes, choose an anchor, an accent and a seasoning, translate the blend into type, colour, layout, imagery, motion and copy, then critique it against a taste rubric and a cultural-respect check.
@@ -161,6 +165,38 @@ Builds the harness the other layers run inside.
 npx kosha-skills add design-styles
 node ~/.claude/skills/design-styles/scripts/style-graph.mjs suggest --for "fintech app for first-time investors" --mood trustworthy,clear --axes ornament=2
 node ~/.claude/skills/design-styles/scripts/style-graph.mjs blend swiss-international madhubani
+```
+
+## Featured: from a brand guide to a design system
+
+Four skills work as one chain. Each also works alone.
+
+1. **Read the brand.** `design-styles` reads a brand guide in whatever form it arrives into one `brand.json`:
+   - read directly: design tokens, CSS, Markdown, a spreadsheet export, HTML, SVG, a Figma variables export;
+   - read by the agent: PDF brand books, slides, images, Google Docs, live websites and Figma files.
+2. **Weave it with a style.** `brand-weave` ranks the styles the brand already sits near. For the one you choose, it keeps the brand's colours, fonts and rules exactly, and lets the style decide structure, layout, texture, motion and how colour and type are spent.
+3. **Colour.** `color-palette` turns the brand or style into a full role palette in light and dark:
+   - ground, ink, muted, lines, an accent for text, for UI and for buttons, and four signal colours;
+   - every pair checked against WCAG 2.2 (with APCA as guidance) and simulated for three kinds of colour blindness;
+   - CSS and design-token output.
+4. **Type.** `type-pairing` pairs faces from 2,258 families:
+   - free sources: Google Fonts, Fontshare, Fontsource;
+   - paid: Adobe Fonts and commercial foundries, each paid face with its closest free relatives;
+   - scripts: Latin, Devanagari and other Indic scripts, CJK, Arabic and Thai;
+   - it never replaces a brand's own font, only finds its partners.
+5. **The system.** `design-system` makes the plan, the tokens and the documentation:
+   - **context:** picks one of ten product contexts, from fintech to government services to editorial;
+   - **parameters:** sets density, radius, type scale, elevation and motion from the style's own character, and says why;
+   - **tokens:** writes three-tier tokens as DTCG, CSS, Tailwind or Figma variables;
+   - **components:** specs 74 components to the WAI-ARIA patterns;
+   - **builds and docs:** has build steps for Figma, Framer and React, plus governance and an AI workflow with the checkpoints a person keeps;
+   - **lessons:** learns from 36 design systems, including what they get wrong.
+
+```sh
+npx kosha-skills add design-styles color-palette type-pairing design-system
+node ~/.claude/skills/design-styles/scripts/brand-read.mjs tokens.json brand.css guide.md > brand.json
+node ~/.claude/skills/design-styles/scripts/brand-weave.mjs weave brand.json japandi
+node ~/.claude/skills/design-system/scripts/ds.mjs tokens --brand brand.json --style japandi --context health --format css
 ```
 
 ## Featured: motion-design
@@ -307,10 +343,13 @@ Each skill keeps its own repo, and that is where its work happens. Kosha copies 
 | `headline-craft` | kept in kosha | - | MIT |
 | `writing-standard` | kept in kosha | - | MIT |
 | `design-styles` | kept in kosha | - | MIT |
+| `color-palette` | kept in kosha | - | MIT |
+| `type-pairing` | kept in kosha | - | MIT |
 | `research-standard` | kept in kosha | - | MIT |
 | `design-standard` | kept in kosha | - | MIT |
 | `slop-guard` | [blisse-code/slop-guard](https://github.com/blisse-code/slop-guard) | `6c7fd42` | Apache-2.0 |
 | `coding-standard` | kept in kosha | - | MIT |
+| `design-system` | kept in kosha | - | MIT |
 | `harness-atelier` | [blisse-code/harness-atelier](https://github.com/blisse-code/harness-atelier) | `910a5fa` | MIT |
 <!-- kosha:provenance:end -->
 

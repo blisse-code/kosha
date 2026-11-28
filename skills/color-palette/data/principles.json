@@ -1,0 +1,848 @@
+{
+  "principles": [
+    {
+      "id": "albers-colour-is-relative",
+      "voice": "Josef Albers",
+      "principle": "A colour has no fixed appearance; its neighbours, ground and quantity change how it reads, so judge colours only in the company they will keep.",
+      "applies_to": "colour",
+      "decision": "Never approve a swatch in isolation. Preview every palette colour on its real backgrounds and beside its real neighbours before locking it.",
+      "sources": [
+        "https://yalebooks.yale.edu/book/9780300179354/interaction-of-color/",
+        "https://www.getty.edu/research/exhibitions_events/exhibitions/bauhaus/new_artist/form_color/color/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "albers-perception-over-system",
+      "voice": "Josef Albers",
+      "principle": "Train the eye by experiment rather than by colour-wheel rules; a harmony formula is a starting hypothesis that perception must confirm.",
+      "applies_to": "colour",
+      "decision": "Treat complementary or triadic generators as drafts. Render the result in context and adjust by eye; record the adjustment rather than defending the formula.",
+      "sources": [
+        "https://yalebooks.yale.edu/book/9780300179354/interaction-of-color/",
+        "https://www.getty.edu/research/exhibitions_events/exhibitions/bauhaus/new_artist/form_color/color/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "albers-constraint-breeds-range",
+      "voice": "Josef Albers",
+      "principle": "Working with a deliberately small set of colours produces more varied, considered results than an open palette.",
+      "applies_to": "colour",
+      "decision": "Start a palette with very few hues (for example, one accent plus neutrals) and add a hue only when a named role needs it.",
+      "sources": [
+        "https://www.getty.edu/research/exhibitions_events/exhibitions/bauhaus/new_artist/form_color/color/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "itten-name-the-contrast",
+      "voice": "Johannes Itten",
+      "principle": "Colour relationships fall into a small set of contrast types (hue, light-dark, warm-cool, complementary, saturation, extension and one more); pick which contrast does the work.",
+      "applies_to": "colour",
+      "decision": "State which contrast carries hierarchy in the palette (usually light-dark for UI) and which carries mood (warm-cool, saturation). Do not let hue alone carry meaning.",
+      "sources": [
+        "https://www.getty.edu/research/exhibitions_events/exhibitions/bauhaus/new_artist/form_color/color/",
+        "https://en.wikipedia.org/wiki/Johannes_Itten"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "itten-contrast-of-extension",
+      "voice": "Johannes Itten",
+      "principle": "Colours balance by area as well as by hue: a strong colour needs less surface than a weak one to hold its own.",
+      "applies_to": "colour",
+      "decision": "Assign area budgets: saturated accents get small areas (buttons, highlights); neutrals and muted tones take the large surfaces.",
+      "sources": [
+        "https://www.getty.edu/research/exhibitions_events/exhibitions/bauhaus/new_artist/form_color/color/",
+        "https://en.wikipedia.org/wiki/Johannes_Itten"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "refactoringui-define-shades-up-front",
+      "voice": "Refactoring UI (Adam Wathan, Steve Schoger)",
+      "principle": "Define a fixed set of shades per colour in advance (about nine, plus 8 to 10 greys) instead of generating lighter or darker variants on the fly.",
+      "applies_to": "colour",
+      "decision": "Output a named scale (100 to 900 or similar) for each hue and forbid ad-hoc lighten()/darken() in code.",
+      "sources": [
+        "https://www.refactoringui.com/previews/building-your-color-palette"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "refactoringui-edges-then-gaps",
+      "voice": "Refactoring UI (Adam Wathan, Steve Schoger)",
+      "principle": "Pick the base shade first (one that works as a button fill), then the darkest and lightest in real components, then fill the middle gaps.",
+      "applies_to": "colour",
+      "decision": "Build scales from three anchors tested in a real component (button, alert, text) and interpolate only after the anchors pass by eye.",
+      "sources": [
+        "https://www.refactoringui.com/previews/building-your-color-palette"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "radix-steps-have-jobs",
+      "voice": "Radix Colors (WorkOS)",
+      "principle": "Each step of a 12-step scale has a job: 1-2 backgrounds, 3-5 component fills by state, 6-8 borders, 9-10 solid fills, 11-12 text.",
+      "applies_to": "colour",
+      "decision": "Map tokens to scale steps by role, not by taste: hover is the next step up, borders come from the border band, text only from the top two steps.",
+      "sources": [
+        "https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "radix-contrast-guaranteed-by-step",
+      "voice": "Radix Colors (WorkOS)",
+      "principle": "Steps 11 and 12 are tuned to reach set APCA contrast on step 2 of the same scale; some bright hues need dark rather than white text on step 9.",
+      "applies_to": "colour",
+      "decision": "When a hue is yellow, lime, amber, mint or sky, put dark text on its solid fill; check foreground choice per hue, not once per palette.",
+      "sources": [
+        "https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "m3-roles-not-values",
+      "voice": "Material Design 3 (Google)",
+      "principle": "Derive key colours from one source colour into tonal palettes, then expose paired roles (primary and on-primary, container and on-container) rather than raw values.",
+      "applies_to": "colour",
+      "decision": "Ship every fill token with its matching 'on' token so foreground and background change together across light, dark and user-derived themes.",
+      "sources": [
+        "https://developer.android.com/develop/ui/views/theming/dynamic-colors",
+        "https://github.com/material-foundation/material-color-utilities/blob/main/concepts/color_spaces.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "m3-harmonize-brand-colours",
+      "voice": "Material Design 3 (Google)",
+      "principle": "Brand or semantic colours that must survive a dynamic theme can be kept, but shifted in hue toward the theme so they sit with it.",
+      "applies_to": "colour",
+      "decision": "Mark which colours are fixed (brand, status) and which follow the theme; harmonise fixed ones slightly rather than letting them clash.",
+      "sources": [
+        "https://developer.android.com/develop/ui/views/theming/dynamic-colors"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "m3-hct-keep-tone-reduce-chroma",
+      "voice": "Material Design 3 (Google)",
+      "principle": "HCT separates hue, chroma and tone; tone tracks perceived lightness (L*), and out-of-gamut colours keep their tone while chroma is reduced.",
+      "applies_to": "colour",
+      "decision": "Hold tone fixed when a colour must be clipped to sRGB; give up saturation, never lightness, because lightness carries contrast.",
+      "sources": [
+        "https://github.com/material-foundation/material-color-utilities/blob/main/concepts/color_spaces.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "leonardo-contrast-first",
+      "voice": "Adobe Leonardo (Nate Baldwin)",
+      "principle": "Generate colours from a target contrast ratio against the background, so accessibility is an input to the palette rather than an audit after it.",
+      "applies_to": "colour",
+      "decision": "Specify each swatch by its intended contrast against a named background (for example 3:1, 4.5:1, 7:1) and derive the colour from that.",
+      "sources": [
+        "https://raw.githubusercontent.com/adobe/leonardo/main/README.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "leonardo-adaptive-themes",
+      "voice": "Adobe Leonardo (Nate Baldwin)",
+      "principle": "Because colours are defined by contrast relationships, a palette can be regenerated for new brightness or contrast settings and keep its intent.",
+      "applies_to": "colour",
+      "decision": "Store contrast targets, not hex values, as the source of truth so dark mode and high-contrast modes are regenerated rather than hand-patched.",
+      "sources": [
+        "https://raw.githubusercontent.com/adobe/leonardo/main/README.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "stripe-uniform-lightness-curve",
+      "voice": "Stripe (Daryl Koopersmith, Wilson Miner)",
+      "principle": "Put every hue on the same perceptual lightness curve, so equal scale levels mean equal contrast whatever the hue.",
+      "applies_to": "colour",
+      "decision": "Build scales in a perceptual space (CIELAB or OKLCH) with shared lightness per step; accept that some hues, like dark yellow, cannot exist at some steps.",
+      "sources": [
+        "https://stripe.com/blog/accessible-color-systems"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "stripe-level-distance-rule",
+      "voice": "Stripe (Daryl Koopersmith, Wilson Miner)",
+      "principle": "With aligned lightness, a fixed step distance guarantees contrast: in Stripe's scale five levels apart met small-text contrast, four met icons and large text.",
+      "applies_to": "colour",
+      "decision": "Publish a step-distance rule for your own scale (verified by calculation) so designers pick legal pairs without a checker.",
+      "sources": [
+        "https://stripe.com/blog/accessible-color-systems"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "carbon-role-tokens-and-layers",
+      "voice": "IBM Carbon",
+      "principle": "Name colour tokens by role (text-secondary, border-subtle, support-error), keep names across themes, and step layers one grade per elevation.",
+      "applies_to": "colour",
+      "decision": "Never reference palette grades directly in components; reference role tokens and let each theme resolve them.",
+      "sources": [
+        "https://carbondesignsystem.com/elements/color/overview/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "carbon-state-steps",
+      "voice": "IBM Carbon",
+      "principle": "Interaction states move by defined grade steps (hover half a step, selected one, active two) so states stay consistent across hues.",
+      "applies_to": "colour",
+      "decision": "Derive hover, selected and active colours by a fixed step offset on the scale rather than picking each by eye.",
+      "sources": [
+        "https://carbondesignsystem.com/elements/color/overview/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "oklch-perceptual-lightness",
+      "voice": "Evil Martians (Andrey Sitnik) and Lea Verou",
+      "principle": "HSL lightness lies across hues; OKLCH and LCH lightness match perception, so equal L gives similar contrast and palettes can be generated by formula.",
+      "applies_to": "colour",
+      "decision": "Author palettes in OKLCH: fix L per step, vary hue and chroma, and derive hover states with relative colour syntax.",
+      "sources": [
+        "https://evilmartians.com/chronicles/oklch-in-css-why-quit-rgb-hsl",
+        "https://lea.verou.me/blog/2020/04/lch-colors-in-css-what-why-and-how/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "oklch-wide-gamut-with-fallback",
+      "voice": "Evil Martians (Andrey Sitnik) and Lea Verou",
+      "principle": "OKLCH can express P3 colours that hex and HSL cannot, but out-of-gamut values get clipped, so supply an sRGB base and gamut-map deliberately.",
+      "applies_to": "colour",
+      "decision": "Give each vivid colour an sRGB value plus an optional P3 value under a color-gamut media query; check the clipped sRGB result separately.",
+      "sources": [
+        "https://evilmartians.com/chronicles/oklch-in-css-why-quit-rgb-hsl",
+        "https://lea.verou.me/blog/2020/04/lch-colors-in-css-what-why-and-how/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "wcag-text-contrast-floor",
+      "voice": "W3C WCAG 2.2",
+      "principle": "Text needs at least 4.5:1 against its background, large text (18pt, or 14pt bold) 3:1; ratios are not rounded, and logotypes are exempt.",
+      "applies_to": "both",
+      "decision": "Treat 4.5:1 as a hard floor for body and UI text; 4.49:1 fails. Allow lower contrast only for logotypes and genuinely decorative text.",
+      "sources": [
+        "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "wcag-non-text-contrast",
+      "voice": "W3C WCAG 2.2",
+      "principle": "Control boundaries, state indicators, focus rings and meaningful graphics need 3:1 against adjacent colours; disabled controls and logos are exempt.",
+      "applies_to": "colour",
+      "decision": "Check borders of inputs, checkbox states, focus rings and chart marks at 3:1, not just text; pale hairline input borders usually fail.",
+      "sources": [
+        "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "apca-size-weight-dependent",
+      "voice": "APCA (Andrew Somers, Myndex)",
+      "principle": "Readable contrast depends on font size and weight; WCAG 2 math overstates contrast for dark colours, which misleads dark-mode design.",
+      "applies_to": "both",
+      "decision": "For dark themes and thin or small type, also check APCA Lc (about 90 preferred for body, 75 minimum, 60 other text, 45 headlines) alongside WCAG 2.",
+      "sources": [
+        "https://git.apcacontrast.com/documentation/WhyAPCA",
+        "https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "pantone-coty-is-cultural-signal",
+      "voice": "Pantone Color Institute",
+      "principle": "Color of the Year is an editorial reading of the cultural mood, chosen by Pantone's experts from year-round observation, not a usability or brand recommendation.",
+      "applies_to": "colour",
+      "decision": "Use a Color of the Year only for seasonal campaigns, mood boards or limited editions; never as grounds to change a core brand or UI palette.",
+      "sources": [
+        "https://www.designboom.com/design/pantone-interview-laurie-pressman-12-08-2017/",
+        "https://www.mentalfloss.com/posts/leatrice-eiseman-pantone-color-of-year"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "wgsn-coloro-cross-industry-forecast",
+      "voice": "WGSN and Coloro",
+      "principle": "WGSN and Coloro forecast key colours about two years ahead through a cross-industry workshop, and a pick must work across fashion, interiors, beauty and tech.",
+      "applies_to": "colour",
+      "decision": "When a brief asks for 'on-trend' colour, cite the forecast year and source, and test the colour in your medium; forecasts target products, not screens.",
+      "sources": [
+        "https://www.countryandtownhouse.com/interiors/how-to-choose-colour-of-year/",
+        "https://fashionunited.com/news/fashion/wgsn-and-coloro-name-radiant-earth-colour-of-the-year-for-2028/2026031971270"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "vignelli-economy-of-typefaces",
+      "voice": "Massimo Vignelli",
+      "principle": "A handful of well-made classic faces covers almost every job; what you do with type, and the structure around it, matters more than which face.",
+      "applies_to": "type",
+      "decision": "Default to one or two proven families and spend the effort on grid, scale and spacing. Add a face only when a role cannot be served by the existing ones.",
+      "sources": [
+        "https://www.rit.edu/vignellicenter/sites/rit.edu.vignellicenter/files/documents/The%20Vignelli%20Canon.pdf"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "vignelli-two-sizes-double-contrast",
+      "voice": "Massimo Vignelli",
+      "principle": "Keep to about two type sizes per page and make the contrast decisive, roughly double; mark subheads with bold and space, not new sizes.",
+      "applies_to": "type",
+      "decision": "Collapse near-duplicate heading sizes. When a level needs emphasis, change weight or spacing before adding another size step.",
+      "sources": [
+        "https://www.rit.edu/vignellicenter/sites/rit.edu.vignellicenter/files/documents/The%20Vignelli%20Canon.pdf"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "vignelli-size-follows-column",
+      "voice": "Massimo Vignelli",
+      "principle": "Text size and leading are chosen relative to column width: narrow columns get smaller type with tight leading, wide columns larger type.",
+      "applies_to": "type",
+      "decision": "Set body size and line height from the container width, and re-check both at each breakpoint rather than fixing one size everywhere.",
+      "sources": [
+        "https://www.rit.edu/vignellicenter/sites/rit.edu.vignellicenter/files/documents/The%20Vignelli%20Canon.pdf"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "tschichold-doctrine-yields-to-content",
+      "voice": "Jan Tschichold",
+      "principle": "The champion of sans-serif, asymmetric New Typography later returned to classical serif book typography, judging that long-form reading needs different rules.",
+      "applies_to": "type",
+      "decision": "Choose the typographic style by the reading task: a modernist sans system suits interfaces and posters; long reading may call for a serif text face and classical proportions.",
+      "sources": [
+        "https://www.bu.edu/research/magazine/2011/04-3-typography.html",
+        "https://en.wikipedia.org/wiki/Penguin_Composition_Rules"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "tschichold-optical-spacing",
+      "voice": "Jan Tschichold",
+      "principle": "Space letters by how they look, not by equal measured units; at Penguin he asked compositors to equalise letter-spaces by visual value.",
+      "applies_to": "type",
+      "decision": "When tracking caps or display lines, adjust by eye (or use the font's kerning) instead of applying one mechanical letter-spacing value.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Penguin_Composition_Rules"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "brown-anchor-typeface",
+      "voice": "Tim Brown",
+      "principle": "Choose one anchor face first, ideally the body text face, because it carries most content and must survive the widest range of settings.",
+      "applies_to": "type",
+      "decision": "Pick and test the body face before the display face, then choose companions against it.",
+      "sources": [
+        "https://blog.typekit.com/wp-content/uploads/2016/04/combiningtypefaces.pdf",
+        "https://adobe.design/ideas/three-secrets-to-font-pairing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "brown-pairing-rules-are-shortcuts",
+      "voice": "Tim Brown",
+      "principle": "Stock rules (one family, a superfamily, one period, one designer) yield adequate pairs but hide why a pair works; real project goals should eliminate options.",
+      "applies_to": "type",
+      "decision": "Write the pairing rationale against the brief's goals and content, not against a rule of thumb; reject pairs that are fine in general but wrong for this text.",
+      "sources": [
+        "https://blog.typekit.com/wp-content/uploads/2016/04/combiningtypefaces.pdf"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "brown-compatible-proportion",
+      "voice": "Tim Brown",
+      "principle": "Faces combine well when their proportions are compatible (x-height, extender length, width, aperture, stroke contrast), even if their surface shapes differ.",
+      "applies_to": "type",
+      "decision": "Compare candidate pairs on x-height, width and aperture side by side before judging style; reject pairs whose proportions fight.",
+      "sources": [
+        "https://blog.typekit.com/wp-content/uploads/2016/04/combiningtypefaces.pdf"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "brown-judge-texture-by-squinting",
+      "voice": "Tim Brown",
+      "principle": "Judge a combination with real content at several distances: squint for texture, then rhythm, proportion and shape; a heading whose grey matches the body fails.",
+      "applies_to": "type",
+      "decision": "Render a real page and blur or squint it; if headings do not read as a distinctly lighter or darker grey than body, change weight or size.",
+      "sources": [
+        "https://blog.typekit.com/wp-content/uploads/2016/04/combiningtypefaces.pdf"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "brown-modular-scale",
+      "voice": "Tim Brown",
+      "principle": "Derive sizes from a modular scale: a base (body size) multiplied by a ratio, optionally with a second important number; round or improvise where needed.",
+      "applies_to": "type",
+      "decision": "Record the base and ratio of the type scale so others can reproduce it; treat the scale as a tool, not a law.",
+      "sources": [
+        "https://alistapart.com/article/more-meaningful-typography/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "butterick-fewer-fonts",
+      "voice": "Matthew Butterick",
+      "principle": "Mixing is optional; most documents can take a second font, few a third, almost none four. A full family's weights and styles go far.",
+      "applies_to": "type",
+      "decision": "Cap a pairing at two families by default; justify any third with a distinct role.",
+      "sources": [
+        "https://practicaltypography.com/mixing-fonts.html"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "butterick-clear-difference-clear-role",
+      "voice": "Matthew Butterick",
+      "principle": "Fonts mixed must be clearly different, though serif-with-sans is not required; give each a consistent job and switch fonts only at paragraph breaks.",
+      "applies_to": "type",
+      "decision": "Assign each face a role (body, headings, UI chrome) and never switch faces inside a paragraph or run of text.",
+      "sources": [
+        "https://practicaltypography.com/mixing-fonts.html"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "butterick-same-designer-shortcut",
+      "voice": "Matthew Butterick",
+      "principle": "Fonts by the same designer tend to combine well, a dependable shortcut when unsure.",
+      "applies_to": "type",
+      "decision": "When no pair stands out, try companions from the anchor face's designer or foundry first.",
+      "sources": [
+        "https://practicaltypography.com/mixing-fonts.html",
+        "https://blog.typekit.com/wp-content/uploads/2016/04/combiningtypefaces.pdf"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "bringhurst-compose-with-a-scale",
+      "voice": "Robert Bringhurst (via Richard Rutter's web adaptation)",
+      "principle": "Never set type without a scale: a modest set of distinct, related sizes, traditional or devised, rather than arbitrary values.",
+      "applies_to": "type",
+      "decision": "Define the size set before styling; every text style must take a size from it.",
+      "sources": [
+        "https://webtypography.net/3.1.1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "bringhurst-comfortable-measure",
+      "voice": "Robert Bringhurst (via Richard Rutter's web adaptation)",
+      "principle": "A single-column text measure of about 45 to 75 characters is comfortable, about 66 ideal; multi-column text runs narrower, about 40 to 50.",
+      "applies_to": "type",
+      "decision": "Cap body text width in ch or em (for example max-width near 66ch) so the measure survives font-size changes.",
+      "sources": [
+        "https://webtypography.net/2.1.2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "rutter-relative-units-for-reader-control",
+      "voice": "Richard Rutter",
+      "principle": "On the web, set type and measure in relative units so readers can resize text without breaking the designed proportions.",
+      "applies_to": "type",
+      "decision": "Use rem or em for font sizes and ch or em for text widths; avoid px-only type scales.",
+      "sources": [
+        "https://webtypography.net/3.1.1",
+        "https://webtypography.net/2.1.2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "spiekermann-type-fits-the-job",
+      "voice": "Erik Spiekermann",
+      "principle": "The right typeface depends on the job: size, page, readership, production method and amount of text, not loyalty to a favourite or one's own fonts.",
+      "applies_to": "type",
+      "decision": "List the job conditions (sizes, medium, reader, text length) before shortlisting faces, and drop any that fail them however attractive.",
+      "sources": [
+        "https://www.myfonts.com/pages/fontshop-at-home-with-erik-spiekermann"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "frere-jones-design-for-the-size",
+      "voice": "Tobias Frere-Jones",
+      "principle": "Type behaves differently at different sizes; faces built for small sizes need altered proportions and details, so pick a cut drawn for the size used.",
+      "applies_to": "type",
+      "decision": "Use optical-size or text/display cuts where available; do not set small UI or tabular text in a display cut.",
+      "sources": [
+        "https://eyeondesign.aiga.org/tobias-frere-jones-finishes-retina-the-font-hes-been-designing-for-15-years/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "frere-jones-optical-not-mathematical",
+      "voice": "Tobias Frere-Jones",
+      "principle": "Letterforms are corrected for the eye, not for measurement; size, weight, contrast and spacing interact, so there is no exact formula.",
+      "applies_to": "type",
+      "decision": "When two faces share a line, match them by visual size and weight, adjusting point size if needed, rather than trusting equal numeric values.",
+      "sources": [
+        "https://www.printmag.com/featured/do-you-see-what-i-see-the-illusion-of-typeface-mechanics/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "font-matrix-share-skeleton",
+      "voice": "Google Fonts Knowledge (Oliver Schöndorfer, after Indra Kupferschmid)",
+      "principle": "Describe faces by skeleton (dynamic, rational, geometric) and flesh (contrast, serifs); pair faces sharing a skeleton, and avoid look-alikes with different skeletons.",
+      "applies_to": "type",
+      "decision": "Classify each candidate's form model before pairing. Prefer same skeleton, different flesh; reject near-twins built on different skeletons.",
+      "sources": [
+        "https://fonts.google.com/knowledge/choosing_type/pairing_typefaces_based_on_their_construction_using_the_font_matrix",
+        "https://pimpmytype.com/font-matrix"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "giltsoff-one-shared-trait-one-clear-difference",
+      "voice": "Adobe Design (Jake Giltsoff)",
+      "principle": "A companion should share at least one trait with the anchor (weight, x-height or mood) and differ clearly in another (width or classification).",
+      "applies_to": "type",
+      "decision": "Name the shared trait and the contrasting trait in the pairing record; if you cannot name both, the pair is either a clash or a near-duplicate.",
+      "sources": [
+        "https://adobe.design/ideas/three-secrets-to-font-pairing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "bilak-rajpurohit-match-colour-not-shapes",
+      "voice": "Typotheque (Peter Biľak) and Indian Type Foundry (Satya Rajpurohit)",
+      "principle": "A companion script should match the Latin in height and tonal colour, not copy its letter shapes; dense Devanagari may need to be drawn lighter.",
+      "applies_to": "type",
+      "decision": "Pair scripts by even page colour and aligned body height in mixed text; accept differing shapes and judge from a bilingual sample.",
+      "sources": [
+        "https://designobserver.com/peter-bilak-satya-rajpurohit-interview-on-typography/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "bilak-rajpurohit-indic-first",
+      "voice": "Typotheque (Peter Biľak) and Indian Type Foundry (Satya Rajpurohit)",
+      "principle": "Designing the Indic script first, then the Latin, frees the Indic forms from a style set by Latin conventions.",
+      "applies_to": "type",
+      "decision": "For India-first products, choose the Indic face first and fit the Latin to it, or use a family designed multi-script from the start.",
+      "sources": [
+        "https://designobserver.com/peter-bilak-satya-rajpurohit-interview-on-typography/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "itf-shared-dynamic-not-sameness",
+      "voice": "Indian Type Foundry",
+      "principle": "Multi-script families stay cohesive through a shared construction and stroke logic applied to each script's own shapes, not identical forms.",
+      "applies_to": "type",
+      "decision": "Prefer a single multi-script family (shared stroke and module logic) over stitching unrelated per-script fonts together.",
+      "sources": [
+        "https://eyeondesign.aiga.org/akhand-multiscript-11-indian-language-typefaces-drawn-by-11-designers/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "ektype-no-script-dominates",
+      "voice": "Ek Type (Girish Dalvi, Noopur Datye)",
+      "principle": "In multi-script families one script's features often dominate the others; balance similarities and differences so each script stays itself.",
+      "applies_to": "type",
+      "decision": "Check bilingual samples for a script that looks foreign or subordinate; switch to a family drawn for both scripts if one dominates.",
+      "sources": [
+        "https://prathambooks.org/ek-mukta-free-and-open-source-fon/amp/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "heck-neutrality-is-a-choice",
+      "voice": "Bethany Heck (Font Review Journal)",
+      "principle": "A neutral face is a deliberate voice, useful when the type should carry an idea without asserting itself; it is not a safe absence of choice.",
+      "applies_to": "type",
+      "decision": "When choosing a neutral sans, state what job the neutrality does (calm counterpart, label, system text); if nothing, the brief probably wants a face with character.",
+      "sources": [
+        "https://fontreviewjournal.com/untitled-sans/",
+        "https://fontreviewjournal.com/about/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "heck-check-family-range",
+      "voice": "Bethany Heck (Font Review Journal)",
+      "principle": "A family's range of weights and styles limits what it can do; a face with few weights may lack the exact weight a hierarchy needs.",
+      "applies_to": "type",
+      "decision": "Before committing, list the weights and styles the hierarchy requires and confirm the family has each, including the italics and the UI weights.",
+      "sources": [
+        "https://fontreviewjournal.com/untitled-sans/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "heck-try-before-committing",
+      "voice": "Bethany Heck (Font Review Journal)",
+      "principle": "Adopting a typeface means committing to its underlying idea; set it in real work before deciding, since the concept constrains every later choice.",
+      "applies_to": "type",
+      "decision": "Prototype the candidate in a real layout (headline, body, label) before writing it into the pairing record.",
+      "sources": [
+        "https://fontreviewjournal.com/untitled-sans/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "hische-lettering-vs-type",
+      "voice": "Jessica Hische",
+      "principle": "Lettering is a one-off drawing of specific words; type is a reusable system of letters. Each suits different jobs.",
+      "applies_to": "type",
+      "decision": "Use drawn lettering or a modified wordmark for a fixed logo or headline; use a typeface for anything that must set new text.",
+      "sources": [
+        "https://www.smashingmagazine.com/2013/01/understanding-difference-between-type-and-lettering/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "pentagram-typeface-for-evolving-systems",
+      "voice": "Pentagram (Junki Jung; Paula Scher)",
+      "principle": "When an identity must keep generating new names or sub-brands, a custom or modified typeface beats fixed lettering because it lets owners make marks that stay cohesive.",
+      "applies_to": "type",
+      "decision": "For multi-unit brands, specify a typeface and rules for generating marks, not a set of hand-made lockups.",
+      "sources": [
+        "https://type-01.com/mastering-the-in-between-pentagrams-junkis-jungs-approach-to-typography/",
+        "https://www.pentagram.com/work/ozy?setKey=4"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "pentagram-type-palette",
+      "voice": "Pentagram (Junki Jung)",
+      "principle": "A brand's type can work as a palette: an experimental face for key moments, a conventional one for everyday messages, reducing the risk of alienating audiences.",
+      "applies_to": "type",
+      "decision": "If a pairing includes an expressive display face, ration it to defined moments and give everyday text to the conventional face.",
+      "sources": [
+        "https://type-01.com/mastering-the-in-between-pentagrams-junkis-jungs-approach-to-typography/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "pentagram-keep-colour-equity",
+      "voice": "Pentagram (Harry Pearce team, Philharmonia)",
+      "principle": "An established brand colour with heritage is refreshed, not replaced; the Philharmonia's long-held red was warmed rather than swapped.",
+      "applies_to": "colour",
+      "decision": "When a brand already owns a colour, tune its tone and roles before proposing a new hue; a replacement needs an explicit equity argument.",
+      "sources": [
+        "https://www.pentagram.com/work/philharmonia"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "rgd-soft-minimal-sameness",
+      "voice": "RGD (Amelia Nash)",
+      "principle": "The 2025 default of muted pastels, generous white space and rounded grotesks made brands interchangeable; uniform calm erased distinction.",
+      "applies_to": "both",
+      "decision": "If a palette is muted pastel and the type a rounded grotesk, check against category competitors; add one owned, distinctive colour or type decision.",
+      "sources": [
+        "https://rgd.ca/articles/2026-top-5-branding-trends-of-2025-we-should-stop-repeating-in-2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "rgd-sustainability-look-needs-substance",
+      "voice": "RGD (Amelia Nash)",
+      "principle": "Earth tones, recycled textures and organic type became a stock sustainability look, often without the operational change to back it.",
+      "applies_to": "both",
+      "decision": "Do not default to earth tones and organic type for an eco brand; choose them only if the brand can substantiate the signal.",
+      "sources": [
+        "https://rgd.ca/articles/2026-top-5-branding-trends-of-2025-we-should-stop-repeating-in-2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "creativeboom-maya-over-okay",
+      "voice": "Creative Boom (Bentzion Goldman, Mother Design)",
+      "principle": "The risk in identity work now is the merely okay brand; push as far as the audience will accept (Loewy's MAYA) rather than sanding work down.",
+      "applies_to": "both",
+      "decision": "Offer at least one palette or pairing option that is clearly more distinctive than category norms, and say what audience acceptance test it must pass.",
+      "sources": [
+        "https://www.creativeboom.com/insight/how-being-weird-can-save-branding-in-2026/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "eyeondesign-custom-and-variable-type",
+      "voice": "AIGA Eye on Design (Emily Gosling)",
+      "principle": "Brands increasingly commission custom typefaces to stand out on small touchpoints, and variable fonts let one family cover many sizes and contexts.",
+      "applies_to": "type",
+      "decision": "For large identity systems, consider a variable family (one file, many weights and widths) and note when a custom face is worth its cost.",
+      "sources": [
+        "https://eyeondesign.aiga.org/what-these-4-key-type-design-trends-mean-for-the-future-of-fonts/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "colournext-india-specific-forecast",
+      "voice": "Asian Paints ColourNext",
+      "principle": "Running since 2003, ColourNext builds an India-focused colour forecast from media analysis, focus groups, expert interviews and workshops on Indian lifestyles.",
+      "applies_to": "colour",
+      "decision": "For South Asian audiences, prefer a regional forecast like ColourNext over a global one when a brief asks for trend-led colour, and cite its year.",
+      "sources": [
+        "https://www.asianpaints.com/colour-next/about-us.html"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "tensions": [
+    {
+      "id": "wcag2-vs-apca",
+      "between": [
+        "W3C WCAG 2.2",
+        "APCA (Andrew Somers)",
+        "Radix Colors"
+      ],
+      "issue": "WCAG 2 ratios (4.5:1, 3:1) are the legal and audited standard but overstate contrast for dark colours and ignore font weight; APCA Lc is perceptually better but is not a ratified standard.",
+      "how_to_decide": "Pass WCAG 2.2 AA as the hard floor in every theme, because that is what audits and law test. Then use APCA as a second check for dark mode, thin weights and small text, and raise contrast where APCA says the WCAG pass is weak. Never ship a pair that passes APCA but fails WCAG 2."
+    },
+    {
+      "id": "few-typefaces-vs-expressive-pairing",
+      "between": [
+        "Massimo Vignelli",
+        "Matthew Butterick",
+        "Tim Brown",
+        "Pentagram (Junki Jung)",
+        "Creative Boom (Bentzion Goldman)"
+      ],
+      "issue": "Vignelli and Butterick push economy (a handful of classics, rarely more than two fonts); Brown, Pentagram and recent identity critics argue pairings and type palettes give voice that one face cannot, and that safe sameness is now the bigger risk.",
+      "how_to_decide": "Product UI, documents and long reading: default to one or two families. Brand and editorial expression: a third, expressive face is allowed when it has a named role and rationed moments. Write the role of every face in the pairing record; a face without a role is cut."
+    },
+    {
+      "id": "trend-colour-vs-brand-longevity",
+      "between": [
+        "Pantone Color Institute",
+        "WGSN and Coloro",
+        "Asian Paints ColourNext",
+        "Pentagram (Philharmonia)",
+        "RGD (Amelia Nash)"
+      ],
+      "issue": "Forecasters publish a colour per year; identity practice protects owned colour equity for decades, and critics note trend-following makes brands interchangeable.",
+      "how_to_decide": "Core brand and UI palettes are chosen for longevity, contrast and distinctiveness, never because of a Color of the Year. Trend colours may enter as a seasonal or campaign accent with an end date. Cite the forecast and its year if you use one."
+    },
+    {
+      "id": "eye-vs-formula",
+      "between": [
+        "Josef Albers",
+        "Refactoring UI",
+        "Tim Brown",
+        "Stripe",
+        "Adobe Leonardo",
+        "Evil Martians"
+      ],
+      "issue": "Albers, Refactoring UI and Brown insist the eye decides and formulas are starting points; Stripe, Leonardo and OKLCH advocates generate palettes from perceptual maths and contrast targets.",
+      "how_to_decide": "Use the formula for what maths does well (equal lightness steps, guaranteed contrast, theme regeneration). Use the eye for what it does well (hue character, warmth, pairing feel, how colours interact in layout). The formula sets the floor; perception tunes within it without breaking the contrast guarantees."
+    },
+    {
+      "id": "fixed-shades-vs-generated-scales",
+      "between": [
+        "Refactoring UI",
+        "Adobe Leonardo",
+        "Evil Martians (relative colour syntax)"
+      ],
+      "issue": "Refactoring UI says define shades up front and never generate them on the fly; Leonardo and OKLCH relative colour derive colours at build time or run time.",
+      "how_to_decide": "Generation is fine when it happens once, in a controlled tool, and outputs a fixed, named scale stored as tokens. Ad-hoc lighten()/darken() in components is not. Run-time generation is acceptable only for user-adjustable themes, from stored contrast targets."
+    },
+    {
+      "id": "similar-vs-contrasting-pairs",
+      "between": [
+        "Google Fonts Knowledge (font matrix)",
+        "Tim Brown",
+        "Matthew Butterick",
+        "Adobe Design (Jake Giltsoff)"
+      ],
+      "issue": "The font matrix favours a shared skeleton; Butterick says any clearly different fonts can mix and that lower contrast sometimes works better; Giltsoff asks for one shared trait and one clear difference.",
+      "how_to_decide": "Require both: one structural kinship (skeleton, x-height or proportion) and one visible difference (serif, weight, width or texture). Reject near-twins with different skeletons outright, since they read as a mistake."
+    },
+    {
+      "id": "dynamic-colour-vs-fixed-brand",
+      "between": [
+        "Material Design 3",
+        "Brand identity practice (Pentagram)"
+      ],
+      "issue": "Material 3 derives the scheme from a user's wallpaper or source colour; brands want their own colour everywhere.",
+      "how_to_decide": "Classify every colour as brand-fixed, semantic-fixed (error, success) or theme-following. Keep brand and semantic colours fixed and harmonise their hue slightly toward the theme; let surfaces and containers follow the theme."
+    },
+    {
+      "id": "latin-first-vs-script-first",
+      "between": [
+        "Typotheque and Indian Type Foundry",
+        "Ek Type",
+        "Google Fonts Noto"
+      ],
+      "issue": "Most families are Latin-first with other scripts added; Biľak and Rajpurohit say Indic-first gives better Indic forms; Ek Type warns one script tends to dominate.",
+      "how_to_decide": "Choose the family by the product's primary reading script. For India-first or bilingual products, start from a family designed multi-script and judge bilingual samples for even colour and height; do not pair a Latin face with an unrelated Indic face by name or style alone."
+    },
+    {
+      "id": "neutral-vs-distinctive",
+      "between": [
+        "Bethany Heck",
+        "RGD (Amelia Nash)",
+        "Creative Boom (Bentzion Goldman)"
+      ],
+      "issue": "Heck values neutral faces as a deliberate voice; trend critics say neutrality has become invisibility.",
+      "how_to_decide": "Neutral type is right when something else in the system carries the identity (colour, imagery, a distinctive display face). If neutral type sits with a muted pastel palette and nothing else owns the brand, add one distinctive decision."
+    }
+  ],
+  "dropped": [
+    {
+      "item": "Refactoring UI: tint greys toward the brand's temperature (blue for cool, yellow or orange for warm)",
+      "reason": "The section ('Greys don't have to be grey') is in the paid book only. The official preview page does not cover it; the only copies found were an unlicensed flipbook and third-party summaries. Not cited."
+    },
+    {
+      "item": "Material Design 3: a tone difference of 40 or 50 guarantees 3:1 or 4.5:1 contrast",
+      "reason": "m3.material.io pages render empty to the fetcher and the material-color-utilities doc opened does not mention contrast deltas. Unverified, left out."
+    },
+    {
+      "item": "Ellen Lupton (Thinking with Type): mixing typefaces guidance",
+      "reason": "thinkingwithtype.com returns a WAF block (HTTP 405) to automated clients; the book section (p.54, 2nd ed.) was not readable; only secondary summaries found. Voice left out rather than paraphrased from summaries."
+    },
+    {
+      "item": "Robert Bringhurst: Choosing and Combining Type chapter (pairing by historical period and designer)",
+      "reason": "Primary text not reachable; webtypography.net only adapts chapters 2 and 3. Bringhurst is represented only by the scale and measure rules that Rutter quotes."
+    },
+    {
+      "item": "Armin Vit / Brand New on current colour and type trends",
+      "reason": "Brand New reviews are behind a subscription wall; the visible review page was by another writer. No Vit-authored principle could be verified. RGD, Creative Boom and Eye on Design stand in for trend commentary."
+    },
+    {
+      "item": "Erik Spiekermann: typefaces-as-clothes analogy and pairing advice from Stop Stealing Sheep",
+      "reason": "Book text not reachable; only a shoe-matching exercise was reported second-hand. Kept only the interview-sourced fit-for-the-job principle."
+    },
+    {
+      "item": "Tobias Frere-Jones essays on frerejones.com",
+      "reason": "frerejones.com returned HTTP 403 (bot protection). Principles taken from Print and Eye on Design reporting instead, marked medium."
+    },
+    {
+      "item": "Google Fonts Knowledge multi-script / Noto mixing guidance (match weight and width, adjust size per script)",
+      "reason": "fonts.google.com Knowledge and Noto pages render client-side; content seen only in search snippets. Not cited."
+    },
+    {
+      "item": "Traditional Indian colour symbolism (festival, regional and ritual colour meanings)",
+      "reason": "No well-sourced design-practice source found in the time available; left out to avoid stereotyped claims."
+    },
+    {
+      "item": "Pantone primary pages",
+      "reason": "pantone.com returned HTTP 403 to every fetch; principle rests on a Designboom interview with Laurie Pressman and a Mental Floss profile of Leatrice Eiseman (medium)."
+    },
+    {
+      "item": "WGSN primary blog",
+      "reason": "wgsn.com returned HTTP 403; principle rests on Country and Town House (quoting WGSN colour strategist Clare Smith) and FashionUnited (medium)."
+    }
+  ]
+}

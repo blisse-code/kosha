@@ -227,7 +227,7 @@ A stylised leaf of the Mediterranean acanthus plant, first used by the Greeks on
 
 **Influenced by:** [Classical Greek](historic.md#classical-greek)  
 **Influenced:** [Ancient Roman](historic.md#roman), [Byzantine](historic.md#byzantine), [Renaissance](historic.md#renaissance), [Baroque](historic.md#baroque), [Arts and Crafts](modern-movements.md#arts-and-crafts)  
-**Related:** [Classical Greek](historic.md#classical-greek), [Grotesque ornament](historic.md#grotesque-ornament), [Filigree](historic.md#filigree)  
+**Related:** [Classical Greek](historic.md#classical-greek), [Grotesque ornament](historic.md#grotesque-ornament), [Filigree](historic.md#filigree), [Lai Thai](world-traditions.md#lai-thai)  
 **Contrasts with:** [Minimalism](postwar-postmodern.md#minimalism), [Bauhaus](modern-movements.md#bauhaus)  
 **Blends well with:** [Luxury Typography](techniques-type.md#luxury-typography), [Engraving](techniques-type.md#engraving), [Victorian](historic.md#victorian)
 
@@ -346,8 +346,8 @@ Art of the Christian Eastern Roman Empire, centred on Constantinople. It kept Gr
 **Cultural note:** Icons remain sacred objects in Orthodox Christianity; avoid parody or commercial pastiche of saints and Christ.  
 
 **Influenced by:** [Ancient Roman](historic.md#roman), [Classical Greek](historic.md#classical-greek)  
-**Influenced:** [Romanesque](historic.md#romanesque), [Gothic](historic.md#gothic), [Illuminated Manuscript](historic.md#illuminated-manuscript)  
-**Related:** [Romanesque](historic.md#romanesque), [Islamic geometric pattern](world-traditions.md#islamic-geometric)  
+**Influenced:** [Romanesque](historic.md#romanesque), [Gothic](historic.md#gothic), [Illuminated Manuscript](historic.md#illuminated-manuscript), [Ethiopian manuscript and church painting](world-traditions.md#ethiopian-manuscript-art)  
+**Related:** [Romanesque](historic.md#romanesque), [Islamic geometric pattern](world-traditions.md#islamic-geometric), [Ethiopian manuscript and church painting](world-traditions.md#ethiopian-manuscript-art)  
 **Contrasts with:** [Minimalism](postwar-postmodern.md#minimalism), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international)  
 **Blends well with:** [Filigree](historic.md#filigree), [Illuminated Manuscript](historic.md#illuminated-manuscript), [Art Deco](modern-movements.md#art-deco)
 
@@ -408,7 +408,7 @@ Handwritten books decorated with gold and colour, made in monasteries and later 
 
 **Influenced by:** [Byzantine](historic.md#byzantine), [Romanesque](historic.md#romanesque)  
 **Influenced:** [Gothic Revival](historic.md#gothic-revival), [Arts and Crafts](modern-movements.md#arts-and-crafts)  
-**Related:** [Gothic](historic.md#gothic), [Romanesque](historic.md#romanesque), [Persian miniature](world-traditions.md#persian-miniature)  
+**Related:** [Gothic](historic.md#gothic), [Romanesque](historic.md#romanesque), [Persian miniature](world-traditions.md#persian-miniature), [Lai Thai](world-traditions.md#lai-thai), [Tezhip (Ottoman illumination)](world-traditions.md#tezhip), [Mesoamerican glyphic and codex art](world-traditions.md#mesoamerican-glyphic), [Ethiopian manuscript and church painting](world-traditions.md#ethiopian-manuscript-art)  
 **Contrasts with:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Flat Design](digital-ui.md#flat-design)  
 **Blends well with:** [Gothic](historic.md#gothic), [Letterpress](techniques-type.md#letterpress), [Filigree](historic.md#filigree)
 
@@ -572,7 +572,7 @@ Humanist revival of Greco-Roman learning and form in 15th-century Italy. Artists
 **It never:** flat gold grounds and hieratic scale; extreme chiaroscuro and theatrical diagonals (Baroque moves); elongated, twisted figures (Mannerist moves); blackletter; asymmetric, decentred compositions.
 
 **Starting colours:** `#efe4cc` ground (fresco intonaco / laid paper) · `#2b211a` ink (iron-gall ink brown-black) · `#24479a` accent (ultramarine (lapis)) · `#c0392b` secondary (vermilion) · `#8a6a45` signal (raw umber earth) · `#c29a3d` metal (gold leaf)  
-**Typefaces:** Adobe Jenson for body (free: EB Garamond), based on Nicolas Jenson's Venetian roman of 1470, the first great humanist type.; Bembo for body (free: Cardo), Monotype's 1929 revival of Aldus Manutius's 1495 roman.; Centaur for display (free: Cormorant Garamond), Bruce Rogers' Jenson-based roman for elegant titling.; Humanist minuscule and chancery italic for lettering (free: Cormorant Garamond Italic), the scribal hands behind roman and italic type.  
+**Typefaces:** Adobe Jenson for body (free: EB Garamond), based on Nicolas Jenson's Venetian roman of 1470, the first great humanist type.; Bembo for body (free: Cardo), Monotype's 1929 revival of Aldus Manutius's 1495 roman.; Centaur for display (free: Cormorant Garamond), Bruce Rogers' Jenson-based roman for elegant titling.; Humanist minuscule and chancery italic for lettering (free: Cormorant Garamond), the scribal hands behind roman and italic type.; use its italic  
 **Proportions and system:** Alberti's harmonic ratios drawn from music: 1:1, 2:3, 3:4, 1:2; Villard / Van de Graaf page canon: 2:3 page, text block positioned by diagonals, margins in ratio 2:3:4:6; one-point perspective grid from a single central vanishing point; Vitruvian figure: height equals arm span; head about one-eighth of height
 
 | Palette | Type | Composition | Texture and material | Motifs | Motion |
@@ -589,7 +589,7 @@ Humanist revival of Greco-Roman learning and form in 15th-century Italy. Artists
 **Cultural note:** Many works are Christian devotional images; avoid trivialising sacred scenes.  
 
 **Influenced by:** [Classical Greek](historic.md#classical-greek), [Ancient Roman](historic.md#roman), [Gothic](historic.md#gothic)  
-**Influenced:** [Mannerism](historic.md#mannerism), [Baroque](historic.md#baroque), [Palladianism](historic.md#palladianism), [Neoclassicism](historic.md#neoclassical), [Grotesque ornament](historic.md#grotesque-ornament)  
+**Influenced:** [Mannerism](historic.md#mannerism), [Baroque](historic.md#baroque), [Palladianism](historic.md#palladianism), [Neoclassicism](historic.md#neoclassical), [Grotesque ornament](historic.md#grotesque-ornament), [Mexican Muralism](modern-movements.md#mexican-muralism)  
 **Related:** [Mannerism](historic.md#mannerism), [Palladianism](historic.md#palladianism)  
 **Contrasts with:** [Gothic](historic.md#gothic), [Memphis](postwar-postmodern.md#memphis)  
 **Blends well with:** [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Letterpress](techniques-type.md#letterpress), [Engraving](techniques-type.md#engraving)
@@ -693,7 +693,7 @@ Sixteenth-century style that followed the High Renaissance, trading its balance 
 **It never:** calm pyramidal balance and clear central focus; warm, naturalistic palettes; rough or expressive brushwork; single-point rational perspective as the main structure; everyday, casual subjects.
 
 **Starting colours:** `#ece6dc` ground (cold porcelain flesh / pale ground) · `#22252b` ink (steel black) · `#e07a9b` accent (acid rose pink) · `#9dc39a` secondary (pistachio green) · `#3f6fb5` signal (shot-silk blue) · `#e3893b` metal (shot-silk orange)  
-**Typefaces:** Chancery italic (cancellaresca), as written by Arrighi for lettering (free: Cormorant Garamond Italic), Ludovico degli Arrighi's 1522 writing manual fixed the elegant italic of this period.; Poliphilus / Blado italic for body (free: Cormorant Garamond), Monotype's Blado italic revives a 1520s Roman italic contemporary with Mannerism.; Garamond for display (free: EB Garamond), Claude Garamond's 1530s romans are the type of this exact moment.  
+**Typefaces:** Chancery italic (cancellaresca), as written by Arrighi for lettering (free: Cormorant Garamond), Ludovico degli Arrighi's 1522 writing manual fixed the elegant italic of this period.; use its italic; Poliphilus / Blado italic for body (free: Cormorant Garamond), Monotype's Blado italic revives a 1520s Roman italic contemporary with Mannerism.; Garamond for display (free: EB Garamond), Claude Garamond's 1530s romans are the type of this exact moment.  
 **Proportions and system:** figures about nine to ten heads tall, against the Renaissance eight; figura serpentinata: body turns through roughly 180 degrees from feet to head; tall formats, often 1:2 or narrower; off-centre mass: main weight in an outer third, centre left open
 
 | Palette | Type | Composition | Texture and material | Motifs | Motion |
@@ -891,7 +891,7 @@ A European fantasy of 'the East', not Chinese art itself. Makers mixed Chinese, 
 
 **Influenced by:** [Rococo](historic.md#rococo), [Baroque](historic.md#baroque)  
 **Influenced:** [Japonisme](historic.md#japonisme), [Aesthetic Movement](historic.md#aesthetic-movement)  
-**Related:** [Rococo](historic.md#rococo), [Japonisme](historic.md#japonisme)  
+**Related:** [Rococo](historic.md#rococo), [Japonisme](historic.md#japonisme), [Wagara (traditional Japanese patterns)](world-traditions.md#wagara), [Chinese window lattice](world-traditions.md#chinese-paper-architecture-lattice)  
 **Contrasts with:** [Minimalism](postwar-postmodern.md#minimalism), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international)  
 **Blends well with:** [Rococo](historic.md#rococo), [Shabby Chic](lifestyle-aesthetics.md#shabby-chic)
 
@@ -1072,7 +1072,7 @@ Lighter, private successor to Baroque grandeur that began in early 18th-century 
 **Influenced by:** [Baroque](historic.md#baroque)  
 **Influenced:** [Chinoiserie](historic.md#chinoiserie), [Coquette](lifestyle-aesthetics.md#coquette), [Neoclassicism](historic.md#neoclassical)  
 **Related:** [Chinoiserie](historic.md#chinoiserie), [Baroque](historic.md#baroque)  
-**Contrasts with:** [Neoclassicism](historic.md#neoclassical), [Brutalism (architecture)](postwar-postmodern.md#brutalism-architecture), [Minimalism](postwar-postmodern.md#minimalism)  
+**Contrasts with:** [Neoclassicism](historic.md#neoclassical), [Brutalism (architecture)](postwar-postmodern.md#brutalism-architecture), [Minimalism](postwar-postmodern.md#minimalism), [Kamon (Japanese family crests)](world-traditions.md#kamon), [Mexican Muralism](modern-movements.md#mexican-muralism), [Mesoamerican glyphic and codex art](world-traditions.md#mesoamerican-glyphic), [Brazilian Tropical Modernism](modern-movements.md#brazilian-tropical-modernism)  
 **Blends well with:** [Coquette](lifestyle-aesthetics.md#coquette), [Chinoiserie](historic.md#chinoiserie), [Shabby Chic](lifestyle-aesthetics.md#shabby-chic)
 
 **Blend treatments**
@@ -1133,7 +1133,7 @@ Revival of medieval Gothic, first as a picturesque fancy (Walpole's Strawberry H
 **Influenced by:** [Gothic](historic.md#gothic), [Victorian](historic.md#victorian)  
 **Influenced:** [Arts and Crafts](modern-movements.md#arts-and-crafts), [Dark Academia](lifestyle-aesthetics.md#dark-academia), [Goth (Gothic Subculture)](lifestyle-aesthetics.md#gothic-subculture), [Indo-Saracenic Architecture](indian-roots.md#indo-saracenic)  
 **Related:** [Gothic](historic.md#gothic), [Victorian](historic.md#victorian)  
-**Contrasts with:** [Neoclassicism](historic.md#neoclassical), [Bauhaus](modern-movements.md#bauhaus)  
+**Contrasts with:** [Neoclassicism](historic.md#neoclassical), [Bauhaus](modern-movements.md#bauhaus), [Brazilian Tropical Modernism](modern-movements.md#brazilian-tropical-modernism)  
 **Blends well with:** [Dark Academia](lifestyle-aesthetics.md#dark-academia), [Illuminated Manuscript](historic.md#illuminated-manuscript), [Victorian](historic.md#victorian)
 
 **Blend treatments**
@@ -1555,7 +1555,7 @@ Industrial Britain's eclectic taste: machine production put pattern on everythin
 **Influenced by:** [Regency](historic.md#regency), [Gothic Revival](historic.md#gothic-revival), [Rococo](historic.md#rococo)  
 **Influenced:** [Arts and Crafts](modern-movements.md#arts-and-crafts), [Aesthetic Movement](historic.md#aesthetic-movement), [Art Nouveau](modern-movements.md#art-nouveau), [Steampunk](lifestyle-aesthetics.md#steampunk)  
 **Related:** [Gothic Revival](historic.md#gothic-revival), [Aesthetic Movement](historic.md#aesthetic-movement)  
-**Contrasts with:** [Minimalism](postwar-postmodern.md#minimalism), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Flat Design](digital-ui.md#flat-design)  
+**Contrasts with:** [Minimalism](postwar-postmodern.md#minimalism), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Flat Design](digital-ui.md#flat-design), [Japanese postwar graphic design](modern-movements.md#japanese-postwar-graphic-design), [Brazilian Tropical Modernism](modern-movements.md#brazilian-tropical-modernism)  
 **Blends well with:** [Steampunk](lifestyle-aesthetics.md#steampunk), [Letterpress](techniques-type.md#letterpress), [Engraving](techniques-type.md#engraving)
 
 **Blend treatments**
@@ -1613,7 +1613,7 @@ European and American response to Japanese art, especially ukiyo-e prints, after
 **Accessibility:** Low risk; ensure flat-colour text pairs meet contrast.  
 **Cultural note:** A Western borrowing from Japanese art; credit Japanese sources and avoid exoticising stereotypes.  
 
-**Influenced by:** [Ukiyo-e](world-traditions.md#ukiyo-e), [Chinoiserie](historic.md#chinoiserie)  
+**Influenced by:** [Ukiyo-e](world-traditions.md#ukiyo-e), [Chinoiserie](historic.md#chinoiserie), [Kamon (Japanese family crests)](world-traditions.md#kamon)  
 **Influenced:** [Impressionism](modern-movements.md#impressionism), [Art Nouveau](modern-movements.md#art-nouveau), [Aesthetic Movement](historic.md#aesthetic-movement)  
 **Related:** [Ukiyo-e](world-traditions.md#ukiyo-e), [Aesthetic Movement](historic.md#aesthetic-movement)  
 **Contrasts with:** [Baroque](historic.md#baroque), [Victorian](historic.md#victorian)  

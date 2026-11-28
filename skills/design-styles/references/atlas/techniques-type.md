@@ -1,6 +1,6 @@
 # Techniques, media and type
 
-32 styles, oldest first. Generated from `data/styles.json`; edit the data, not this page. [Back to the index](index.md).
+34 styles, oldest first. Generated from `data/styles.json`; edit the data, not this page. [Back to the index](index.md).
 
 <a id="line-art"></a>
 ### Line Art
@@ -46,7 +46,7 @@ Images built from lines alone, with little or no tonal shading: shape, depth and
 
 **Influenced by:** [Ukiyo-e](world-traditions.md#ukiyo-e), [Engraving](techniques-type.md#engraving)  
 **Influenced:** [Flat Illustration](techniques-type.md#flat-illustration), [Comic Book Style](techniques-type.md#comic-book)  
-**Related:** [Engraving](techniques-type.md#engraving), [Conceptual Sketch](techniques-type.md#conceptual-sketch), [Flat Illustration](techniques-type.md#flat-illustration)  
+**Related:** [Engraving](techniques-type.md#engraving), [Conceptual Sketch](techniques-type.md#conceptual-sketch), [Flat Illustration](techniques-type.md#flat-illustration), [Wayang kulit](world-traditions.md#wayang-kulit)  
 **Contrasts with:** [Watercolour](techniques-type.md#watercolor), [Grunge Typography](postwar-postmodern.md#grunge-typography), [Art Nouveau](modern-movements.md#art-nouveau)  
 **Blends well with:** [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Duotone](techniques-type.md#duotone), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Japandi](lifestyle-aesthetics.md#japandi)
 
@@ -120,6 +120,66 @@ Using pictures of things whose names sound like words or syllables, so an image 
 
 Sources: [Rebus (writing principle) - Britannica](https://britannica.com/topic/rebus-writing-principle) · [Eye-Bee-M poster, Paul Rand, 1981 - Cooper Hewitt, Smithsonian Design Museum](https://collection.cooperhewitt.org/objects/18695343) · [IBM Rebus - IBM Design Language](https://ibm.com/design/language/ibm-logos/rebus)
 
+<a id="chinese-calligraphy"></a>
+### Chinese calligraphy
+
+`chinese-calligraphy` · technique · 300 – now (Writing itself reaches back to late Shang oracle-bone script (c. 14th-11th c. BCE); calligraphy as a self-aware fine art is usually dated to the Eastern Jin and Wang Xizhi (303-361). Still practised; UNESCO Representative List 2009.) · also shufa, 書法, brush calligraphy
+
+The art of writing Chinese characters with a pointed hair brush and ground ink, valued for the life in each stroke rather than the message. Five script families, from seal to cursive, give it a range from carved formality to near-abstract speed.
+
+**Places:** China  
+**People:** Li Si; Zhong Yao; Wang Xizhi; Ouyang Xun; Zhang Xu; Yan Zhenqing; Huaisu; Su Shi; Mi Fu; Zhao Mengfu; Dong Qichang  
+**Institutions:** Master-apprentice lineages and school curricula (per UNESCO)  
+**Works to study:** Lantingji Xu (Preface to the Orchid Pavilion), Wang Xizhi, known through later copies
+
+**Principles:** The stroke is the unit: pressure, speed and angle are recorded and cannot be corrected; Respect stroke order and character structure before expression; Balance each character inside an imagined square, then balance the column; Let wet and dry, thick and thin, show the process of making; Choose the script for the register: seal and clerical for gravity, running and cursive for intimacy.
+
+**Signature moves:** one column or one large character written in a single pass, with visible pressure swells and dry-brush tails; black ink on warm paper, with a small vermilion seal as the only colour; wide unworked paper around the writing so the strokes have room to breathe.
+
+**How to make it**
+
+1. Decide the words first and have a fluent reader confirm meaning and characters.
+2. Pick a script by register: clerical or seal for weight and ceremony, regular for clarity, running or cursive for warmth and speed.
+3. Commission the brushwork from a calligrapher; scan it at high resolution so the ink bleed and dry streaks survive.
+4. Place it on a warm paper ground with at least half the field empty; set columns vertical if the text is Chinese.
+5. Add one seal impression near the signature or edge in vermilion, small relative to the writing.
+6. Set supporting text in a quiet regular-script or Song/Ming face and a restrained Latin serif; keep sizes well below the brushwork.
+7. Check contrast and readability of every essential word in plain type.
+
+**It never:** brush effects on Latin letters to signal 'Chinese'; characters used as texture without meaning; mirrored or distorted characters; glossy gradients and drop shadows on ink; more than one accent colour.
+
+**Starting colours:** `#f1ebdd` ground (xuan paper) · `#1d1b19` ink (pine-soot ink) · `#b5332a` accent (vermilion seal paste) · `#6b6a66` secondary (diluted ink grey) · `#8c8170` secondary (silk mount fawn)  
+**Typefaces:** Ma Shan Zheng for display (free: Ma Shan Zheng), Brush-written regular-leaning Chinese display font; acceptable for short headings, but a commissioned calligrapher is better for any hero title.; Kaiti (regular-script typeface) for body (free: LXGW WenKai TC), Kai faces keep the brush logic of regular script while staying readable at text sizes.; Noto Serif SC for body (free: Noto Serif SC), Song/Ming style for long Chinese text and UI where brush texture would tire the eye.; EB Garamond for secondary (free: EB Garamond), Restrained Latin companion; do not pair with a faux-brush Latin face.  
+**Proportions and system:** characters balanced in an imagined square grid (the practice grid is often nine-square or rice-character shaped); hanging-scroll format roughly 1:3 to 1:4 portrait; handscroll as a long horizontal band; seal impression around 1/10 to 1/6 of the column width; 50-60% of the field left as paper
+
+| Palette | Type | Composition | Texture and material | Motifs | Motion |
+| --- | --- | --- | --- | --- | --- |
+| pine-soot black, diluted ink greys, warm off-white paper, vermilion seal red, silk-mount muted tones | brush-written Chinese characters in seal, clerical, regular, running or cursive script, regular-script (kai) typefaces for readable text | vertical columns read right to left, hanging scroll and handscroll formats, a seal impression placed near the signature as the only colour, large unpainted paper around the writing | xuan or other absorbent paper, silk, bleed and feathering of ink into fibre, dry-brush streaks where the brush runs out | single large character, couplet pairs on matching scrolls, red seal impressions, colophons added by later owners | a stroke-by-stroke reveal that follows real stroke order and speed; fast in cursive, deliberate in regular script |
+
+**Axes:** ornament 3 · geometry 3 · temperature 5 · time 1 · hand 10 · volume 4 · density 4  
+**Mood:** disciplined, expressive, scholarly, contemplative, energetic  
+**Best for:** cultural institutions and museums; tea, ink and paper brands; book covers and editorial titling; Lunar New Year and couplet-based campaigns done with a real calligrapher; title cards for film and theatre  
+**Avoid for:** fake 'Asian-style' Latin lettering; long body text in cursive scripts; dense UI labels where brush texture hurts legibility  
+**Prompt terms:** Chinese brush calligraphy, pine soot ink on xuan paper, running script column, dry-brush stroke texture, vermilion seal impression, hanging scroll, ink bleeding into paper fibre  
+**Clichés to avoid:** Latin alphabet drawn with chopstick-like 'chop suey' strokes; random characters used as decoration without checking meaning; brush fonts standing in for a calligrapher on a hero title; red-and-gold everything  
+**Accessibility:** Running and cursive scripts are hard even for fluent readers; give important words in a readable regular-script or Song/Ming typeface alongside the brushwork, and keep ink-on-paper contrast high when the ground is tinted.  
+**Cultural note:** A living Chinese art practised by professionals and amateurs and taught master to apprentice (UNESCO 2009). Characters carry meaning: have every character read and approved by a fluent reader, never use text you cannot read, and do not mirror or crop characters into nonsense. For a visible title or identity, commission and credit a calligrapher by name rather than faking it with a brush font; for Buddhist sutra or temple texts, avoid commercial products where sacred words would be stepped on or thrown away.  
+
+**Influenced:** [Chinese seal carving](world-traditions.md#chinese-seal-carving)  
+**Related:** [Sumi-e](world-traditions.md#sumi-e), [Shan shui](world-traditions.md#shan-shui), [Brush Lettering](techniques-type.md#brush-lettering), [Ma](world-traditions.md#ma-negative-space)  
+**Contrasts with:** [Modular Typography](techniques-type.md#modular-typography), [Bauhaus Typography](techniques-type.md#bauhaus-typography), [Neo-Brutalism](digital-ui.md#neo-brutalism), [Corporate Memphis](digital-ui.md#corporate-memphis)  
+**Blends well with:** [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Chinese seal carving](world-traditions.md#chinese-seal-carving), [Ma](world-traditions.md#ma-negative-space)
+
+**Blend treatments**
+
+| With | This style supplies | The other supplies | Treatment | Ratio |
+| --- | --- | --- | --- | --- |
+| [Editorial Minimal](postwar-postmodern.md#editorial-minimal) | a single living brush gesture and a human, recorded stroke | strict grid, quiet serif/sans hierarchy and white space discipline | Editorial grid carries all reading text; one calligraphic title or character is the only hand-made element and sits large across the grid. | 30/70 with editorial-minimal as anchor |
+| [Chinese seal carving](world-traditions.md#chinese-seal-carving) | the flowing brushed column and paper ground | a compact carved square of vermilion and graphic weight | The traditional pairing: brushwork as the field, one or two seals as punctuation at the signature or corner. Keep seals small. | 80/20 with calligraphy as anchor |
+| [Ma](world-traditions.md#ma-negative-space) | the stroke that activates the space | the discipline of meaningful emptiness | Place one column off-centre in a large empty field; the gap does as much work as the ink. Note that ma is a Japanese concept, so name each tradition separately. | 50/50 |
+
+Sources: [Chinese calligraphy (UNESCO Intangible Cultural Heritage, inscribed 2009)](https://ich.unesco.org/en/RL/chinese-calligraphy-00216) · [The Four Treasures and Other Utensils for a Scholar's Desk (Asian Art Museum, San Francisco)](https://education.asianart.org/resources/the-four-treasures-and-other-utensils-for-a-scholars-desk/) · [Chinese calligraphy (Wikipedia)](https://en.wikipedia.org/wiki/Chinese_calligraphy)
+
 <a id="paper-cut"></a>
 ### Paper-Cut
 
@@ -165,7 +225,7 @@ Images made by cutting paper, either as a single lacy sheet with negative space 
 **Cultural note:** Chinese paper-cut is UNESCO-listed living heritage with symbolic motifs; learn meanings and credit traditions, especially for festivals.  
 
 **Influenced:** [Collage](techniques-type.md#collage)  
-**Related:** [Collage](techniques-type.md#collage), [Stencil](techniques-type.md#stencil), [Gouache](techniques-type.md#gouache)  
+**Related:** [Collage](techniques-type.md#collage), [Stencil](techniques-type.md#stencil), [Gouache](techniques-type.md#gouache), [Chinese window lattice](world-traditions.md#chinese-paper-architecture-lattice), [Wayang kulit](world-traditions.md#wayang-kulit)  
 **Contrasts with:** [Blueprint](techniques-type.md#blueprint), [Glassmorphism](digital-ui.md#glassmorphism), [Neo-Brutalism](digital-ui.md#neo-brutalism)  
 **Blends well with:** [Flat Illustration](techniques-type.md#flat-illustration), [Kawaii](lifestyle-aesthetics.md#kawaii), [Otomi tenango embroidery](world-traditions.md#mexican-folk-otomi), [Gouache](techniques-type.md#gouache)
 
@@ -179,6 +239,66 @@ Images made by cutting paper, either as a single lacy sheet with negative space 
 | [Gouache](techniques-type.md#gouache) | cut shapes | painted matte colour | paint paper with gouache first, then cut (as Matisse did) | 50/50 |
 
 Sources: [Chinese paper-cut - UNESCO Intangible Cultural Heritage](https://ich.unesco.org/en/RL/chinese-paper-cut-00219) · [Henri Matisse, The Horse, the Rider, and the Clown, from Jazz - The Met](https://www.metmuseum.org/art/collection/search/353770)
+
+<a id="shodo"></a>
+### Shodo (Japanese calligraphy)
+
+`shodo` · typographic · 600 – now (Chinese characters and calligraphy reached Japan with Buddhism around the 6th century; a distinctly Japanese manner (wayo) and kana writing developed in the Heian period (794-1185). Zen monks brought a further wave in the Kamakura and Muromachi periods. Still taught to every Japanese primary-school pupil.) · also shodō, shuji, Japanese brush calligraphy, the way of writing
+
+The Japanese art of writing kanji and the native kana scripts with brush and sumi ink. Its styles range from formal seal and clerical scripts through regular kaisho to flowing gyosho and near-abstract sosho. Each stroke is written once, uncorrected, so the line records the writer's state.
+
+**Places:** Nara and Kyoto, Japan  
+**People:** Kukai (Kobo Daishi), one of the Sanpitsu 'three brushes'; Ono no Michikaze, credited with the Japanese wayo style; Hon'ami Koetsu, one of the Kan'ei Sanpitsu  
+**Institutions:** Heian court; Buddhist temples (sutra copying, shakyo); Zen monasteries  
+**Works to study:** Kukai, Fushinjo (letters from Kukai to Saicho), To-ji, Kyoto; Heian kana anthologies of waka poetry; Calligraphy by Zen monks of the Kamakura and Muromachi periods
+
+**Principles:** Write each stroke once; never retouch; Follow correct stroke order and structure before seeking freedom; Let ink load, pressure and speed show in the line; Balance black strokes against the white of the paper; Progress from kaisho to gyosho to sosho as mastery grows.
+
+**Signature moves:** one large brush-written character, with dry streaks where the brush ran out; black ink against wide untouched paper; a small vermilion seal as the only colour.
+
+**How to make it**
+
+1. Choose the word and its meaning first, and confirm it with a fluent reader.
+2. Choose the script: kaisho for clarity, gyosho for warmth and motion, sosho for an abstract statement.
+3. Commission a calligrapher to write it on washi in sumi, several times, and pick the take where pressure and dry-brush texture feel alive.
+4. Scan at high resolution (600 dpi or more) and keep the paper tone and ink bleed rather than vectorising to a clean outline.
+5. Place the work with large empty margins; the character can fill 50-70% of the short side.
+6. Add the calligrapher's own seal low and to one side; it is the only colour.
+7. Set supporting text in a quiet Mincho or brush-derived kaisho typeface, much smaller, aligned to one edge.
+
+**It never:** retouching or redrawing strokes; Latin letters dressed as brush strokes; symmetric, ruled geometry; multiple colours of ink.
+
+**Starting colours:** `#f5f1e8` ground (washi) · `#1a1a1a` ink (sumi) · `#b5302a` accent (shuniku seal vermilion) · `#7d7a75` secondary (pale ink wash) · `#3b3f45` secondary (blue-black aged ink)  
+**Typefaces:** Yuji Syuku for display (free: Yuji Syuku), Brush-based Japanese face for short display text when a commissioned work is not possible; never a substitute for real hero calligraphy.; Klee One for body (free: Klee One), Pen-written kaisho feel; readable for captions and short texts beside calligraphy.; Shippori Mincho for body (free: Shippori Mincho), Calm Mincho for longer supporting text.; Hand calligraphy by a named calligrapher for lettering, The real thing: commissioned, scanned and credited.  
+**Proportions and system:** single character 50-70% of the short side of the sheet; margins at least 1/6 of the sheet on all sides; seal about 1/12 to 1/8 of the character height, placed low beside the last stroke; vertical columns with column gaps about half the character width
+
+| Palette | Type | Composition | Texture and material | Motifs | Motion |
+| --- | --- | --- | --- | --- | --- |
+| sumi black, graded grey ink washes, washi white and cream, vermilion seal red | brush-written kanji and kana, vertical columns, kaisho (regular), gyosho (semi-cursive), sosho (cursive) scripts, for supporting text, Mincho or brush-derived kaisho typefaces | a single large character dominating the sheet, vertical columns read right to left, an artist's red seal placed low and to one side, wide margins of untouched paper | washi and gasenshi paper, dry-brush streaks (kasure), ink pooling and bleed into fibre, hanging scroll mounting | single expressive kanji, flowing kana waka poems, red square or round seal | a stroke drawn in real time, fast where the brush runs dry and slow where ink pools; nothing animated after the stroke ends |
+
+**Axes:** ornament 2 · geometry 2 · temperature 4 · time 1 · hand 10 · volume 6 · density 2  
+**Mood:** decisive, meditative, dignified, spontaneous, austere  
+**Best for:** hero lettering for Japanese-language brands, restaurants and sake; cultural institutions and festival identities; book covers and title cards; single-word statements on posters  
+**Avoid for:** Latin text set in fake brush fonts as 'oriental' styling; body copy and interface text; any word whose meaning you have not checked with a native reader  
+**Prompt terms:** shodo calligraphy, single kanji in sumi ink, dry-brush kasure strokes, washi paper, vermilion seal stamp, vertical calligraphy scroll  
+**Clichés to avoid:** random or mistranslated kanji used as decoration; 'chop suey' faux-brush Latin lettering; generated pseudo-characters that read as nonsense; a red seal with no name on it  
+**Accessibility:** Expressive sosho is hard to read even for native readers; give the word as real text nearby. Do not render meaningful words only as images, and provide alt text with the reading and meaning.  
+**Cultural note:** Calligraphy is writing, not decoration: every character means something, so check the word with a fluent reader and commission a named calligrapher for visible work, crediting them by name. A seal identifies the writer; never invent one. Sutra copying and Zen monks' calligraphy are religious practice; do not cut sutra text or temple calligraphy into products. Generated pseudo-kanji should never be published.  
+
+**Related:** [Sumi-e](world-traditions.md#sumi-e), [Wabi-sabi](world-traditions.md#wabi-sabi), [Ma](world-traditions.md#ma-negative-space), [Brush Lettering](techniques-type.md#brush-lettering), [Rinpa](world-traditions.md#rinpa)  
+**Contrasts with:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Pixel Art](digital-ui.md#pixel-art), [Bauhaus Typography](techniques-type.md#bauhaus-typography)  
+**Blends well with:** [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Wabi-sabi](world-traditions.md#wabi-sabi), [Japanese postwar graphic design](modern-movements.md#japanese-postwar-graphic-design), [Ma](world-traditions.md#ma-negative-space)
+
+**Blend treatments**
+
+| With | This style supplies | The other supplies | Treatment | Ratio |
+| --- | --- | --- | --- | --- |
+| [Editorial Minimal](postwar-postmodern.md#editorial-minimal) | one living, gestural mark | precise grid, quiet typography and white space | A single calligraphic word as the cover or opener; everything else is strict editorial layout. The contrast of hand and grid is the point. | 20/80 with editorial-minimal as anchor |
+| [Wabi-sabi](world-traditions.md#wabi-sabi) | decisive brushed lettering | worn materials, earth tones and acceptance of imperfection | Wabi-sabi palette and objects with one shodo word on washi; dry-brush texture matches the rough materials. | 30/70 with wabi-sabi as anchor |
+| [Japanese postwar graphic design](modern-movements.md#japanese-postwar-graphic-design) | the hand, the gesture and the black-ink drama | strict geometry, flat colour and modern type | A brush character set against a geometric red disc or flat field; keep the type block exact so the brush stays the only free element. | 40/60 with postwar graphic design as anchor |
+| [Ma](world-traditions.md#ma-negative-space) | the single black mark | the meaningful emptiness around it | Give the character a vast field; let the empty paper carry as much weight as the ink. | 50/50 |
+
+Sources: [Japanese calligraphy (EBSCO Research Starters)](https://www.ebsco.com/research-starters/arts-and-entertainment/japanese-calligraphy) · [Kukai (JAANUS, Japanese Architecture and Art Net Users System, Columbia University)](https://projects.mcah.columbia.edu/jaanus/node/2717) · [Japanese calligraphy (Wikipedia)](https://en.wikipedia.org/wiki/Japanese_calligraphy)
 
 <a id="woodcut-linocut"></a>
 ### Woodcut and Linocut
@@ -226,7 +346,7 @@ Relief printing: everything that should stay white is carved away and the raised
 
 **Influenced by:** [Ukiyo-e](world-traditions.md#ukiyo-e)  
 **Influenced:** [Expressionism](modern-movements.md#expressionism), [Isotype and Pictorial Statistics](techniques-type.md#infographic-isotype), [Letterpress](techniques-type.md#letterpress)  
-**Related:** [Letterpress](techniques-type.md#letterpress), [Engraving](techniques-type.md#engraving), [Ukiyo-e](world-traditions.md#ukiyo-e), [Screen Print](techniques-type.md#screen-print)  
+**Related:** [Letterpress](techniques-type.md#letterpress), [Engraving](techniques-type.md#engraving), [Ukiyo-e](world-traditions.md#ukiyo-e), [Screen Print](techniques-type.md#screen-print), [Chinese seal carving](world-traditions.md#chinese-seal-carving)  
 **Contrasts with:** [Glassmorphism](digital-ui.md#glassmorphism), [Aurora Gradient](digital-ui.md#aurora-gradient), [Flat Design](digital-ui.md#flat-design)  
 **Blends well with:** [Letterpress](techniques-type.md#letterpress), [Risograph Print](techniques-type.md#risograph), [Arts and Crafts](modern-movements.md#arts-and-crafts), [Punk DIY](postwar-postmodern.md#punk-diy)
 
@@ -406,7 +526,7 @@ Printing from raised metal or wood type pressed into paper. For five centuries i
 
 **Influenced by:** [Woodcut and Linocut](techniques-type.md#woodcut-linocut), [Blackletter](techniques-type.md#blackletter)  
 **Influenced:** [Arts and Crafts](modern-movements.md#arts-and-crafts), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international)  
-**Related:** [Woodcut and Linocut](techniques-type.md#woodcut-linocut), [Engraving](techniques-type.md#engraving), [Blackletter](techniques-type.md#blackletter)  
+**Related:** [Woodcut and Linocut](techniques-type.md#woodcut-linocut), [Engraving](techniques-type.md#engraving), [Blackletter](techniques-type.md#blackletter), [Chinese seal carving](world-traditions.md#chinese-seal-carving)  
 **Contrasts with:** [Glassmorphism](digital-ui.md#glassmorphism), [Y2K Aesthetic](digital-ui.md#y2k), [Vaporwave](digital-ui.md#vaporwave)  
 **Blends well with:** [Arts and Crafts](modern-movements.md#arts-and-crafts), [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Luxury Typography](techniques-type.md#luxury-typography), [Woodcut and Linocut](techniques-type.md#woodcut-linocut)
 
@@ -525,7 +645,7 @@ Painting with pigment suspended in water on paper, where the white of the paper 
 
 **Influenced by:** [Renaissance](historic.md#renaissance)  
 **Influenced:** [Impressionism](modern-movements.md#impressionism)  
-**Related:** [Gouache](techniques-type.md#gouache), [Sumi-e](world-traditions.md#sumi-e), [Brush Lettering](techniques-type.md#brush-lettering)  
+**Related:** [Gouache](techniques-type.md#gouache), [Sumi-e](world-traditions.md#sumi-e), [Brush Lettering](techniques-type.md#brush-lettering), [Ebru (Turkish marbling)](world-traditions.md#ebru)  
 **Contrasts with:** [Blueprint](techniques-type.md#blueprint), [Isometric Illustration](techniques-type.md#isometric), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international)  
 **Blends well with:** [Line Art](techniques-type.md#line-art), [Brush Lettering](techniques-type.md#brush-lettering), [Cottagecore](lifestyle-aesthetics.md#cottagecore), [Light Academia](lifestyle-aesthetics.md#light-academia)
 
@@ -706,7 +826,7 @@ Letters made with a lettering brush rather than a font, as in traditional sign p
 **Cultural note:** Many regions have living sign traditions (e.g. Indian or Mexican hand-painted signs); credit and commission local painters.  
 
 **Influenced by:** [Victorian](historic.md#victorian)  
-**Related:** [Indian Truck Art](indian-roots.md#indian-truck-art), [Hand-Painted Bollywood Posters and Hoardings](indian-roots.md#bollywood-hand-painted-poster), [Graffiti Writing](techniques-type.md#graffiti), [Letterpress](techniques-type.md#letterpress)  
+**Related:** [Indian Truck Art](indian-roots.md#indian-truck-art), [Hand-Painted Bollywood Posters and Hoardings](indian-roots.md#bollywood-hand-painted-poster), [Graffiti Writing](techniques-type.md#graffiti), [Letterpress](techniques-type.md#letterpress), [Shodo (Japanese calligraphy)](techniques-type.md#shodo), [Chinese calligraphy](techniques-type.md#chinese-calligraphy)  
 **Contrasts with:** [Modular Typography](techniques-type.md#modular-typography), [Bauhaus Typography](techniques-type.md#bauhaus-typography), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international)  
 **Blends well with:** [Watercolour](techniques-type.md#watercolor), [Woodcut and Linocut](techniques-type.md#woodcut-linocut), [Modern Farmhouse](lifestyle-aesthetics.md#farmhouse), [Nautical](lifestyle-aesthetics.md#nautical)
 
@@ -1101,7 +1221,7 @@ Colour applied through a cut mask, giving hard edges and bridges in the letters 
 **It never:** smooth gradients across a single layer; delicate hairline details that cannot be cut; letters without bridges in the counters; freehand painterly strokes as the main mark.
 
 **Starting colours:** `#d9d6cf` ground (concrete grey) · `#121212` ink (spray black) · `#c4161c` accent (signal red) · `#5a5f3a` secondary (military olive) · `#f2f2f2` secondary (stencil white)  
-**Typefaces:** Stencil (Gerry Powell, 1937) for display (free: Stardos Stencil), the classic bridged stencil face; Military and cargo stencil lettering for lettering (free: Big Shoulders Stencil Display), condensed industrial stencil for crates and signage; DIN 1451 for body (free: Barlow), plain industrial sans for supporting text  
+**Typefaces:** Stencil (Gerry Powell, 1937) for display (free: Stardos Stencil), the classic bridged stencil face; Military and cargo stencil lettering for lettering (free: Big Shoulders Stencil), condensed industrial stencil for crates and signage; DIN 1451 for body (free: Barlow), plain industrial sans for supporting text  
 **Proportions and system:** 2-4 cut layers per image; bridges about 1-2 mm per 10 cm of letter height; edge-to-detail ratio: no detail smaller than the knife can cut, about 2 mm
 
 | Palette | Type | Composition | Texture and material | Motifs | Motion |
@@ -1119,7 +1239,7 @@ Colour applied through a cut mask, giving hard edges and bridges in the letters 
 
 **Influenced by:** [Graffiti Writing](techniques-type.md#graffiti), [Woodcut and Linocut](techniques-type.md#woodcut-linocut)  
 **Influenced:** [Punk DIY](postwar-postmodern.md#punk-diy)  
-**Related:** [Graffiti Writing](techniques-type.md#graffiti), [Screen Print](techniques-type.md#screen-print), [Risograph Print](techniques-type.md#risograph)  
+**Related:** [Graffiti Writing](techniques-type.md#graffiti), [Screen Print](techniques-type.md#screen-print), [Risograph Print](techniques-type.md#risograph), [Chinese seal carving](world-traditions.md#chinese-seal-carving)  
 **Contrasts with:** [Engraving](techniques-type.md#engraving), [Watercolour](techniques-type.md#watercolor), [Luxury Typography](techniques-type.md#luxury-typography)  
 **Blends well with:** [Punk DIY](postwar-postmodern.md#punk-diy), [Halftone](techniques-type.md#halftone), [Grunge Typography](postwar-postmodern.md#grunge-typography), [Neo-Brutalism](digital-ui.md#neo-brutalism)
 
@@ -1301,7 +1421,7 @@ A method, not a movement: one piece built from several media, such as paint, pri
 
 **Influenced by:** [Cubism](modern-movements.md#cubism), [Dada](modern-movements.md#dada)  
 **Influenced:** [Collage](techniques-type.md#collage), [Scrapbook](lifestyle-aesthetics.md#scrapbook), [Punk DIY](postwar-postmodern.md#punk-diy)  
-**Related:** [Collage](techniques-type.md#collage), [Photomontage](techniques-type.md#photomontage), [Scrapbook](lifestyle-aesthetics.md#scrapbook)  
+**Related:** [Collage](techniques-type.md#collage), [Photomontage](techniques-type.md#photomontage), [Scrapbook](lifestyle-aesthetics.md#scrapbook), [Vietnamese lacquer painting](world-traditions.md#vietnamese-lacquer)  
 **Contrasts with:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Flat Design](digital-ui.md#flat-design), [Minimalism](postwar-postmodern.md#minimalism)  
 **Blends well with:** [Risograph Print](techniques-type.md#risograph), [Halftone](techniques-type.md#halftone), [Grain and Noise Texture](techniques-type.md#grain-noise-texture), [Stencil](techniques-type.md#stencil)
 
@@ -1343,7 +1463,7 @@ Collage made from photographs, cut and recombined to create new, often political
 **It never:** seamless photo-real compositing that hides the cut; decorative montage without a point of view; soft painterly backgrounds; many competing slogans.
 
 **Starting colours:** `#efebe2` ground (poster paper) · `#101010` ink (photo black) · `#c8102e` accent (agitprop red) · `#7d7d7d` secondary (silver-gelatin grey) · `#d9c7a0` secondary (aged print buff)  
-**Typefaces:** Futura Bold for display (free: Jost), heavy geometric sans of 1920s-30s posters; Constructivist constructed capitals for lettering (free: Big Shoulders Display), condensed blocky caps for slogans; Akzidenz-Grotesk for body (free: Work Sans), period grotesque for captions  
+**Typefaces:** Futura Bold for display (free: Jost), heavy geometric sans of 1920s-30s posters; Constructivist constructed capitals for lettering (free: Big Shoulders), condensed blocky caps for slogans; Akzidenz-Grotesk for body (free: Work Sans), period grotesque for captions  
 **Proportions and system:** dominant diagonal at roughly 15-45 degrees; hero figure 3-10x the scale of secondary figures; 1 slogan, 1 accent colour plus black and white
 
 | Palette | Type | Composition | Texture and material | Motifs | Motion |
@@ -1423,7 +1543,7 @@ The Bauhaus treated type as functional construction: sans-serif, often all lower
 **Influenced by:** [Constructivism](modern-movements.md#constructivism), [De Stijl](modern-movements.md#de-stijl), [Bauhaus](modern-movements.md#bauhaus)  
 **Influenced:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Modular Typography](techniques-type.md#modular-typography)  
 **Related:** [Bauhaus](modern-movements.md#bauhaus), [Modular Typography](techniques-type.md#modular-typography), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international)  
-**Contrasts with:** [Blackletter](techniques-type.md#blackletter), [Art Nouveau](modern-movements.md#art-nouveau), [Brush Lettering](techniques-type.md#brush-lettering)  
+**Contrasts with:** [Blackletter](techniques-type.md#blackletter), [Art Nouveau](modern-movements.md#art-nouveau), [Brush Lettering](techniques-type.md#brush-lettering), [Shodo (Japanese calligraphy)](techniques-type.md#shodo), [Chinese calligraphy](techniques-type.md#chinese-calligraphy)  
 **Blends well with:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Neo-Brutalism](digital-ui.md#neo-brutalism), [Photomontage](techniques-type.md#photomontage), [Duotone](techniques-type.md#duotone)
 
 **Blend treatments**
@@ -1483,7 +1603,7 @@ A method for showing social and economic facts to the public with standardised p
 
 **Influenced by:** [Woodcut and Linocut](techniques-type.md#woodcut-linocut), [Bauhaus](modern-movements.md#bauhaus), [Constructivism](modern-movements.md#constructivism)  
 **Influenced:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Flat Design](digital-ui.md#flat-design), [Flat Illustration](techniques-type.md#flat-illustration)  
-**Related:** [Flat Illustration](techniques-type.md#flat-illustration), [Rebus](techniques-type.md#rebus), [Isometric Illustration](techniques-type.md#isometric)  
+**Related:** [Flat Illustration](techniques-type.md#flat-illustration), [Rebus](techniques-type.md#rebus), [Isometric Illustration](techniques-type.md#isometric), [Mesoamerican glyphic and codex art](world-traditions.md#mesoamerican-glyphic)  
 **Contrasts with:** [Art Nouveau](modern-movements.md#art-nouveau), [Baroque](historic.md#baroque), [Grunge Typography](postwar-postmodern.md#grunge-typography)  
 **Blends well with:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Flat Illustration](techniques-type.md#flat-illustration), [Isometric Illustration](techniques-type.md#isometric), [Bauhaus Typography](techniques-type.md#bauhaus-typography)
 
@@ -1544,7 +1664,7 @@ Letters assembled from a small set of repeated parts, such as squares, quarter c
 **Influenced by:** [De Stijl](modern-movements.md#de-stijl), [Bauhaus](modern-movements.md#bauhaus), [Constructivism](modern-movements.md#constructivism)  
 **Influenced:** [Pixel Art](digital-ui.md#pixel-art), [Kinetic and Variable Typography](techniques-type.md#variable-kinetic-typography)  
 **Related:** [Bauhaus Typography](techniques-type.md#bauhaus-typography), [Pixel Art](digital-ui.md#pixel-art), [Stencil](techniques-type.md#stencil)  
-**Contrasts with:** [Brush Lettering](techniques-type.md#brush-lettering), [Blackletter](techniques-type.md#blackletter), [Art Nouveau](modern-movements.md#art-nouveau)  
+**Contrasts with:** [Brush Lettering](techniques-type.md#brush-lettering), [Blackletter](techniques-type.md#blackletter), [Art Nouveau](modern-movements.md#art-nouveau), [Chinese calligraphy](techniques-type.md#chinese-calligraphy)  
 **Blends well with:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Neo-Brutalism](digital-ui.md#neo-brutalism), [Generative Art](digital-ui.md#generative-art), [Bento Grid](digital-ui.md#bento-grid)
 
 **Blend treatments**
@@ -1664,7 +1784,7 @@ The visual language of Japanese comics and animation: expressive large eyes, sim
 **Cultural note:** Japanese-originated and creator-driven; credit influences, avoid copying named studios, and don't use Japanese script as mere decoration.  
 
 **Influenced by:** [Ukiyo-e](world-traditions.md#ukiyo-e), [Comic Book Style](techniques-type.md#comic-book)  
-**Influenced:** [Kawaii](lifestyle-aesthetics.md#kawaii), [Cybercore](digital-ui.md#cybercore), [Y2K Aesthetic](digital-ui.md#y2k)  
+**Influenced:** [Kawaii](lifestyle-aesthetics.md#kawaii), [Cybercore](digital-ui.md#cybercore), [Y2K Aesthetic](digital-ui.md#y2k), [Superflat](postwar-postmodern.md#superflat)  
 **Related:** [Comic Book Style](techniques-type.md#comic-book), [Kawaii](lifestyle-aesthetics.md#kawaii), [Ukiyo-e](world-traditions.md#ukiyo-e), [Line Art](techniques-type.md#line-art)  
 **Contrasts with:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Brutalism (architecture)](postwar-postmodern.md#brutalism-architecture), [Minimalism](postwar-postmodern.md#minimalism)  
 **Blends well with:** [Kawaii](lifestyle-aesthetics.md#kawaii), [Cyberpunk](digital-ui.md#cyberpunk), [Pixel Art](digital-ui.md#pixel-art), [Halftone](techniques-type.md#halftone)
@@ -1708,7 +1828,7 @@ Type that moves or morphs: letters animate in time, or a variable font slides al
 **It never:** motion without a reason or trigger; animating long body text; flashing faster than 3 times per second; ignoring reduced-motion settings.
 
 **Starting colours:** `#0b0b0c` ground (screen black) · `#f5f5f0` ink (off-white) · `#ff4d2e` accent (signal orange) · `#7c7c80` secondary (mid grey)  
-**Typefaces:** Anybody for display (free: Anybody), free variable font with wide width and weight ranges; Fraunces for display (free: Fraunces), variable serif with softness and optical-size axes; Big Shoulders Display for display (free: Big Shoulders Display), condensed variable weight display; Recursive for body (free: Recursive), variable sans/mono for supporting text  
+**Typefaces:** Anybody for display (free: Anybody), free variable font with wide width and weight ranges; Fraunces for display (free: Fraunces), variable serif with softness and optical-size axes; Big Shoulders Display for display (free: Big Shoulders), condensed variable weight display; Recursive for body (free: Recursive), variable sans/mono for supporting text  
 **Proportions and system:** weight axis animated in a range of about 100-900; transition durations 200-600 ms; stable grid: 12-column layout with fixed baselines while type moves
 
 | Palette | Type | Composition | Texture and material | Motifs | Motion |
@@ -1844,7 +1964,7 @@ A look born from a Japanese office duplicator that pushes soy-based spot inks th
 
 **Influenced by:** [Punk DIY](postwar-postmodern.md#punk-diy), [Screen Print](techniques-type.md#screen-print)  
 **Related:** [Screen Print](techniques-type.md#screen-print), [Halftone](techniques-type.md#halftone), [Stencil](techniques-type.md#stencil)  
-**Contrasts with:** [Glassmorphism](digital-ui.md#glassmorphism), [Skeuomorphism](digital-ui.md#skeuomorphism), [Luxury Typography](techniques-type.md#luxury-typography)  
+**Contrasts with:** [Glassmorphism](digital-ui.md#glassmorphism), [Skeuomorphism](digital-ui.md#skeuomorphism), [Luxury Typography](techniques-type.md#luxury-typography), [Vietnamese lacquer painting](world-traditions.md#vietnamese-lacquer)  
 **Blends well with:** [Halftone](techniques-type.md#halftone), [Duotone](techniques-type.md#duotone), [Flat Illustration](techniques-type.md#flat-illustration), [Grain and Noise Texture](techniques-type.md#grain-noise-texture), [Collage](techniques-type.md#collage)
 
 **Blend treatments**

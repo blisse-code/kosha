@@ -1,6 +1,6 @@
 ---
 name: design-styles
-description: Choose, blend and apply visual styles with taste, for any design or creative work, from a sourced knowledge graph of 200+ styles across history, movements, digital UI, lifestyle aesthetics, world craft traditions and Indian roots (Mughal and Rajput miniature, Madhubani, Warli, Gond, Kalamkari, Ajrakh, Indo-Saracenic, Indian modernism and more). Use whenever someone asks for a look, a direction, a moodboard, an art direction, a visual identity, a UI style, an image or video prompt, or says "make it feel like...", "what style fits this?", "mix X with Y", "it looks generic", "give me three directions", or names any style (Bauhaus, Art Deco, Memphis, Japandi, glassmorphism, neo-brutalism, cottagecore, vaporwave, Swiss, wabi-sabi and so on). Turns a purpose into an anchor style, an accent and a seasoning, translates the blend into type, colour, layout, texture, imagery and motion decisions, and critiques it for clichés, accessibility and respectful use of cultural traditions. Ships a read-only graph tool, scripts/style-graph.mjs, with no dependencies.
+description: Choose, blend and apply visual styles with taste for any design or creative work, from a sourced knowledge graph of 270+ styles: history, movements, digital UI, lifestyle aesthetics, Indian roots (Madhubani, Warli, Kalamkari, Indo-Saracenic, Indian modernism) and world traditions (kintsugi, Rinpa, shodō, Chinese calligraphy, Iznik, Mexican muralism and more). Use when someone asks for a look, direction, moodboard, art direction, identity, UI style or image prompt, says "make it feel like...", "what style fits?", "mix X with Y" or "it looks generic", or names a style. Turns a purpose into an anchor, an accent and a seasoning, translates the blend into type, colour, layout, texture, imagery and motion, and critiques it for clichés, accessibility and respect for living traditions. Reads a brand guide in any format and weaves it with a style: the brand keeps its colours, fonts and rules; the style decides how they are used. Read-only tools, no dependencies.
 ---
 
 # Design styles
@@ -8,7 +8,7 @@ description: Choose, blend and apply visual styles with taste, for any design or
 A style is a set of decisions someone already made, for reasons, at a time and place. Using one well means knowing those reasons: why Bauhaus stripped ornament, why Art Deco loved the machine and the jeweller at once, why a Warli figure is a circle and two triangles. Blending styles well means borrowing those decisions on purpose, not mixing their surfaces until nothing means anything.
 
 This skill gives the agent three things:
-1. **An atlas.** A knowledge graph of 200+ styles, each with origin (places, people, institutions, works), principles, signature moves, a step-by-step recipe for making it, what it never does, concrete starting values (colours, typefaces, proportions), visual traits, seven position axes, moods, uses, clichés, accessibility risks, cultural notes, relations to other styles and authoritative sources. The data is in `data/styles.json`; readable pages per family are in `references/atlas/`.
+1. **An atlas.** A knowledge graph of 270+ styles, each with origin (places, people, institutions, works), principles, signature moves, a step-by-step recipe for making it, what it never does, concrete starting values (colours, typefaces, proportions), visual traits, seven position axes, moods, uses, clichés, accessibility risks, cultural notes, relations to other styles and authoritative sources. The data is in `data/styles.json`; readable pages per family are in `references/atlas/`.
 2. **A method.** How to read a brief, choose an anchor style, blend it with an accent and a seasoning, translate the result into concrete design decisions in any medium, and critique it.
 3. **A tool.** `scripts/style-graph.mjs` searches the atlas, shows a style, walks its relations, finds paths between styles, scores how two styles blend, and shortlists styles for a brief.
 
@@ -55,6 +55,16 @@ Deliver it in the format below, with two or three alternatives when the brief is
 ### 6. Critique
 Run the rubric in `references/taste.md` and the cultural checks in `references/cultural-respect.md`. Revise until it passes. If an image model is involved, also give the prompt and the negative prompt.
 
+## Working with a brand
+
+When a brand guide exists, the brand core wins and the style adapts: the brand's colours, fonts and rules stay exactly as given; the style decides structure, layout, texture, imagery, motion and how the brand's colours and type are spent.
+
+1. Read the guide, in whatever form it comes, into `brand.json` (`references/brand-intake.md`; `scripts/brand-read.mjs` reads tokens, CSS, Markdown, CSV, HTML and SVG directly).
+2. `node scripts/brand-weave.mjs match brand.json` ranks the styles the brand already sits near, by colour, type and mood.
+3. `node scripts/brand-weave.mjs weave brand.json <style-id>` writes the weave: what the brand keeps, what the style brings, how each style colour role maps onto a brand colour, the full light and dark palette, the type pairing with companions for empty roles, and the conflicts with how to settle each one.
+
+brand-weave uses the sibling skills `color-palette` and `type-pairing` when they are installed beside this one (`npx kosha-skills add design-styles color-palette type-pairing`).
+
 ## Output: a style direction
 
 ```
@@ -86,6 +96,7 @@ Prompt (if generative): <one paragraph> | Negative: <what to exclude>
 | `references/atlas/index.md` | The full list of styles by family, with one line each |
 | `references/atlas/<family>.md` | Full entries for one family |
 | `references/graph.md` | How the graph is built, its fields and axes, and how to add a style |
+| `references/brand-intake.md` | Reading a brand guide in any format into brand.json, before weaving it with a style |
 
 ## The graph tool
 

@@ -1,6 +1,6 @@
 # Postwar and postmodern
 
-28 styles, oldest first. Generated from `data/styles.json`; edit the data, not this page. [Back to the index](index.md).
+29 styles, oldest first. Generated from `data/styles.json`; edit the data, not this page. [Back to the index](index.md).
 
 <a id="kitsch"></a>
 ### Kitsch
@@ -173,7 +173,7 @@ The postwar domestication of modernism: new moulding techniques for plywood, fib
 
 **Influenced by:** [Bauhaus](modern-movements.md#bauhaus), [Scandinavian Design](lifestyle-aesthetics.md#scandinavian), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Streamline Moderne](modern-movements.md#streamline-moderne)  
 **Influenced:** [Atomic Age](postwar-postmodern.md#atomic-age), [Space Age](postwar-postmodern.md#space-age), [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Flat Illustration](techniques-type.md#flat-illustration)  
-**Related:** [Atomic Age](postwar-postmodern.md#atomic-age), [Googie](postwar-postmodern.md#googie), [Scandinavian Design](lifestyle-aesthetics.md#scandinavian)  
+**Related:** [Atomic Age](postwar-postmodern.md#atomic-age), [Googie](postwar-postmodern.md#googie), [Scandinavian Design](lifestyle-aesthetics.md#scandinavian), [Brazilian Tropical Modernism](modern-movements.md#brazilian-tropical-modernism)  
 **Contrasts with:** [Memphis](postwar-postmodern.md#memphis), [Victorian](historic.md#victorian), [Grunge Typography](postwar-postmodern.md#grunge-typography)  
 **Blends well with:** [Japandi](lifestyle-aesthetics.md#japandi), [Scandinavian Design](lifestyle-aesthetics.md#scandinavian), [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Risograph Print](techniques-type.md#risograph)
 
@@ -295,7 +295,7 @@ The postwar adoption of modernist graphic design as the official language of lar
 
 **Influenced by:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Bauhaus](modern-movements.md#bauhaus), [Ulm School (HfG Ulm)](modern-movements.md#ulm-school), [Mid-Century Modern](postwar-postmodern.md#mid-century-modern)  
 **Influenced:** [Flat Design](digital-ui.md#flat-design), [Swiss Web Design](digital-ui.md#swiss-web), [Metro (Microsoft Design Language)](digital-ui.md#metro-design)  
-**Related:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Ulm School (HfG Ulm)](modern-movements.md#ulm-school), [Isotype and Pictorial Statistics](techniques-type.md#infographic-isotype)  
+**Related:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Ulm School (HfG Ulm)](modern-movements.md#ulm-school), [Isotype and Pictorial Statistics](techniques-type.md#infographic-isotype), [Kamon (Japanese family crests)](world-traditions.md#kamon), [Japanese postwar graphic design](modern-movements.md#japanese-postwar-graphic-design)  
 **Contrasts with:** [Postmodernism](postwar-postmodern.md#postmodernism), [Grunge Typography](postwar-postmodern.md#grunge-typography), [Memphis](postwar-postmodern.md#memphis)  
 **Blends well with:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Flat Design](digital-ui.md#flat-design), [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Duotone](techniques-type.md#duotone)
 
@@ -357,7 +357,7 @@ Poster art from communist Poland in which state-commissioned film, theatre and c
 
 **Influenced by:** [Surrealism](modern-movements.md#surrealism), [Expressionism](modern-movements.md#expressionism), [Collage](techniques-type.md#collage), [Constructivism](modern-movements.md#constructivism)  
 **Influenced:** [Punk DIY](postwar-postmodern.md#punk-diy)  
-**Related:** [Collage](techniques-type.md#collage), [Push Pin Style](postwar-postmodern.md#push-pin-style), [Conceptual Sketch](techniques-type.md#conceptual-sketch)  
+**Related:** [Collage](techniques-type.md#collage), [Push Pin Style](postwar-postmodern.md#push-pin-style), [Conceptual Sketch](techniques-type.md#conceptual-sketch), [Japanese postwar graphic design](modern-movements.md#japanese-postwar-graphic-design)  
 **Contrasts with:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Corporate Memphis](digital-ui.md#corporate-memphis), [Flat Design](digital-ui.md#flat-design)  
 **Blends well with:** [Collage](techniques-type.md#collage), [Risograph Print](techniques-type.md#risograph), [Woodcut and Linocut](techniques-type.md#woodcut-linocut)
 
@@ -400,7 +400,7 @@ Postwar architecture that left structure, services and raw materials, above all 
 **It never:** decorative cladding or applied ornament; glossy polished finishes; pastel or candy colour schemes; delicate lightweight structure.
 
 **Starting colours:** `#b9b6af` ground (board-marked concrete) · `#222222` ink (shadow charcoal) · `#8a4b2a` accent (Cor-ten rust) · `#5d6b3a` secondary (moss green) · `#9c4a3a` secondary (engineering brick red)  
-**Typefaces:** Akzidenz-Grotesk Bold for display (free: Archivo Black), heavy grotesque for blunt signage; stencil signage lettering for lettering (free: Big Shoulders Stencil Display), cast-in or sprayed lettering on concrete; Univers for body (free: Public Sans), plain text for plans and captions  
+**Typefaces:** Akzidenz-Grotesk Bold for display (free: Archivo Black), heavy grotesque for blunt signage; stencil signage lettering for lettering (free: Big Shoulders Stencil), cast-in or sprayed lettering on concrete; Univers for body (free: Public Sans), plain text for plans and captions  
 **Proportions and system:** repeated structural bay as the basic unit; Le Corbusier's Modulor at Unité; solid-to-void ratio high: around 60-70% solid on facades; shadow depth at least one quarter of bay width
 
 | Palette | Type | Composition | Texture and material | Motifs | Motion |
@@ -418,7 +418,7 @@ Postwar architecture that left structure, services and raw materials, above all 
 
 **Influenced by:** [Bauhaus](modern-movements.md#bauhaus), [Constructivism](modern-movements.md#constructivism), [Mid-Century Modern](postwar-postmodern.md#mid-century-modern)  
 **Influenced:** [Brutalist Web Design](digital-ui.md#brutalist-web), [Neo-Brutalism](digital-ui.md#neo-brutalism), [Metabolism](postwar-postmodern.md#metabolism), [Deconstructivism](postwar-postmodern.md#deconstructivism)  
-**Related:** [Metabolism](postwar-postmodern.md#metabolism), [Minimalism](postwar-postmodern.md#minimalism), [High-Tech Architecture](postwar-postmodern.md#high-tech-architecture)  
+**Related:** [Metabolism](postwar-postmodern.md#metabolism), [Minimalism](postwar-postmodern.md#minimalism), [High-Tech Architecture](postwar-postmodern.md#high-tech-architecture), [Brazilian Tropical Modernism](modern-movements.md#brazilian-tropical-modernism)  
 **Contrasts with:** [Rococo](historic.md#rococo), [Memphis](postwar-postmodern.md#memphis), [Postmodernism](postwar-postmodern.md#postmodernism), [Cottagecore](lifestyle-aesthetics.md#cottagecore)  
 **Blends well with:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Minimalism](postwar-postmodern.md#minimalism), [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Stencil](techniques-type.md#stencil)
 
@@ -540,7 +540,7 @@ Abstract painting engineered to act on the viewer's eye: precise geometric patte
 
 **Influenced by:** [Bauhaus](modern-movements.md#bauhaus), [Constructivism](modern-movements.md#constructivism), [De Stijl](modern-movements.md#de-stijl), [Hard-edge Painting](postwar-postmodern.md#hard-edge)  
 **Influenced:** [Psychedelic](postwar-postmodern.md#psychedelic), [Neo-Geo](postwar-postmodern.md#neo-geo), [Generative Art](digital-ui.md#generative-art)  
-**Related:** [Hard-edge Painting](postwar-postmodern.md#hard-edge), [Pop Art](postwar-postmodern.md#pop-art), [Space Age](postwar-postmodern.md#space-age)  
+**Related:** [Hard-edge Painting](postwar-postmodern.md#hard-edge), [Pop Art](postwar-postmodern.md#pop-art), [Space Age](postwar-postmodern.md#space-age), [Japanese postwar graphic design](modern-movements.md#japanese-postwar-graphic-design), [Brazilian Tropical Modernism](modern-movements.md#brazilian-tropical-modernism)  
 **Contrasts with:** [Arts and Crafts](modern-movements.md#arts-and-crafts), [Wabi-sabi](world-traditions.md#wabi-sabi), [Watercolour](techniques-type.md#watercolor)  
 **Blends well with:** [Space Age](postwar-postmodern.md#space-age), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Generative Art](digital-ui.md#generative-art), [Duotone](techniques-type.md#duotone)
 
@@ -601,7 +601,7 @@ Art that took its subjects and techniques from mass culture: ads, comics, packag
 **Cultural note:** Appropriating trademarks and comic panels raised real credit and copyright questions (comic artists were often uncredited); credit sources and avoid copying living artists' work.  
 
 **Influenced by:** [Dada](modern-movements.md#dada), [Surrealism](modern-movements.md#surrealism), [Collage](techniques-type.md#collage), [Comic Book Style](techniques-type.md#comic-book)  
-**Influenced:** [Psychedelic](postwar-postmodern.md#psychedelic), [Postmodernism](postwar-postmodern.md#postmodernism), [Neo-Geo](postwar-postmodern.md#neo-geo), [Lowbrow](postwar-postmodern.md#lowbrow), [Corporate Memphis](digital-ui.md#corporate-memphis)  
+**Influenced:** [Psychedelic](postwar-postmodern.md#psychedelic), [Postmodernism](postwar-postmodern.md#postmodernism), [Neo-Geo](postwar-postmodern.md#neo-geo), [Lowbrow](postwar-postmodern.md#lowbrow), [Corporate Memphis](digital-ui.md#corporate-memphis), [Superflat](postwar-postmodern.md#superflat)  
 **Related:** [Op Art](postwar-postmodern.md#op-art), [Kitsch](postwar-postmodern.md#kitsch), [Halftone](techniques-type.md#halftone), [Comic Book Style](techniques-type.md#comic-book)  
 **Contrasts with:** [Minimalism](postwar-postmodern.md#minimalism), [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Wabi-sabi](world-traditions.md#wabi-sabi)  
 **Blends well with:** [Halftone](techniques-type.md#halftone), [Risograph Print](techniques-type.md#risograph), [Comic Book Style](techniques-type.md#comic-book), [Y2K Aesthetic](digital-ui.md#y2k), [Memphis](postwar-postmodern.md#memphis)
@@ -726,7 +726,7 @@ Abstract painting of flat, evenly applied colour areas with crisp, clean boundar
 **Influenced by:** [De Stijl](modern-movements.md#de-stijl), [Bauhaus](modern-movements.md#bauhaus), [Suprematism](modern-movements.md#suprematism), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international)  
 **Influenced:** [Minimalism](postwar-postmodern.md#minimalism), [Op Art](postwar-postmodern.md#op-art), [Supergraphics](postwar-postmodern.md#supergraphics), [Flat Design](digital-ui.md#flat-design)  
 **Related:** [Minimalism](postwar-postmodern.md#minimalism), [Op Art](postwar-postmodern.md#op-art), [Supergraphics](postwar-postmodern.md#supergraphics)  
-**Contrasts with:** [Psychedelic](postwar-postmodern.md#psychedelic), [Grunge Typography](postwar-postmodern.md#grunge-typography), [Watercolour](techniques-type.md#watercolor)  
+**Contrasts with:** [Psychedelic](postwar-postmodern.md#psychedelic), [Grunge Typography](postwar-postmodern.md#grunge-typography), [Watercolour](techniques-type.md#watercolor), [Ebru (Turkish marbling)](world-traditions.md#ebru)  
 **Blends well with:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Supergraphics](postwar-postmodern.md#supergraphics), [Mid-Century Modern](postwar-postmodern.md#mid-century-modern), [Flat Illustration](techniques-type.md#flat-illustration)
 
 **Blend treatments**
@@ -787,7 +787,7 @@ An extreme reduction of art to simple geometric units, industrial materials and 
 **Influenced by:** [De Stijl](modern-movements.md#de-stijl), [Suprematism](modern-movements.md#suprematism), [Constructivism](modern-movements.md#constructivism), [Bauhaus](modern-movements.md#bauhaus), [Hard-edge Painting](postwar-postmodern.md#hard-edge)  
 **Influenced:** [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Flat Design](digital-ui.md#flat-design), [Neo-Geo](postwar-postmodern.md#neo-geo), [Japandi](lifestyle-aesthetics.md#japandi)  
 **Related:** [Hard-edge Painting](postwar-postmodern.md#hard-edge), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Editorial Minimal](postwar-postmodern.md#editorial-minimal)  
-**Contrasts with:** [Memphis](postwar-postmodern.md#memphis), [Psychedelic](postwar-postmodern.md#psychedelic), [Baroque](historic.md#baroque), [Kitsch](postwar-postmodern.md#kitsch)  
+**Contrasts with:** [Memphis](postwar-postmodern.md#memphis), [Psychedelic](postwar-postmodern.md#psychedelic), [Baroque](historic.md#baroque), [Kitsch](postwar-postmodern.md#kitsch), [Lai Thai](world-traditions.md#lai-thai), [Khmer Angkor relief and ornament](world-traditions.md#khmer-angkor), [Iznik and Ottoman court ornament](world-traditions.md#iznik-ottoman), [Mexican Muralism](modern-movements.md#mexican-muralism), [Mesoamerican glyphic and codex art](world-traditions.md#mesoamerican-glyphic), [Ethiopian manuscript and church painting](world-traditions.md#ethiopian-manuscript-art)  
 **Blends well with:** [Japandi](lifestyle-aesthetics.md#japandi), [Wabi-sabi](world-traditions.md#wabi-sabi), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Brutalism (architecture)](postwar-postmodern.md#brutalism-architecture)
 
 **Blend treatments**
@@ -972,7 +972,7 @@ Concert posters, album art and light shows from the 1960s counterculture that tr
 **Influenced by:** [Art Nouveau](modern-movements.md#art-nouveau), [Op Art](postwar-postmodern.md#op-art), [Pop Art](postwar-postmodern.md#pop-art), [Surrealism](modern-movements.md#surrealism), [Vienna Secession](modern-movements.md#vienna-secession)  
 **Influenced:** [Lowbrow](postwar-postmodern.md#lowbrow), [Punk DIY](postwar-postmodern.md#punk-diy), [Vaporwave](digital-ui.md#vaporwave), [Synthwave](digital-ui.md#synthwave)  
 **Related:** [Op Art](postwar-postmodern.md#op-art), [Pop Art](postwar-postmodern.md#pop-art), [Lowbrow](postwar-postmodern.md#lowbrow)  
-**Contrasts with:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Minimalism](postwar-postmodern.md#minimalism), [Editorial Minimal](postwar-postmodern.md#editorial-minimal)  
+**Contrasts with:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Minimalism](postwar-postmodern.md#minimalism), [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Kamon (Japanese family crests)](world-traditions.md#kamon), [Japanese postwar graphic design](modern-movements.md#japanese-postwar-graphic-design), [Chinese window lattice](world-traditions.md#chinese-paper-architecture-lattice)  
 **Blends well with:** [Art Nouveau](modern-movements.md#art-nouveau), [Risograph Print](techniques-type.md#risograph), [Lowbrow](postwar-postmodern.md#lowbrow), [Collage](techniques-type.md#collage)
 
 **Blend treatments**
@@ -1156,7 +1156,7 @@ Late-modern architecture that celebrated engineering: structure, ducts, lifts an
 **Influenced by:** [Bauhaus](modern-movements.md#bauhaus), [Constructivism](modern-movements.md#constructivism), [Space Age](postwar-postmodern.md#space-age), [Brutalism (architecture)](postwar-postmodern.md#brutalism-architecture)  
 **Influenced:** [Deconstructivism](postwar-postmodern.md#deconstructivism), [Blueprint](techniques-type.md#blueprint), [Isometric Illustration](techniques-type.md#isometric)  
 **Related:** [Brutalism (architecture)](postwar-postmodern.md#brutalism-architecture), [Metabolism](postwar-postmodern.md#metabolism), [Blueprint](techniques-type.md#blueprint)  
-**Contrasts with:** [Postmodernism](postwar-postmodern.md#postmodernism), [Arts and Crafts](modern-movements.md#arts-and-crafts), [Wabi-sabi](world-traditions.md#wabi-sabi)  
+**Contrasts with:** [Postmodernism](postwar-postmodern.md#postmodernism), [Arts and Crafts](modern-movements.md#arts-and-crafts), [Wabi-sabi](world-traditions.md#wabi-sabi), [Kintsugi](world-traditions.md#kintsugi), [Shibori](world-traditions.md#shibori), [Sashiko and Boro](world-traditions.md#sashiko-boro)  
 **Blends well with:** [Blueprint](techniques-type.md#blueprint), [Isometric Illustration](techniques-type.md#isometric), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Minimalism](postwar-postmodern.md#minimalism)
 
 **Blend treatments**
@@ -1340,7 +1340,7 @@ The anti-professional graphics of the punk scene: photocopied flyers, zines and 
 **Influenced by:** [Dada](modern-movements.md#dada), [Collage](techniques-type.md#collage), [Pop Art](postwar-postmodern.md#pop-art)  
 **Influenced:** [Grunge Typography](postwar-postmodern.md#grunge-typography), [New Wave Typography](postwar-postmodern.md#new-wave-typography), [Neo-Brutalism](digital-ui.md#neo-brutalism), [Scrapbook](lifestyle-aesthetics.md#scrapbook)  
 **Related:** [Collage](techniques-type.md#collage), [Stencil](techniques-type.md#stencil), [Grunge Typography](postwar-postmodern.md#grunge-typography)  
-**Contrasts with:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Luxury Typography](techniques-type.md#luxury-typography)  
+**Contrasts with:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Luxury Typography](techniques-type.md#luxury-typography), [Tezhip (Ottoman illumination)](world-traditions.md#tezhip)  
 **Blends well with:** [Risograph Print](techniques-type.md#risograph), [Halftone](techniques-type.md#halftone), [Collage](techniques-type.md#collage), [Stencil](techniques-type.md#stencil)
 
 **Blend treatments**
@@ -1401,7 +1401,7 @@ A California-born art scene that drew on hot rods, underground comics, tattoo, s
 
 **Influenced by:** [Comic Book Style](techniques-type.md#comic-book), [Surrealism](modern-movements.md#surrealism), [Pop Art](postwar-postmodern.md#pop-art), [Psychedelic](postwar-postmodern.md#psychedelic), [Kitsch](postwar-postmodern.md#kitsch)  
 **Influenced:** [Kawaii](lifestyle-aesthetics.md#kawaii), [Graffiti Writing](techniques-type.md#graffiti), [Cybercore](digital-ui.md#cybercore)  
-**Related:** [Kitsch](postwar-postmodern.md#kitsch), [Comic Book Style](techniques-type.md#comic-book), [Graffiti Writing](techniques-type.md#graffiti)  
+**Related:** [Kitsch](postwar-postmodern.md#kitsch), [Comic Book Style](techniques-type.md#comic-book), [Graffiti Writing](techniques-type.md#graffiti), [Superflat](postwar-postmodern.md#superflat)  
 **Contrasts with:** [Minimalism](postwar-postmodern.md#minimalism), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Editorial Minimal](postwar-postmodern.md#editorial-minimal)  
 **Blends well with:** [Comic Book Style](techniques-type.md#comic-book), [Kitsch](postwar-postmodern.md#kitsch), [Psychedelic](postwar-postmodern.md#psychedelic), [Kawaii](lifestyle-aesthetics.md#kawaii)
 
@@ -1463,7 +1463,7 @@ A Milan design collective that threw out good taste: furniture and objects built
 **Influenced by:** [Italian Radical Design](postwar-postmodern.md#radical-design), [Pop Art](postwar-postmodern.md#pop-art), [Art Deco](modern-movements.md#art-deco), [Kitsch](postwar-postmodern.md#kitsch), [Postmodernism](postwar-postmodern.md#postmodernism)  
 **Influenced:** [Corporate Memphis](digital-ui.md#corporate-memphis), [New Wave Typography](postwar-postmodern.md#new-wave-typography), [Y2K Aesthetic](digital-ui.md#y2k)  
 **Related:** [Postmodernism](postwar-postmodern.md#postmodernism), [Italian Radical Design](postwar-postmodern.md#radical-design), [New Wave Typography](postwar-postmodern.md#new-wave-typography)  
-**Contrasts with:** [Minimalism](postwar-postmodern.md#minimalism), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Japandi](lifestyle-aesthetics.md#japandi)  
+**Contrasts with:** [Minimalism](postwar-postmodern.md#minimalism), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Japandi](lifestyle-aesthetics.md#japandi), [Ethiopian manuscript and church painting](world-traditions.md#ethiopian-manuscript-art)  
 **Blends well with:** [Pop Art](postwar-postmodern.md#pop-art), [Risograph Print](techniques-type.md#risograph), [Vaporwave](digital-ui.md#vaporwave), [Kawaii](lifestyle-aesthetics.md#kawaii)
 
 **Blend treatments**
@@ -1645,7 +1645,7 @@ Early-1990s editorial typography that treated text as image: distressed, layered
 **Influenced by:** [Punk DIY](postwar-postmodern.md#punk-diy), [New Wave Typography](postwar-postmodern.md#new-wave-typography), [Dada](modern-movements.md#dada), [Collage](techniques-type.md#collage)  
 **Influenced:** [Brutalist Web Design](digital-ui.md#brutalist-web), [Neo-Brutalism](digital-ui.md#neo-brutalism)  
 **Related:** [New Wave Typography](postwar-postmodern.md#new-wave-typography), [Deconstructivism](postwar-postmodern.md#deconstructivism), [Punk DIY](postwar-postmodern.md#punk-diy)  
-**Contrasts with:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Luxury Typography](techniques-type.md#luxury-typography)  
+**Contrasts with:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Luxury Typography](techniques-type.md#luxury-typography), [Kamon (Japanese family crests)](world-traditions.md#kamon), [Japanese postwar graphic design](modern-movements.md#japanese-postwar-graphic-design), [Wagara (traditional Japanese patterns)](world-traditions.md#wagara), [Chinese window lattice](world-traditions.md#chinese-paper-architecture-lattice)  
 **Blends well with:** [Collage](techniques-type.md#collage), [Halftone](techniques-type.md#halftone), [Punk DIY](postwar-postmodern.md#punk-diy), [Mixed Media](techniques-type.md#mixed-media)
 
 **Blend treatments**
@@ -1658,6 +1658,67 @@ Early-1990s editorial typography that treated text as image: distressed, layered
 | [Mixed Media](techniques-type.md#mixed-media) | typographic layering | paint, fabric and object layers | Scan paint and paper layers; set grunge type into them as one more material. | 50/50 |
 
 Sources: [2014 AIGA Medalist: David Carson (AIGA)](https://www.aiga.org/membership-community/aiga-awards/2014-aiga-medalist-david-carson) · [David Carson lecture announcement (Cooper Hewitt collection)](https://collection.cooperhewitt.org/objects/18651367)
+
+<a id="superflat"></a>
+### Superflat
+
+`superflat` · movement · 2000 – now (Named by Takashi Murakami in his 2000 manifesto and the touring 'Superflat' exhibition he curated; anticipated by his 1990s work such as 727 (1996). Deliberately left undefined so it can keep growing.) · also Super flat, Japanese Neo-Pop
+
+A movement launched by Takashi Murakami that flattens two things at once: pictorial space, echoing Edo painting and Nihonga, and the line between fine art and anime, manga and consumer goods. Glossy, outlined, candy-coloured images often hide anxieties about postwar Japanese culture.
+
+**Places:** Tokyo  
+**People:** Takashi Murakami; Chiho Aoshima; Aya Takano; Yoshitomo Nara; Keiichi Tanaami  
+**Institutions:** Kaikai Kiki Co. (Murakami's studio and gallery)  
+**Works to study:** Takashi Murakami, 727, 1996 (acrylic, three panels; Mr. DOB riding a Hokusai-like wave); 'Superflat' exhibition, 2000, curated by Murakami; Takashi Murakami, Blue Flowers & Skulls, 2012
+
+**Principles:** Deny depth: flat colour, flat ground, no single-point perspective; Treat high art, anime, manga and merchandise as one field; Borrow the eye-leading compositions of Edo painters; Use cute surfaces to carry darker critique; Produce at industrial polish, studio-style.
+
+**Signature moves:** an all-over field of repeated smiling or many-eyed motifs in flat candy colours; hard black outlines with no shading on a white or flat ground; a cute surface carrying an unsettling undertone.
+
+**How to make it**
+
+1. Decide what the cute surface is hiding; superflat without an edge is just kawaii.
+2. Set a flat ground: pure white, or one flat mottled colour; remove all perspective cues.
+3. Design an original motif (flower, creature, mascot) from simple closed shapes with a uniform black outline of 1.5-3% of the motif width.
+4. Fill with flat saturated hues from a limited rainbow set; no gradients except a single glossy highlight where needed.
+5. Either repeat the motif edge to edge at varied scales, or isolate one large character centred on the empty ground.
+6. For wide works, split across two to four panels like a screen, letting a wave or stream cross them.
+7. Finish to a factory polish: clean vectors, exact registration, no visible brush.
+
+**It never:** linear perspective and modelled shading; muted or earthy palettes; visible rough brushwork; restraint and empty minimal layouts with no motif.
+
+**Starting colours:** `#fbfaf7` ground (studio white) · `#141414` ink (outline black) · `#e8458b` accent (candy pink) · `#f7d21e` secondary (lemon yellow) · `#2ea3e3` secondary (sky blue) · `#6a3fb5` secondary (grape purple)  
+**Typefaces:** Dela Gothic One for display (free: Dela Gothic One), Very heavy Japanese gothic that reads like a character-goods logo.; M PLUS Rounded 1c for body (free: M PLUS Rounded 1c), Rounded gothic for Japanese and Latin text with a friendly, toy-like tone.  
+**Proportions and system:** outline weight 1.5-3% of motif width, constant around every shape; repeat fields mixing three or four motif sizes (roughly 1x, 2x, 4x); single-character layouts: figure 50-70% of the frame on an empty ground; multi-panel works at about 2:1 to 3:1 overall
+
+| Palette | Type | Composition | Texture and material | Motifs | Motion |
+| --- | --- | --- | --- | --- | --- |
+| pure white or flat mottled grounds, black outlines, candy pink, lemon yellow, sky blue, rainbow sets of flat hues | chunky rounded or heavy gothic display, logo-like wordmarks repeated as pattern | all-over fields of repeated characters or flowers, a central mascot figure on an empty flat ground, wide multi-panel formats like folding screens | acrylic on canvas mounted on board, silkscreen and offset print, glossy fibreglass sculpture, vinyl toys and merchandise | smiling flowers, skulls, big-eyed characters and mascots, Hokusai-style stylised waves, many-eyed creatures | bouncy, looped, anime-style; characters blink and sway, flowers spin, colour pops in on beats |
+
+**Axes:** ornament 6 · geometry 5 · temperature 7 · time 7 · hand 3 · volume 10 · density 8  
+**Mood:** playful, manic, ironic, saccharine, uncanny  
+**Best for:** youth, music and fashion collaborations; art-toy and merchandise design; pop-culture campaigns and launches; editorial about consumer culture  
+**Avoid for:** serious institutional or medical communication; quiet luxury or craft-heritage brands; audiences where its sexualised strand would offend  
+**Prompt terms:** superflat style, flat candy colours with black outlines, smiling flower pattern field, big-eyed mascot on white, Nihonga-style flat ground, multi-panel screen composition, glossy pop surface  
+**Clichés to avoid:** copying Murakami's smiling flower outright; generic kawaii stickers labelled superflat with no edge or idea; rainbow overload with no compositional control  
+**Accessibility:** Saturated pink, yellow and blue fail as text colours on white; keep text black. Dense repeating fields and fast looping animation can overwhelm; offer reduced-motion and quieter text areas.  
+**Cultural note:** Superflat is a named contemporary movement led by a living artist, and its best-known characters and flowers are the property of Murakami and Kaikai Kiki; do not reproduce them or prompt image models to imitate named living artists. Part of the movement deals with otaku sexual imagery; do not carry that strand into general or youth-facing work.  
+
+**Influenced by:** [Pop Art](postwar-postmodern.md#pop-art), [Anime and Manga Style](techniques-type.md#anime-manga), [Ukiyo-e](world-traditions.md#ukiyo-e)  
+**Related:** [Kawaii](lifestyle-aesthetics.md#kawaii), [Lowbrow](postwar-postmodern.md#lowbrow)  
+**Contrasts with:** [Wabi-sabi](world-traditions.md#wabi-sabi), [Old Money / Quiet Luxury](lifestyle-aesthetics.md#quiet-luxury), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international)  
+**Blends well with:** [Pop Art](postwar-postmodern.md#pop-art), [Kawaii](lifestyle-aesthetics.md#kawaii), [Screen Print](techniques-type.md#screen-print), [Y2K Aesthetic](digital-ui.md#y2k)
+
+**Blend treatments**
+
+| With | This style supplies | The other supplies | Treatment | Ratio |
+| --- | --- | --- | --- | --- |
+| [Pop Art](postwar-postmodern.md#pop-art) | anime character language and flat Japanese pictorial space | consumer imagery, repetition and silkscreen production | Pop-art repetition grid filled with original superflat motifs; keep the outlines hard and the colour flat. | 60/40 with superflat as anchor |
+| [Kawaii](lifestyle-aesthetics.md#kawaii) | irony, scale and an undertone of unease | soft cuteness, pastel friendliness and mascot charm | Kawaii characters and palette with superflat's hard outlines and dense all-over repeat; decide how much edge the brand can carry. | 50/50 |
+| [Screen Print](techniques-type.md#screen-print) | the imagery and palette | flat ink layers, registration and a physical print surface | Separate the design into 4-6 flat spot colours plus black outline and print or simulate as layered screens. | 70/30 with superflat as anchor |
+| [Y2K Aesthetic](digital-ui.md#y2k) | character motifs and flat Edo-derived composition | glossy chrome, bubble shapes and early-2000s digital optimism | Use Y2K gloss sparingly as highlights on superflat motifs; keep backgrounds flat to stay superflat rather than 3D. | 70/30 with superflat as anchor |
+
+Sources: [Superflat (Wikipedia)](https://en.wikipedia.org/wiki/Superflat) · [Takashi Murakami: artist overview and analysis (The Art Story)](https://www.theartstory.org/artist-murakami-takashi.htm)
 
 <a id="editorial-minimal"></a>
 ### Editorial Minimal

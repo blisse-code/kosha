@@ -1,0 +1,11 @@
+.ks-dialog { border: var(--border-width-thin) solid var(--dialog-border); border-radius: var(--dialog-radius); background: var(--dialog-background); color: var(--color-ink);
+  box-shadow: var(--dialog-shadow); padding: var(--space-inset-card); max-inline-size: min(36rem, calc(100vw - 2 * var(--space-5))); }
+.ks-dialog::backdrop { background: var(--dialog-scrim); }
+.ks-dialog[open] { animation: ks-dialog-in var(--dialog-duration) var(--motion-easing-enter); }
+@keyframes ks-dialog-in { from { opacity: 0; transform: translateY(8px); } }
+.ks-dialog__head { display: flex; align-items: start; justify-content: space-between; gap: var(--space-5); }
+.ks-dialog__title { margin: 0; font-family: var(--text-heading-3-font-family); font-size: var(--text-heading-3-font-size); line-height: var(--text-heading-3-line-height); }
+.ks-dialog__close { inline-size: var(--size-control-sm); block-size: var(--size-control-sm); border: 0; border-radius: var(--radius-control); background: transparent; color: var(--color-ink); font-size: var(--font-size-lg); cursor: pointer; }
+.ks-dialog__close:focus-visible { outline: var(--focus-width) solid var(--focus-color); outline-offset: var(--focus-offset); }
+.ks-dialog__actions { display: flex; justify-content: end; gap: var(--space-3); margin-block-start: var(--space-stack-lg); }
+@media (prefers-reduced-motion: reduce) { .ks-dialog[open] { animation: none; } }

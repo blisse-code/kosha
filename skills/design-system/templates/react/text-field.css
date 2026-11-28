@@ -1,0 +1,12 @@
+.ks-field { display: grid; gap: var(--space-stack-sm); }
+.ks-field__label { font-family: var(--text-label-font-family); font-size: var(--text-label-font-size); font-weight: var(--text-label-font-weight); color: var(--color-ink); }
+.ks-field__hint { margin: 0; font-size: var(--text-body-sm-font-size); color: var(--color-muted); }
+.ks-field__error { margin: 0; font-size: var(--text-body-sm-font-size); color: var(--color-danger); font-weight: var(--font-weight-medium); }
+.ks-field__input {
+  min-block-size: var(--input-height); padding-inline: var(--space-inset-control);
+  border: var(--border-width-thin) solid var(--input-border); border-radius: var(--input-radius);
+  background: var(--input-background); color: var(--color-ink);
+  font-family: var(--input-text-font-family); font-size: var(--input-text-font-size); line-height: var(--input-text-line-height);
+}
+.ks-field__input:focus-visible { outline: var(--focus-width) solid var(--focus-color); outline-offset: var(--focus-offset); }
+.ks-field[data-invalid] .ks-field__input { border-color: var(--input-border-error); border-width: var(--border-width-thick); }

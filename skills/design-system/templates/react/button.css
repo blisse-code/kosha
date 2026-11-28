@@ -1,0 +1,25 @@
+/* Every value is a token from tokens.css. */
+.ks-button {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--space-3);
+  min-block-size: var(--button-height-md); padding-inline: var(--button-padding-x);
+  border-radius: var(--button-radius); border: var(--border-width-thin) solid transparent;
+  font-family: var(--button-label-font-family); font-size: var(--button-label-font-size);
+  font-weight: var(--button-label-font-weight); line-height: var(--button-label-line-height);
+  letter-spacing: var(--button-label-letter-spacing);
+  cursor: pointer;
+  transition: background-color var(--motion-hover) var(--motion-easing-standard), border-color var(--motion-hover) var(--motion-easing-standard);
+}
+.ks-button--sm { min-block-size: var(--button-height-sm); }
+.ks-button--lg { min-block-size: var(--button-height-lg); }
+.ks-button--primary { background: var(--button-primary-background); color: var(--button-primary-foreground); }
+.ks-button--secondary { background: var(--button-secondary-background); color: var(--button-secondary-foreground); border-color: var(--button-secondary-border); }
+.ks-button--tertiary { background: transparent; color: var(--button-tertiary-foreground); }
+.ks-button--destructive { background: var(--button-destructive-background); color: var(--button-destructive-foreground); }
+.ks-button--secondary:hover:not(:disabled, [aria-disabled="true"]) { border-color: var(--color-ink); }
+.ks-button--primary:hover:not(:disabled, [aria-disabled="true"]) { background: var(--color-accent-ink); }
+.ks-button:focus-visible { outline: var(--focus-width) solid var(--focus-color); outline-offset: var(--focus-offset); }
+.ks-button:disabled { cursor: not-allowed; background: var(--color-surface); color: var(--color-muted); border-color: var(--color-line); }
+.ks-button[aria-disabled="true"] { cursor: progress; }
+.ks-button__spinner { inline-size: 1em; block-size: 1em; border: var(--border-width-thick) solid currentColor; border-inline-end-color: transparent; border-radius: var(--radius-round); animation: ks-spin 800ms linear infinite; }
+@keyframes ks-spin { to { transform: rotate(1turn); } }
+@media (prefers-reduced-motion: reduce) { .ks-button__spinner { animation-duration: 2400ms; } }

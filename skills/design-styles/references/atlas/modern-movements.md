@@ -1,6 +1,6 @@
 # Modern movements (1850–1945)
 
-28 styles, oldest first. Generated from `data/styles.json`; edit the data, not this page. [Back to the index](index.md).
+31 styles, oldest first. Generated from `data/styles.json`; edit the data, not this page. [Back to the index](index.md).
 
 <a id="arts-and-crafts"></a>
 ### Arts and Crafts
@@ -468,9 +468,9 @@ Artists, mainly German, who distorted form and colour to project inner emotion r
 **Cultural note:** Brücke artists borrowed from African and Oceanic objects as 'primitive' sources; avoid repeating that framing.  
 
 **Influenced by:** [Fauvism](modern-movements.md#fauvism), [Impressionism](modern-movements.md#impressionism), [Art Nouveau](modern-movements.md#art-nouveau)  
-**Influenced:** [Dada](modern-movements.md#dada), [Bauhaus](modern-movements.md#bauhaus), [Surrealism](modern-movements.md#surrealism), [Grunge Typography](postwar-postmodern.md#grunge-typography)  
+**Influenced:** [Dada](modern-movements.md#dada), [Bauhaus](modern-movements.md#bauhaus), [Surrealism](modern-movements.md#surrealism), [Grunge Typography](postwar-postmodern.md#grunge-typography), [Mexican Muralism](modern-movements.md#mexican-muralism)  
 **Related:** [Fauvism](modern-movements.md#fauvism), [Woodcut and Linocut](techniques-type.md#woodcut-linocut), [Art Brut](modern-movements.md#art-brut)  
-**Contrasts with:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [De Stijl](modern-movements.md#de-stijl), [Neoclassicism](historic.md#neoclassical)  
+**Contrasts with:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [De Stijl](modern-movements.md#de-stijl), [Neoclassicism](historic.md#neoclassical), [Wagara (traditional Japanese patterns)](world-traditions.md#wagara)  
 **Blends well with:** [Woodcut and Linocut](techniques-type.md#woodcut-linocut), [Risograph Print](techniques-type.md#risograph), [Punk DIY](postwar-postmodern.md#punk-diy)
 
 **Blend treatments**
@@ -649,7 +649,7 @@ Picasso and Braque's break with single-point perspective. They showed objects fr
 **Cultural note:** Early Cubism drew on African masks seen in Paris collections; acknowledge those sources rather than framing them as 'primitive'.  
 
 **Influenced by:** [Impressionism](modern-movements.md#impressionism), [Fauvism](modern-movements.md#fauvism)  
-**Influenced:** [Futurism](modern-movements.md#futurism), [Constructivism](modern-movements.md#constructivism), [Suprematism](modern-movements.md#suprematism), [De Stijl](modern-movements.md#de-stijl), [Art Deco](modern-movements.md#art-deco), [Orphism](modern-movements.md#orphism), [Vorticism](modern-movements.md#vorticism), [Precisionism](modern-movements.md#precisionism)  
+**Influenced:** [Futurism](modern-movements.md#futurism), [Constructivism](modern-movements.md#constructivism), [Suprematism](modern-movements.md#suprematism), [De Stijl](modern-movements.md#de-stijl), [Art Deco](modern-movements.md#art-deco), [Orphism](modern-movements.md#orphism), [Vorticism](modern-movements.md#vorticism), [Precisionism](modern-movements.md#precisionism), [Mexican Muralism](modern-movements.md#mexican-muralism)  
 **Related:** [Orphism](modern-movements.md#orphism), [Collage](techniques-type.md#collage), [Futurism](modern-movements.md#futurism)  
 **Contrasts with:** [Impressionism](modern-movements.md#impressionism), [Rococo](historic.md#rococo), [Flat Design](digital-ui.md#flat-design)  
 **Blends well with:** [Collage](techniques-type.md#collage), [Art Deco](modern-movements.md#art-deco), [Mixed Media](techniques-type.md#mixed-media)
@@ -711,7 +711,7 @@ An Italian avant-garde that worshipped speed, machines, cities and violence, and
 
 **Influenced by:** [Cubism](modern-movements.md#cubism), [Pointillism](modern-movements.md#pointillism), [Impressionism](modern-movements.md#impressionism)  
 **Influenced:** [Constructivism](modern-movements.md#constructivism), [Dada](modern-movements.md#dada), [Vorticism](modern-movements.md#vorticism), [Art Deco](modern-movements.md#art-deco), [Suprematism](modern-movements.md#suprematism)  
-**Related:** [Cubism](modern-movements.md#cubism), [Vorticism](modern-movements.md#vorticism), [Orphism](modern-movements.md#orphism)  
+**Related:** [Cubism](modern-movements.md#cubism), [Vorticism](modern-movements.md#vorticism), [Orphism](modern-movements.md#orphism), [Mexican Muralism](modern-movements.md#mexican-muralism)  
 **Contrasts with:** [Arts and Crafts](modern-movements.md#arts-and-crafts), [Wabi-sabi](world-traditions.md#wabi-sabi), [Impressionism](modern-movements.md#impressionism)  
 **Blends well with:** [Streamline Moderne](modern-movements.md#streamline-moderne), [Constructivism](modern-movements.md#constructivism), [New Wave Typography](postwar-postmodern.md#new-wave-typography)
 
@@ -772,7 +772,7 @@ A luxurious, glamorous modern style named after the 1925 Paris decorative arts e
 
 **Influenced by:** [Cubism](modern-movements.md#cubism), [Vienna Secession](modern-movements.md#vienna-secession), [Art Nouveau](modern-movements.md#art-nouveau), [Futurism](modern-movements.md#futurism), [Neoclassicism](historic.md#neoclassical)  
 **Influenced:** [Streamline Moderne](modern-movements.md#streamline-moderne), [Mid-Century Modern](postwar-postmodern.md#mid-century-modern), [Luxury Typography](techniques-type.md#luxury-typography)  
-**Related:** [Streamline Moderne](modern-movements.md#streamline-moderne), [Vienna Secession](modern-movements.md#vienna-secession)  
+**Related:** [Streamline Moderne](modern-movements.md#streamline-moderne), [Vienna Secession](modern-movements.md#vienna-secession), [Vietnamese lacquer painting](world-traditions.md#vietnamese-lacquer)  
 **Contrasts with:** [Arts and Crafts](modern-movements.md#arts-and-crafts), [Brutalism (architecture)](postwar-postmodern.md#brutalism-architecture), [Grunge Typography](postwar-postmodern.md#grunge-typography)  
 **Blends well with:** [Luxury Typography](techniques-type.md#luxury-typography), [Streamline Moderne](modern-movements.md#streamline-moderne), [Editorial Minimal](postwar-postmodern.md#editorial-minimal)
 
@@ -892,8 +892,8 @@ Russian artists who rejected art for art's sake after 1917 and treated the artis
 **Cultural note:** Imagery carries Soviet revolutionary politics; use the formal language without casual hammer-and-sickle symbolism.  
 
 **Influenced by:** [Cubism](modern-movements.md#cubism), [Futurism](modern-movements.md#futurism), [Suprematism](modern-movements.md#suprematism)  
-**Influenced:** [Bauhaus](modern-movements.md#bauhaus), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [De Stijl](modern-movements.md#de-stijl), [Bauhaus Typography](techniques-type.md#bauhaus-typography), [Punk DIY](postwar-postmodern.md#punk-diy)  
-**Related:** [Suprematism](modern-movements.md#suprematism), [Dada](modern-movements.md#dada), [Collage](techniques-type.md#collage)  
+**Influenced:** [Bauhaus](modern-movements.md#bauhaus), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [De Stijl](modern-movements.md#de-stijl), [Bauhaus Typography](techniques-type.md#bauhaus-typography), [Punk DIY](postwar-postmodern.md#punk-diy), [Japanese postwar graphic design](modern-movements.md#japanese-postwar-graphic-design), [Brazilian Tropical Modernism](modern-movements.md#brazilian-tropical-modernism)  
+**Related:** [Suprematism](modern-movements.md#suprematism), [Dada](modern-movements.md#dada), [Collage](techniques-type.md#collage), [Mexican Muralism](modern-movements.md#mexican-muralism)  
 **Contrasts with:** [Art Nouveau](modern-movements.md#art-nouveau), [Rococo](historic.md#rococo), [Impressionism](modern-movements.md#impressionism)  
 **Blends well with:** [Halftone](techniques-type.md#halftone), [Duotone](techniques-type.md#duotone), [Bauhaus Typography](techniques-type.md#bauhaus-typography)
 
@@ -1192,7 +1192,7 @@ A Dutch group that wanted a universal visual language after WWI. It reduced form
 **Accessibility:** Saturated yellow on white fails contrast; never carry text on yellow without a dark colour.  
 
 **Influenced by:** [Cubism](modern-movements.md#cubism)  
-**Influenced:** [Bauhaus](modern-movements.md#bauhaus), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Minimalism](postwar-postmodern.md#minimalism), [Bento Grid](digital-ui.md#bento-grid)  
+**Influenced:** [Bauhaus](modern-movements.md#bauhaus), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Minimalism](postwar-postmodern.md#minimalism), [Bento Grid](digital-ui.md#bento-grid), [Brazilian Tropical Modernism](modern-movements.md#brazilian-tropical-modernism)  
 **Related:** [Suprematism](modern-movements.md#suprematism), [Constructivism](modern-movements.md#constructivism)  
 **Contrasts with:** [Art Nouveau](modern-movements.md#art-nouveau), [Rococo](historic.md#rococo), [Psychedelic](postwar-postmodern.md#psychedelic)  
 **Blends well with:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Bauhaus](modern-movements.md#bauhaus), [Bento Grid](digital-ui.md#bento-grid)
@@ -1252,9 +1252,9 @@ A German school that joined art, craft and industry to design for modern mass pr
 **Accessibility:** Lowercase-only and all-geometric letters can be ambiguous (I/l/1); choose a sans with clear distinctions.  
 
 **Influenced by:** [Arts and Crafts](modern-movements.md#arts-and-crafts), [De Stijl](modern-movements.md#de-stijl), [Constructivism](modern-movements.md#constructivism), [Expressionism](modern-movements.md#expressionism)  
-**Influenced:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Mid-Century Modern](postwar-postmodern.md#mid-century-modern), [Minimalism](postwar-postmodern.md#minimalism), [Ulm School (HfG Ulm)](modern-movements.md#ulm-school), [Flat Design](digital-ui.md#flat-design)  
+**Influenced:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Mid-Century Modern](postwar-postmodern.md#mid-century-modern), [Minimalism](postwar-postmodern.md#minimalism), [Ulm School (HfG Ulm)](modern-movements.md#ulm-school), [Flat Design](digital-ui.md#flat-design), [Japanese postwar graphic design](modern-movements.md#japanese-postwar-graphic-design)  
 **Related:** [Bauhaus Typography](techniques-type.md#bauhaus-typography), [De Stijl](modern-movements.md#de-stijl)  
-**Contrasts with:** [Art Nouveau](modern-movements.md#art-nouveau), [Victorian](historic.md#victorian), [Rococo](historic.md#rococo)  
+**Contrasts with:** [Art Nouveau](modern-movements.md#art-nouveau), [Victorian](historic.md#victorian), [Rococo](historic.md#rococo), [Lai Thai](world-traditions.md#lai-thai), [Iznik and Ottoman court ornament](world-traditions.md#iznik-ottoman)  
 **Blends well with:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Mid-Century Modern](postwar-postmodern.md#mid-century-modern), [Editorial Minimal](postwar-postmodern.md#editorial-minimal)
 
 **Blend treatments**
@@ -1266,6 +1266,66 @@ A German school that joined art, craft and industry to design for modern mass pr
 | [Editorial Minimal](postwar-postmodern.md#editorial-minimal) | geometric shapes and primaries as accents | white space, quiet grid and serif-plus-sans pairing | Editorial-minimal leads; place one Bauhaus shape cluster or a heavy rule system per page. | 30/70 with editorial-minimal as anchor |
 
 Sources: [The Bauhaus, 1919-1933 (The Met, Heilbrunn Timeline)](https://www.metmuseum.org/essays/the-bauhaus-1919-1933) · [Bauhaus (Britannica)](https://www.britannica.com/topic/Bauhaus)
+
+<a id="mexican-muralism"></a>
+### Mexican Muralism
+
+`mexican-muralism` · movement · 1921 – 1950 (Launched by the Ministry of Public Education under José Vasconcelos from 1921, with the first walls at the Escuela Nacional Preparatoria in 1922; usually closed around 1950, though major late works (Siqueiros's Polyforum) followed. Its influence carried into New Deal murals and Chicano muralism.) · also muralismo mexicano, Mexican mural movement, Los Tres Grandes
+
+State-funded wall painting in post-revolutionary Mexico that put national history, Indigenous heritage, labour and revolution onto public buildings for a largely non-reading public. Led by Rivera, Orozco and Siqueiros, it fused Renaissance fresco with modernist form, and favoured monumental, muscular figures in earthy colour.
+
+**Places:** Mexico City; Chapingo, State of Mexico; Detroit and California, USA  
+**People:** Diego Rivera; José Clemente Orozco; David Alfaro Siqueiros; José Vasconcelos; Jean Charlot; Aurora Reyes Flores; Rufino Tamayo  
+**Institutions:** Secretaría de Educación Pública (SEP); Union of Revolutionary Technical Workers, Painters and Sculptors (1922); Escuela Nacional Preparatoria (San Ildefonso)  
+**Works to study:** Rivera, Ministry of Public Education frescoes (begun 1923); Rivera, History of Mexico, National Palace (1929-1935); Rivera, Detroit Industry Murals, Detroit Institute of Arts (1932-1933); Orozco, Catharsis, Palacio de Bellas Artes (1934-1935)
+
+**Principles:** Art belongs on public walls, not in the private market; Tell the nation's story so that anyone can read it without text; Honour Indigenous heritage, workers and peasants as protagonists; Let the architecture shape the composition: arches, stairwells and vaults become the frame; Choose a political position and paint it openly.
+
+**Signature moves:** monumental, muscular figures of workers and peasants crowding the picture plane; history read in bands or registers that wrap around the architecture; an earthy fresco palette of terracotta, ochre, green and indigo on lime plaster.
+
+**How to make it**
+
+1. Begin with the wall, not a rectangle: map doors, windows, arches and sightlines, and let them set the frame and the main axes.
+2. Write the story first: who are the protagonists, what history or struggle is shown, what does the viewer leave believing?
+3. Block the composition in bands or registers, placing the largest figures low and near, crowds and machines behind.
+4. Draw full-size cartoons and transfer them to the wall before painting.
+5. Paint in true fresco (pigment into wet lime plaster, section by section) or with durable mural paint; keep the palette earthy with one deep blue.
+6. Model figures with strong volume and simple, sculptural light, avoiding fine ornament.
+7. In print or screen, translate it to bold silhouettes and 3-5 flat earthy colours, with a heavy grotesque for headlines.
+
+**It never:** decorative abstraction with no story; pastel or neon palettes; small, intimate easel scale; neutrality about its subject; glossy luxury finishes.
+
+**Starting colours:** `#ece3d0` ground (lime plaster) · `#2b2420` ink (umber shadow) · `#b4442c` accent (terracotta red) · `#c58a2c` secondary (ochre) · `#4f6b3a` secondary (maize-leaf green) · `#2f4a7a` signal (deep indigo)  
+**Typefaces:** Archivo Black for display (free: Archivo Black), Heavy grotesque for slogans and headlines, a modern choice for public, political messaging; muralism itself is painted and has no typeface.; Libre Franklin for body (free: Libre Franklin), Sturdy American-gothic-derived sans for clear, public-facing text.  
+**Proportions and system:** foreground figures larger than life; the largest figure about 1/3 of the wall height; narrative bands of roughly equal height, stacked 2-4 high; fresco worked in daily patches sized to what can be painted while the plaster is wet
+
+| Palette | Type | Composition | Texture and material | Motifs | Motion |
+| --- | --- | --- | --- | --- | --- |
+| lime-plaster cream, terracotta and earth red, ochre, maize and leaf green, deep indigo, umber shadow | painted banners and ribbons within the image, heavy condensed grotesques in posters and print that grew alongside | dense, crowded narrative fields, registers and bands reading as history, monumental foreground figures, compositions bent around doors, arches and vaults, dramatic diagonals and foreshortening | true fresco on wet lime plaster, visible brush strokes, industrial lacquers and airbrush (Siqueiros), mosaic and relief on exteriors | workers and machines, peasants, maize and land, Indigenous history and the conquest, revolutionary leaders and crowds, suffering and social critique (Orozco) | slow, panoramic pans across a wall; scale shifts from crowd to single figure; no playful bounce |
+
+**Axes:** ornament 5 · geometry 4 · temperature 8 · time 4 · hand 9 · volume 9 · density 8  
+**Mood:** heroic, committed, earnest, dramatic, communal  
+**Best for:** civic, public-sector and cultural campaigns; museum and education storytelling; large-scale environmental graphics and wall art; labour, cooperative and community organisations  
+**Avoid for:** luxury and quiet-luxury brands; neutral corporate communication where politics would mislead; small-scale UI components  
+**Prompt terms:** Mexican muralism fresco, monumental workers and peasants, earthy terracotta and ochre fresco, 1930s mural, Rivera-style crowd composition, political public wall painting, lime plaster texture, muscular heroic figures, history told in bands  
+**Clichés to avoid:** Frida Kahlo face plus marigolds as shorthand for 'Mexican art'; corporate mural that borrows the heroic workers but drops the politics; calla lilies everywhere; stock 'Aztec' patterns pasted around the edges  
+**Accessibility:** Dense murals carry no text hierarchy; when used behind copy, add a solid panel. Earth red on cream is about 4.3:1, so use it for large type only. Murals with violent imagery (Orozco) need content warnings in some contexts.  
+**Cultural note:** Muralism is a political art of a real revolution; using its heroic workers to sell products without its convictions empties it. Murals often include Indigenous history and pre-Hispanic deities: depict Indigenous people as living communities, not exotic decoration, and avoid copying deity imagery. Credit the muralists and the walls by name, and for new public murals commission Mexican and Chicano muralists, who still practise this tradition.  
+
+**Influenced by:** [Renaissance](historic.md#renaissance), [Cubism](modern-movements.md#cubism), [Expressionism](modern-movements.md#expressionism), [Mesoamerican glyphic and codex art](world-traditions.md#mesoamerican-glyphic)  
+**Related:** [Constructivism](modern-movements.md#constructivism), [Futurism](modern-movements.md#futurism), [Otomi tenango embroidery](world-traditions.md#mexican-folk-otomi), [Brazilian Tropical Modernism](modern-movements.md#brazilian-tropical-modernism)  
+**Contrasts with:** [Minimalism](postwar-postmodern.md#minimalism), [Rococo](historic.md#rococo), [Old Money / Quiet Luxury](lifestyle-aesthetics.md#quiet-luxury)  
+**Blends well with:** [Screen Print](techniques-type.md#screen-print), [Woodcut and Linocut](techniques-type.md#woodcut-linocut), [Constructivism](modern-movements.md#constructivism)
+
+**Blend treatments**
+
+| With | This style supplies | The other supplies | Treatment | Ratio |
+| --- | --- | --- | --- | --- |
+| [Screen Print](techniques-type.md#screen-print) | heroic figures, narrative and an earthy palette | flat layered colour and reproducible poster format | Reduce a mural composition to 3-4 flat earthy screens with a heavy headline; keep the figures monumental. | 60/40 with muralism as anchor |
+| [Woodcut and Linocut](techniques-type.md#woodcut-linocut) | subject matter, scale of ambition and colour | carved black line and print texture | Cut the figures in bold black line and add one or two earthy colour blocks; text in carved or heavy grotesque letters. | 50/50 |
+| [Constructivism](modern-movements.md#constructivism) | warm, figurative storytelling and Indigenous and agrarian themes | diagonals, photomontage energy and red-black graphic structure | Use constructivist diagonals and type bars as the frame for muralist figures; keep the warm earth palette instead of pure red-black. | 60/40 with muralism as anchor |
+
+Sources: [Detroit Industry Murals, Detroit Institute of Arts (US National Park Service)](https://www.nps.gov/places/detroit-industry-murals-detroit-institute-of-arts.htm) · [Mexican Muralism movement overview (The Art Story)](https://www.theartstory.org/movement/mexican-muralism/) · [Mexican muralism (Wikipedia)](https://en.wikipedia.org/wiki/Mexican_muralism)
 
 <a id="neue-sachlichkeit"></a>
 ### Neue Sachlichkeit (New Objectivity)
@@ -1509,6 +1569,66 @@ A late branch of Art Deco in Depression-era America. Industrial designers wrappe
 
 Sources: [Design, 1925-50 (The Met, Heilbrunn Timeline)](https://www.metmuseum.org/en/essays/design-1925-50) · [Fast as a Silver Bullet (Cooper Hewitt)](https://www.cooperhewitt.org/2013/05/17/fast-as-a-silver-bullet/)
 
+<a id="brazilian-tropical-modernism"></a>
+### Brazilian Tropical Modernism
+
+`brazilian-tropical-modernism` · movement · 1936 – 1986 (From the Ministry of Education and Health in Rio (designed from 1936, completed 1943) and Pampulha (1943), through MoMA's Brazil Builds (1943), Brasília (capital from 1960), São Paulo's Grupo Ruptura (1952) and the Neo-Concrete Manifesto (1959), to Lina Bo Bardi's MASP (1968) and SESC Pompéia (1977-1986). 'Tropical modernism' is a later umbrella label; the parts had their own names and disputes.) · also Brazilian modernism, Carioca school, Brazilian modernist architecture, Brazilian concrete and neo-concrete art
+
+Mid-century Brazil's own modernism: free-curving reinforced-concrete buildings by Niemeyer and Costa, Burle Marx's abstract gardens and pavements of native plants, Lina Bo Bardi's raw concrete civic spaces rooted in popular craft, and concrete and neo-concrete art that turned strict geometry towards colour, body and feeling.
+
+**Places:** Rio de Janeiro; São Paulo; Belo Horizonte (Pampulha); Brasília  
+**People:** Oscar Niemeyer; Lúcio Costa; Roberto Burle Marx; Lina Bo Bardi; Cândido Portinari; Lygia Clark; Hélio Oiticica; Lygia Pape; Waldemar Cordeiro  
+**Institutions:** Ministry of Education and Health, Rio de Janeiro; São Paulo Museum of Art (MASP); São Paulo Museum of Modern Art (first Ruptura show, 1952); Museum of Modern Art, New York (Brazil Builds, 1943)  
+**Works to study:** Church of Saint Francis of Assisi, Pampulha (Niemeyer, with Portinari azulejos and Burle Marx gardens, 1943); Avenida Atlântica pavement, Copacabana (Burle Marx, 1970); MASP with its glass easels (Bo Bardi, 1968); SESC Pompéia, São Paulo (Bo Bardi, 1977-1986)
+
+**Principles:** Use modernist structure, but curve it and colour it for the place; Make landscape an equal partner: native plants, abstract beds, patterned pavements; Let art live in the building: tile murals, gardens and sculpture integrated from the start; Leave concrete raw and honest; celebrate public, shared space; Start from geometry, then let colour and the viewer's body loosen it.
+
+**Signature moves:** a free curve of white or raw concrete set against massed tropical green; large biomorphic shapes in gardens and pavements, used like abstract painting; one strong civic colour (red frame, blue tile, yellow plane) on otherwise raw material.
+
+**How to make it**
+
+1. Begin with a rational frame: a column grid or a long slab on slender columns, or a strict geometric field for graphic work.
+2. Introduce one major free curve (a roof, a ramp, a wall or a headline path) that breaks the grid with intent.
+3. Treat the landscape or ground as an equal composition: draw large biomorphic beds or a patterned pavement as flat shapes in 2-3 tones.
+4. Keep materials honest: raw concrete, glass, stone mosaic, native timber; no faux finishes.
+5. Add one integrated artwork or colour field (tile mural, red frame, yellow plane) as the accent.
+6. For type, choose a geometric or grotesque sans and set it with generous horizontal space; let words form shapes if the piece is poetic.
+7. Check that the curve and the green still read at thumbnail size: they carry the identity.
+
+**It never:** applied historical ornament; imported formal gardens with clipped symmetry; dark, heavy colour schemes; dense, cramped layouts; fake materials and veneers.
+
+**Starting colours:** `#e9e6df` ground (pale concrete) · `#1c1c1c` ink (basalt black) · `#c8312b` accent (civic red) · `#2f6b3a` secondary (tropical green) · `#2a5d9f` secondary (tile blue) · `#e8b62c` signal (concrete-art yellow)  
+**Typefaces:** Jost for display (free: Jost), Geometric sans in the Futura tradition; matches the clean circles and planes of concrete art.; Work Sans for body (free: Work Sans), Grotesque with mid-century warmth, comfortable at text sizes.  
+**Proportions and system:** long horizontals: building or layout bands at 3:1 to 5:1 width to height; one dominant curve per composition; landscape or image area 40-60% of the field; colour accents limited to one or two planes covering about 10-15% of the field
+
+| Palette | Type | Composition | Texture and material | Motifs | Motion |
+| --- | --- | --- | --- | --- | --- |
+| pale and raw concrete, basalt black, civic red, deep tropical green, tile blue, saturated yellow | geometric and grotesque sans serifs of mid-century modernism, concrete-poetry-style layouts where words become spatial form | long horizontal slabs and free-form curves, slabs raised on slender columns, biomorphic garden beds as large abstract shapes, hard-edged geometric fields in painting | board-marked raw concrete, glazed tile murals, patterned stone mosaic pavements, native tropical foliage, glass and steel, plywood and native woods | sweeping curves and waves, kidney and amoeba forms, large leaves and massed plants, flat colour planes, red structural frames | slow, flowing curves; scroll-linked reveals along a long horizontal; parallax of foliage over structure |
+
+**Axes:** ornament 3 · geometry 6 · temperature 7 · time 6 · hand 4 · volume 6 · density 4  
+**Mood:** optimistic, sensual, civic, relaxed, confident  
+**Best for:** architecture, landscape and real-estate identity; cultural institutions and civic projects; hospitality and resort design in warm climates; editorial and exhibition design  
+**Avoid for:** heritage brands needing historic ornament; cold, clinical tech where warmth would mislead; tiny, dense UI  
+**Prompt terms:** Brazilian modernist architecture, free-curving white concrete, Burle Marx garden with abstract beds of native plants, patterned stone mosaic pavement, long slab on slender columns, raw concrete with red structural frame, neo-concrete geometric painting, 1950s Rio de Janeiro modernism  
+**Clichés to avoid:** Copacabana wave pattern on every surface; palm trees plus pastel concrete as instant 'tropical modern'; Niemeyer curves copied with no structural logic; monstera leaves everywhere  
+**Accessibility:** Strong curves and pattern pavements can confuse wayfinding; keep signage and edges legible. The yellow (1.5:1) and red (4.3:1) are fill and large-type colours, not body text. Fluid parallax motion must respect reduced-motion preferences.  
+**Cultural note:** A Brazilian movement with named authors: credit Niemeyer, Costa, Burle Marx, Bo Bardi and the concrete and neo-concrete artists rather than calling it generic 'tropical style'. Bo Bardi's work drew deliberately on Brazilian popular culture and vernacular craft: if you borrow that layer, credit the makers and communities, not only the architect. Brasília and some flagship buildings carry contested political histories (Brasília as a state project; the 1964 military coup that sent Niemeyer into exile); present them with context.  
+
+**Influenced by:** [Constructivism](modern-movements.md#constructivism), [De Stijl](modern-movements.md#de-stijl)  
+**Related:** [Mid-Century Modern](postwar-postmodern.md#mid-century-modern), [Brutalism (architecture)](postwar-postmodern.md#brutalism-architecture), [Op Art](postwar-postmodern.md#op-art), [Indian Modernist Architecture](indian-roots.md#indian-modernist-architecture), [Mexican Muralism](modern-movements.md#mexican-muralism)  
+**Contrasts with:** [Victorian](historic.md#victorian), [Gothic Revival](historic.md#gothic-revival), [Rococo](historic.md#rococo)  
+**Blends well with:** [Mid-Century Modern](postwar-postmodern.md#mid-century-modern), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Brutalism (architecture)](postwar-postmodern.md#brutalism-architecture)
+
+**Blend treatments**
+
+| With | This style supplies | The other supplies | Treatment | Ratio |
+| --- | --- | --- | --- | --- |
+| [Mid-Century Modern](postwar-postmodern.md#mid-century-modern) | free curves, tropical planting and Brazilian civic colour | furniture forms, warm woods and a domestic mid-century vocabulary | Use mid-century interiors and objects inside a Brazilian modernist frame of curves, raw concrete and dense green. | 50/50 |
+| [Swiss Style / International Typographic Style](modern-movements.md#swiss-international) | warmth, curves and biomorphic shapes | rigorous grid, sans-serif hierarchy and clarity | Swiss grid and type for all information; Brazilian curves, green imagery and one colour plane for the expressive layer, echoing how concrete art loosened strict geometry. | 40/60 with Swiss as anchor |
+| [Brutalism (architecture)](postwar-postmodern.md#brutalism-architecture) | sensual curves, colour and landscape | mass, raw concrete and weight | Bo Bardi territory: raw concrete volumes with a red or blue accent and generous public space; soften with planting rather than ornament. | 60/40 with Brazilian modernism as anchor |
+
+Sources: [Roberto Burle Marx: Brazilian Modernist (The Jewish Museum, New York, 2016)](https://thejewishmuseum.org/exhibitions/roberto-burle-marx-brazilian-modernist/) · [Pritzker Architecture Prize 1988 announcement: Oscar Niemeyer](https://pritzkerprize.com/announcement-oscar-niemeyer) · [Neo-concrete (Tate art term)](https://www.tate.org.uk/art/art-terms/n/neo-concrete) · [Oscar Niemeyer (Wikipedia)](https://en.wikipedia.org/wiki/Oscar_Niemeyer) · [Lina Bo Bardi (Wikipedia)](https://en.wikipedia.org/wiki/Lina_Bo_Bardi) · [Grupo Ruptura (Wikipedia)](https://en.wikipedia.org/wiki/Grupo_Ruptura)
+
 <a id="art-brut"></a>
 ### Art Brut
 
@@ -1557,7 +1677,7 @@ Dubuffet's name for art made outside the art world, by self-taught people, psych
 **Influenced by:** [Expressionism](modern-movements.md#expressionism), [Surrealism](modern-movements.md#surrealism)  
 **Influenced:** [Punk DIY](postwar-postmodern.md#punk-diy), [Grunge Typography](postwar-postmodern.md#grunge-typography)  
 **Related:** [Expressionism](modern-movements.md#expressionism), [Surrealism](modern-movements.md#surrealism), [Scrapbook](lifestyle-aesthetics.md#scrapbook)  
-**Contrasts with:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Minimalism](postwar-postmodern.md#minimalism), [Material Design](digital-ui.md#material-design)  
+**Contrasts with:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Minimalism](postwar-postmodern.md#minimalism), [Material Design](digital-ui.md#material-design), [Chinese window lattice](world-traditions.md#chinese-paper-architecture-lattice)  
 **Blends well with:** [Mixed Media](techniques-type.md#mixed-media), [Collage](techniques-type.md#collage), [Scrapbook](lifestyle-aesthetics.md#scrapbook)
 
 **Blend treatments**
@@ -1615,9 +1735,9 @@ Post-war Swiss graphic design that sought objective, universal communication. It
 **Accessibility:** Generally strong; watch tight tracking, thin weights and light grey text.  
 
 **Influenced by:** [Bauhaus](modern-movements.md#bauhaus), [De Stijl](modern-movements.md#de-stijl), [Constructivism](modern-movements.md#constructivism), [Bauhaus Typography](techniques-type.md#bauhaus-typography)  
-**Influenced:** [Flat Design](digital-ui.md#flat-design), [Material Design](digital-ui.md#material-design), [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [New Wave Typography](postwar-postmodern.md#new-wave-typography)  
+**Influenced:** [Flat Design](digital-ui.md#flat-design), [Material Design](digital-ui.md#material-design), [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [New Wave Typography](postwar-postmodern.md#new-wave-typography), [Japanese postwar graphic design](modern-movements.md#japanese-postwar-graphic-design)  
 **Related:** [Ulm School (HfG Ulm)](modern-movements.md#ulm-school), [Minimalism](postwar-postmodern.md#minimalism), [Modular Typography](techniques-type.md#modular-typography)  
-**Contrasts with:** [Art Nouveau](modern-movements.md#art-nouveau), [Dada](modern-movements.md#dada), [Grunge Typography](postwar-postmodern.md#grunge-typography), [Psychedelic](postwar-postmodern.md#psychedelic)  
+**Contrasts with:** [Art Nouveau](modern-movements.md#art-nouveau), [Dada](modern-movements.md#dada), [Grunge Typography](postwar-postmodern.md#grunge-typography), [Psychedelic](postwar-postmodern.md#psychedelic), [Shibori](world-traditions.md#shibori), [Rinpa](world-traditions.md#rinpa), [Superflat](postwar-postmodern.md#superflat), [Shodo (Japanese calligraphy)](techniques-type.md#shodo), [Lai Thai](world-traditions.md#lai-thai), [Khmer Angkor relief and ornament](world-traditions.md#khmer-angkor), [Iznik and Ottoman court ornament](world-traditions.md#iznik-ottoman), [Tezhip (Ottoman illumination)](world-traditions.md#tezhip), [Ebru (Turkish marbling)](world-traditions.md#ebru), [Mesoamerican glyphic and codex art](world-traditions.md#mesoamerican-glyphic), [Ethiopian manuscript and church painting](world-traditions.md#ethiopian-manuscript-art)  
 **Blends well with:** [Bauhaus](modern-movements.md#bauhaus), [Editorial Minimal](postwar-postmodern.md#editorial-minimal), [Bento Grid](digital-ui.md#bento-grid)
 
 **Blend treatments**
@@ -1629,6 +1749,67 @@ Post-war Swiss graphic design that sought objective, universal communication. It
 | [Bento Grid](digital-ui.md#bento-grid) | grid logic, hierarchy and type discipline | content tiles and responsive compartments | Build bento tiles on a Swiss modular grid; one grotesque, flush-left in every tile, minimal radius. | 50/50 |
 
 Sources: [Josef Müller-Brockmann, Der Film, 1960 (MoMA)](https://www.moma.org/collection/works/4882) · [Der Film poster (Cooper Hewitt collection)](https://www-6.collection.cooperhewitt.org/objects/18673705)
+
+<a id="japanese-postwar-graphic-design"></a>
+### Japanese postwar graphic design
+
+`japanese-postwar-graphic-design` · movement · 1951 – 1990 (Takes off with the Japan Advertising Artists Club (1951), the 1960 World Design Conference in Tokyo, the Nippon Design Center (founded 1959-60) and Kamekura's 1964 Tokyo Olympics identity; its leading figures stayed active into the 1990s and 2000s.) · also Japanese modernist graphic design, Nippon Design Center era, Japanese poster modernism
+
+The Japanese poster and identity design that grew after the Second World War, joining Bauhaus and Swiss method to Japanese emblem-like economy. Bold geometric forms, a single red disc or a sharp visual pun, flat colour and dramatic photography made posters that spoke clearly across languages.
+
+**Places:** Tokyo; Osaka  
+**People:** Yusaku Kamekura; Ikko Tanaka; Kazumasa Nagai; Shigeo Fukuda; Masaru Katsumi (critic and curator)  
+**Institutions:** Japan Advertising Artists Club; Nippon Design Center; Institute of New Architecture and Industrial Arts, Tokyo (Bauhaus-inspired); Nippon magazine  
+**Works to study:** Yusaku Kamekura, Tokyo 1964 Olympics logo (1961) and 'The Start of the Sprinters' Dash' poster (V&A E.341-2006); Ikko Tanaka, Nihon Buyo poster for the UCLA Asian Performing Arts Institute, 1981; Shigeo Fukuda, 'Victory 1945' poster; Shigeo Fukuda, official poster for Expo '70, Osaka
+
+**Principles:** Reduce the message to one strong image or symbol; Build with circle, square and grid; Use flat colour fields at full saturation; Let a visual idea or illusion carry meaning without words; Fuse modernist method with Japanese symbols and restraint.
+
+**Signature moves:** one huge geometric symbol, often a red disc, on a flat field; a figure or face assembled from flat geometric colour blocks; a single visual pun or illusion that makes the point without text.
+
+**How to make it**
+
+1. Write the message as one idea, then find the single symbol or visual pun that carries it.
+2. Set a strict grid (often a square module) on a B-series or 2:3 poster sheet; keep at least a 1/12 margin.
+3. Draw the symbol from circles, squares and straight cuts; no outlines or gradients.
+4. Limit colour to two or three flat fields: red, black and white, or a short polychrome set of solids.
+5. If using photography, choose one dramatic, sharply frozen image against black.
+6. Set type small and exact, in a bold gothic or grotesk, aligned to the grid in one block; combine vertical Japanese and horizontal Latin where needed.
+7. Remove everything that does not serve the symbol; test the poster at thumbnail size.
+
+**It never:** decorative borders and filler ornament; gradients, drop shadows and bevels; illustrative clutter or multiple competing images; faux-brush or novelty display fonts.
+
+**Starting colours:** `#f2efe8` ground (poster paper white) · `#111111` ink (screen-print black) · `#d2232a` accent (sun red) · `#b8923f` secondary (Olympic gold) · `#2b4fa2` secondary (polychrome ultramarine) · `#e3a92b` secondary (polychrome ochre)  
+**Typefaces:** Zen Kaku Gothic New for display (free: Zen Kaku Gothic New), Bold Japanese gothic in heavy weights for headlines; set tight to the grid.; Helvetica for body-latin (free: Hanken Grotesk), Neutral grotesk in the International Style for Latin text and captions.; Noto Serif JP for secondary (free: Noto Serif JP), Mincho for cultural and performing-arts subjects, where Tanaka and peers often mixed traditional and modern type.  
+**Proportions and system:** B1 (728 x 1030 mm) or 2:3 portrait poster sheets; square-module grid, 4 x 6 or 6 x 9 units; central symbol 40-70% of the sheet width; type block under 10% of the sheet area, aligned to one grid edge
+
+| Palette | Type | Composition | Texture and material | Motifs | Motion |
+| --- | --- | --- | --- | --- | --- |
+| sun red, black, paper white, gold, flat primaries and polychrome blocks | bold Japanese gothic and Mincho set in strict grids, Latin grotesk or geometric sans in the International Style, vertical and horizontal setting combined | one large central symbol on a flat field, faces or figures built from geometric blocks, black ground with a single dramatic photograph, generous margins and a small typographic block | screen print and offset lithograph, photogravure, flat, unmodulated ink | red sun disc, geometric masks and faces, optical illusions and figure-ground puns, stylised animals and plants (Nagai's later work) | crisp, single-move transitions: a disc scaling in, a figure-ground flip; nothing jittery |
+
+**Axes:** ornament 2 · geometry 9 · temperature 5 · time 6 · hand 3 · volume 8 · density 2  
+**Mood:** confident, clear, witty, ceremonial, optimistic  
+**Best for:** posters, event and cultural identities; logos and symbols that must cross languages; exhibition and performing-arts promotion; bold campaign hero images  
+**Avoid for:** dense, text-heavy interfaces; soft, homely or rustic brands; work where a red disc would read as a national flag without intent  
+**Prompt terms:** 1960s Japanese modernist poster, large red circle on white, geometric face from flat colour blocks, figure-ground optical illusion, screen-printed flat colour, black background sprinters photograph, International Typographic Style with Japanese type  
+**Clichés to avoid:** a red circle dropped on any layout to mean 'Japan'; faux-Japanese brush fonts on modernist grids; copying the Tokyo 1964 or a Tanaka face composition directly  
+**Accessibility:** Flat high-contrast fields are legible; check red on black (about 3.6:1) and gold on white (about 2.5:1), which are fine for large shapes but not for text. Optical illusions can tire or confuse some readers, so keep essential information plain.  
+**Cultural note:** A professional modernist tradition with named authors, so credit Kamekura, Tanaka, Nagai, Fukuda and others when echoing a specific work. The red disc carries national-flag meaning; use it deliberately. Traditional motifs these designers reworked (Noh masks, kamon, dance) belong to living performance and family traditions.  
+
+**Influenced by:** [Bauhaus](modern-movements.md#bauhaus), [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Constructivism](modern-movements.md#constructivism)  
+**Related:** [Polish Poster School](postwar-postmodern.md#polish-poster-school), [Corporate Modernism](postwar-postmodern.md#corporate-modernism), [Rinpa](world-traditions.md#rinpa), [Op Art](postwar-postmodern.md#op-art), [Kamon (Japanese family crests)](world-traditions.md#kamon)  
+**Contrasts with:** [Psychedelic](postwar-postmodern.md#psychedelic), [Grunge Typography](postwar-postmodern.md#grunge-typography), [Victorian](historic.md#victorian)  
+**Blends well with:** [Swiss Style / International Typographic Style](modern-movements.md#swiss-international), [Kamon (Japanese family crests)](world-traditions.md#kamon), [Rinpa](world-traditions.md#rinpa), [Minimalism](postwar-postmodern.md#minimalism)
+
+**Blend treatments**
+
+| With | This style supplies | The other supplies | Treatment | Ratio |
+| --- | --- | --- | --- | --- |
+| [Swiss Style / International Typographic Style](modern-movements.md#swiss-international) | a single emblem-like symbol, bold colour and visual wit | objective grids, sans-serif hierarchy and asymmetric balance | Swiss grid and type govern the layout; the postwar Japanese approach supplies one dominant symbol and a stronger colour field. These two already share roots, so the join is close. | 60/40 with Japanese postwar as anchor |
+| [Kamon (Japanese family crests)](world-traditions.md#kamon) | modernist poster scale, colour and typography | traditional circle-based emblem geometry | Design an original crest-like symbol on a kamon construction grid, then present it large on a flat poster field with modern type. | 60/40 with Japanese postwar as anchor |
+| [Rinpa](world-traditions.md#rinpa) | geometric reduction and the modern poster format | flat decorative nature, gold grounds and seasonal motifs | Follow Tanaka's lead: reduce Rinpa-like natural forms to flat geometric shapes, on a gold or plain ground, with a strict type block. | 60/40 with Japanese postwar as anchor |
+| [Minimalism](postwar-postmodern.md#minimalism) | colour, symbol and a sharper communicative idea | reduction, emptiness and material restraint | Minimal layout with one bold Japanese-modernist symbol in red or black; the rest of the field stays empty. | 50/50 |
+
+Sources: [Yusaku Kamekura, 1964 Tokyo Olympics (Alliance Graphique Internationale)](https://a-g-i.org/design/1964-tokyo-olympics) · [Nihon Buyo poster, Ikko Tanaka, 1981 (Victoria and Albert Museum)](https://collections.vam.ac.uk/item/O1161237/nihon-buyo-poster-tanaka-ikko/) · [The Start of the Sprinters' Dash, Tokyo 1964 poster (Victoria and Albert Museum)](https://collections.vam.ac.uk/item/O137699/the-start-of-the-sprinters-poster-kamekura-yusaku) · [Yusaku Kamekura (Wikipedia)](https://en.wikipedia.org/wiki/Yusaku_Kamekura) · [Ikko Tanaka (Wikipedia)](https://en.wikipedia.org/wiki/Ikko_Tanaka) · [Shigeo Fukuda (Wikipedia)](https://en.wikipedia.org/wiki/Shigeo_Fukuda) · [Kazumasa Nagai (Wikipedia)](https://en.wikipedia.org/wiki/Kazumasa_Nagai)
 
 <a id="ulm-school"></a>
 ### Ulm School (HfG Ulm)

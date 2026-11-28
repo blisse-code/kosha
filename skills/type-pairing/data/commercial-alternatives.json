@@ -1,0 +1,1884 @@
+{
+ "about": "Free relatives for paid, system and unlisted faces. Design judgement: each list names the closest free families by build and feel, never an exact match. Every alternative exists in typefaces.json and is free.",
+ "version": 1,
+ "aliases": {
+  "San Francisco": "SF Pro",
+  "Helvetica Neue LT": "Neue Helvetica",
+  "Old English Text MT": "Old English Text",
+  "Brush Script MT": "Brush Script",
+  "ITC Avant Garde": "ITC Avant Garde Gothic",
+  "Avant Garde Gothic": "ITC Avant Garde Gothic",
+  "Gill Sans MT": "Gill Sans",
+  "DIN 1451": "DIN"
+ },
+ "faces": {
+  "Acumin Pro": {
+   "class": "neo-grotesque-sans",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Instrument Sans",
+    "Archivo"
+   ],
+   "note": "Neutral grotesque with widths; Archivo also has a width axis."
+  },
+  "Myriad Pro": {
+   "class": "humanist-sans",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Source Sans 3",
+    "PT Sans"
+   ],
+   "note": "Source Sans comes from the same Adobe humanist line."
+  },
+  "Minion Pro": {
+   "class": "old-style-serif",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Crimson Pro",
+    "Crimson Text"
+   ],
+   "note": "Crimson was drawn in the spirit of Minion."
+  },
+  "Adobe Garamond Pro": {
+   "class": "old-style-serif",
+   "kind": "adobe",
+   "free_alternatives": [
+    "EB Garamond",
+    "Cormorant Garamond"
+   ],
+   "note": "EB Garamond for text, Cormorant for display."
+  },
+  "Garamond Premier Pro": {
+   "class": "old-style-serif",
+   "kind": "adobe",
+   "free_alternatives": [
+    "EB Garamond",
+    "Cormorant Garamond"
+   ],
+   "note": "No free optical-size Garamond; use EB for text and Cormorant for display."
+  },
+  "Adobe Caslon Pro": {
+   "class": "old-style-serif",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Libre Caslon Text",
+    "Libre Caslon Display"
+   ],
+   "note": "Libre Caslon is drawn for screens and has a display cut."
+  },
+  "Adobe Jenson Pro": {
+   "class": "old-style-serif",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Cardo",
+    "Alegreya"
+   ],
+   "note": "No close free Venetian; these share the warm, pen-made stress."
+  },
+  "Arno Pro": {
+   "class": "old-style-serif",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Crimson Pro",
+    "Cardo"
+   ],
+   "note": "Crimson Pro for text, Cardo for scholarly coverage."
+  },
+  "Warnock Pro": {
+   "class": "old-style-serif",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Crimson Pro",
+    "Spectral"
+   ],
+   "note": "Sharp text serifs of similar colour."
+  },
+  "Brioso Pro": {
+   "class": "old-style-serif",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Alegreya",
+    "Cardo"
+   ],
+   "note": "Alegreya keeps the calligraphic rhythm."
+  },
+  "Ten Oldstyle": {
+   "class": "old-style-serif",
+   "kind": "adobe",
+   "free_alternatives": [
+    "EB Garamond",
+    "Crimson Pro"
+   ],
+   "note": "Old-style text serifs."
+  },
+  "Adobe Text Pro": {
+   "class": "transitional-serif",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Source Serif 4",
+    "Newsreader"
+   ],
+   "note": "Neutral transitional text."
+  },
+  "Utopia Std": {
+   "class": "transitional-serif",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Source Serif 4",
+    "Literata"
+   ],
+   "note": "Crisp transitional text."
+  },
+  "Kepler Std": {
+   "class": "didone",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Bodoni Moda",
+    "Libre Bodoni"
+   ],
+   "note": "Bodoni Moda has an optical-size axis like Kepler's display cuts."
+  },
+  "Trajan Pro 3": {
+   "class": "glyphic",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Cinzel"
+   ],
+   "note": "Cinzel is drawn from the same Roman inscriptional model."
+  },
+  "Lithos Pro": {
+   "class": "glyphic",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Josefin Sans",
+    "Marcellus"
+   ],
+   "note": "Loose: monoline capitals with an inscriptional feel."
+  },
+  "Chaparral Pro": {
+   "class": "slab",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Zilla Slab",
+    "Bitter"
+   ],
+   "note": "Humanist slabs."
+  },
+  "Cronos Pro": {
+   "class": "humanist-sans",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Cabin",
+    "Alegreya Sans"
+   ],
+   "note": "Calligraphic humanist sans."
+  },
+  "Hypatia Sans Pro": {
+   "class": "geometric-sans",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Jost",
+    "Questrial"
+   ],
+   "note": "Classical-proportion geometrics."
+  },
+  "Bickham Script Pro 3": {
+   "class": "script",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Pinyon Script",
+    "Great Vibes"
+   ],
+   "note": "Formal English roundhand."
+  },
+  "Adobe Devanagari": {
+   "class": "transitional-serif",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Tiro Devanagari Hindi",
+    "Noto Serif Devanagari"
+   ],
+   "note": "Tiro Devanagari is by the same studio, Tiro Typeworks."
+  },
+  "Adobe Arabic": {
+   "class": "transitional-serif",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Amiri",
+    "Noto Naskh Arabic"
+   ],
+   "note": "Classical Naskh text."
+  },
+  "Adobe Naskh": {
+   "class": "transitional-serif",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Noto Naskh Arabic",
+    "Amiri"
+   ],
+   "note": "Naskh text for screen and print."
+  },
+  "Adobe Hebrew": {
+   "class": "transitional-serif",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Frank Ruhl Libre",
+    "Noto Serif Hebrew"
+   ],
+   "note": "Hebrew text serifs with Latin."
+  },
+  "Kozuka Gothic Pr6N": {
+   "class": "humanist-sans",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Noto Sans JP",
+    "Zen Kaku Gothic New"
+   ],
+   "note": "Japanese gothic."
+  },
+  "Kozuka Mincho Pr6N": {
+   "class": "transitional-serif",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Noto Serif JP",
+    "Shippori Mincho"
+   ],
+   "note": "Japanese mincho."
+  },
+  "Ryo Gothic PlusN": {
+   "class": "humanist-sans",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Zen Kaku Gothic New",
+    "Zen Maru Gothic"
+   ],
+   "note": "Soft Japanese gothic."
+  },
+  "Futura PT": {
+   "class": "geometric-sans",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Jost",
+    "League Spartan"
+   ],
+   "note": "Jost is openly Futura-inspired."
+  },
+  "Proxima Nova": {
+   "class": "geometric-sans",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Figtree",
+    "Plus Jakarta Sans",
+    "Montserrat"
+   ],
+   "note": "Geometric-grotesque hybrids; Montserrat is overused."
+  },
+  "Brandon Grotesque": {
+   "class": "geometric-sans",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Josefin Sans",
+    "Jost"
+   ],
+   "note": "1920s-flavoured geometrics with small x-heights."
+  },
+  "Sofia Pro": {
+   "class": "geometric-sans",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Outfit",
+    "Figtree"
+   ],
+   "note": "Round geometrics."
+  },
+  "Museo Sans": {
+   "class": "geometric-sans",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Nunito Sans",
+    "Mulish"
+   ],
+   "note": "Friendly low-contrast sans."
+  },
+  "Museo Slab": {
+   "class": "slab",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Arvo",
+    "Roboto Slab"
+   ],
+   "note": "Geometric slabs."
+  },
+  "Calluna": {
+   "class": "old-style-serif",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Alegreya",
+    "Crimson Pro"
+   ],
+   "note": "Lively text serif."
+  },
+  "Freight Text Pro": {
+   "class": "transitional-serif",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Libre Caslon Text",
+    "Newsreader"
+   ],
+   "note": "Warm text serif."
+  },
+  "Freight Display Pro": {
+   "class": "didone",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Playfair Display",
+    "Bodoni Moda"
+   ],
+   "note": "High-contrast display."
+  },
+  "Freight Sans Pro": {
+   "class": "humanist-sans",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Cabin",
+    "Fira Sans"
+   ],
+   "note": "Humanist sans."
+  },
+  "Nimbus Sans": {
+   "class": "neo-grotesque-sans",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Instrument Sans",
+    "Arimo"
+   ],
+   "note": "Helvetica model; Arimo matches Arial metrics."
+  },
+  "Neue Haas Grotesk Display": {
+   "class": "neo-grotesque-sans",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Inter Tight",
+    "Instrument Sans"
+   ],
+   "note": "Tight-spaced neo-grotesques."
+  },
+  "Neue Haas Unica": {
+   "class": "neo-grotesque-sans",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Instrument Sans",
+    "Golos Text"
+   ],
+   "note": "Rational neo-grotesques."
+  },
+  "Aktiv Grotesk": {
+   "class": "neo-grotesque-sans",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Instrument Sans",
+    "Inter Tight"
+   ],
+   "note": "Neutral grotesques."
+  },
+  "Effra": {
+   "class": "grotesque-sans",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Hanken Grotesk",
+    "Schibsted Grotesk"
+   ],
+   "note": "Warm grotesques."
+  },
+  "Gill Sans Nova": {
+   "class": "humanist-sans",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Cabin",
+    "PT Sans"
+   ],
+   "note": "Cabin takes its cue from Johnston and Gill."
+  },
+  "P22 Underground": {
+   "class": "humanist-sans",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Cabin"
+   ],
+   "note": "Johnston-derived humanist."
+  },
+  "Benton Sans": {
+   "class": "grotesque-sans",
+   "kind": "adobe",
+   "free_alternatives": [
+    "News Cycle",
+    "Libre Franklin"
+   ],
+   "note": "News Cycle is a News Gothic revival."
+  },
+  "Interstate": {
+   "class": "grotesque-sans",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Overpass"
+   ],
+   "note": "Both come from US Highway Gothic."
+  },
+  "Halyard Text": {
+   "class": "grotesque-sans",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Hanken Grotesk",
+    "Work Sans"
+   ],
+   "note": "Grotesques for text."
+  },
+  "Bodoni URW": {
+   "class": "didone",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Bodoni Moda",
+    "Libre Bodoni"
+   ],
+   "note": "Bodoni revivals."
+  },
+  "Clarendon URW": {
+   "class": "slab",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Sanchez",
+    "Kameron"
+   ],
+   "note": "Bracketed slabs."
+  },
+  "Mrs Eaves": {
+   "class": "transitional-serif",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Libre Baskerville",
+    "Baskervville"
+   ],
+   "note": "Baskerville models."
+  },
+  "Filosofia": {
+   "class": "didone",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Bodoni Moda",
+    "Libre Bodoni"
+   ],
+   "note": "Bodoni models."
+  },
+  "IvyMode": {
+   "class": "didone",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Playfair Display",
+    "Boska"
+   ],
+   "note": "Sharp display serifs; Boska is free on Fontshare."
+  },
+  "Lust": {
+   "class": "didone",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Abril Fatface",
+    "Playfair Display"
+   ],
+   "note": "High-contrast display."
+  },
+  "Mostra Nuova": {
+   "class": "display",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Limelight",
+    "Federo"
+   ],
+   "note": "Art Deco display."
+  },
+  "Orpheus Pro": {
+   "class": "display",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Cormorant Garamond",
+    "Forum"
+   ],
+   "note": "Elegant 1920s display."
+  },
+  "Bree": {
+   "class": "humanist-sans",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Alegreya Sans",
+    "Cabin"
+   ],
+   "note": "Cursive-leaning humanist."
+  },
+  "Adelle": {
+   "class": "slab",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Zilla Slab",
+    "Bitter"
+   ],
+   "note": "Editorial slabs."
+  },
+  "Adelle Sans": {
+   "class": "humanist-sans",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Fira Sans",
+    "Cabin"
+   ],
+   "note": "Humanist sans."
+  },
+  "Adelle Sans Devanagari": {
+   "class": "humanist-sans",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Anek Devanagari",
+    "Mukta"
+   ],
+   "note": "Devanagari humanist sans with Latin."
+  },
+  "Tisa Pro": {
+   "class": "slab",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Zilla Slab",
+    "Bitter"
+   ],
+   "note": "Screen slabs."
+  },
+  "Tisa Sans Pro": {
+   "class": "humanist-sans",
+   "kind": "adobe",
+   "free_alternatives": [
+    "Fira Sans",
+    "Source Sans 3"
+   ],
+   "note": "Open humanist sans."
+  },
+  "Söhne": {
+   "class": "grotesque-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Switzer",
+    "Schibsted Grotesk",
+    "Hanken Grotesk"
+   ],
+   "note": "Akzidenz-flavoured grotesques; Switzer is free on Fontshare."
+  },
+  "Söhne Mono": {
+   "class": "mono",
+   "kind": "commercial",
+   "free_alternatives": [
+    "IBM Plex Mono",
+    "Commit Mono"
+   ],
+   "note": "Grotesque-flavoured monos."
+  },
+  "Founders Grotesk": {
+   "class": "grotesque-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Work Sans",
+    "Schibsted Grotesk"
+   ],
+   "note": "Early-grotesque models."
+  },
+  "National 2": {
+   "class": "grotesque-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Work Sans",
+    "Archivo"
+   ],
+   "note": "Sturdy grotesques."
+  },
+  "Calibre": {
+   "class": "geometric-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "General Sans",
+    "DM Sans"
+   ],
+   "note": "Geometric-grotesque."
+  },
+  "Untitled Sans": {
+   "class": "neo-grotesque-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Switzer",
+    "Public Sans"
+   ],
+   "note": "Plain sans that recedes."
+  },
+  "Tiempos Text": {
+   "class": "transitional-serif",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Source Serif 4",
+    "Newsreader"
+   ],
+   "note": "Compact text serifs."
+  },
+  "Tiempos Headline": {
+   "class": "transitional-serif",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Newsreader",
+    "Gambetta"
+   ],
+   "note": "Newsreader has display optical sizes."
+  },
+  "Domaine Display": {
+   "class": "didone",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Boska",
+    "Playfair Display"
+   ],
+   "note": "Sharp display serifs."
+  },
+  "Signifier": {
+   "class": "old-style-serif",
+   "kind": "commercial",
+   "free_alternatives": [
+    "IM Fell DW Pica",
+    "Libre Caslon Text"
+   ],
+   "note": "Fell-type models."
+  },
+  "GT America": {
+   "class": "grotesque-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Schibsted Grotesk",
+    "Archivo"
+   ],
+   "note": "American-European grotesques."
+  },
+  "GT America Mono": {
+   "class": "mono",
+   "kind": "commercial",
+   "free_alternatives": [
+    "IBM Plex Mono",
+    "DM Mono"
+   ],
+   "note": "Grotesque-flavoured monos."
+  },
+  "GT Walsheim": {
+   "class": "geometric-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "General Sans",
+    "DM Sans"
+   ],
+   "note": "Characterful geometrics."
+  },
+  "GT Sectra": {
+   "class": "transitional-serif",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Zodiak",
+    "Fraunces"
+   ],
+   "note": "Sharp, calligraphy-cut display serifs."
+  },
+  "GT Super": {
+   "class": "didone",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Fraunces",
+    "Young Serif"
+   ],
+   "note": "Warm 1970s display serifs."
+  },
+  "GT Alpina": {
+   "class": "transitional-serif",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Newsreader",
+    "Gambetta"
+   ],
+   "note": "Versatile serifs."
+  },
+  "GT Maru": {
+   "class": "rounded-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "M PLUS Rounded 1c",
+    "Nunito"
+   ],
+   "note": "Rounded sans."
+  },
+  "Graphik": {
+   "class": "grotesque-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Schibsted Grotesk",
+    "Hanken Grotesk"
+   ],
+   "note": "Plain grotesques."
+  },
+  "Graphik Arabic": {
+   "class": "grotesque-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "IBM Plex Sans Arabic",
+    "Noto Sans Arabic"
+   ],
+   "note": "Arabic sans with Latin."
+  },
+  "Atlas Grotesk": {
+   "class": "grotesque-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Switzer",
+    "Work Sans"
+   ],
+   "note": "Mid-century grotesques."
+  },
+  "Canela": {
+   "class": "transitional-serif",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Cormorant Garamond",
+    "Instrument Serif"
+   ],
+   "note": "Elegant display serifs."
+  },
+  "Lyon Text": {
+   "class": "transitional-serif",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Source Serif 4",
+    "Newsreader"
+   ],
+   "note": "Granjon-rooted text."
+  },
+  "Publico Text": {
+   "class": "transitional-serif",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Source Serif 4",
+    "Literata"
+   ],
+   "note": "Newspaper text."
+  },
+  "Austin": {
+   "class": "didone",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Playfair Display",
+    "DM Serif Display"
+   ],
+   "note": "Scotch-modern display."
+  },
+  "Druk": {
+   "class": "condensed-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Anton",
+    "Bebas Neue",
+    "Tanker"
+   ],
+   "note": "Heavy condensed headline sans."
+  },
+  "Guardian Egyptian": {
+   "class": "slab",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Zilla Slab",
+    "Roboto Slab"
+   ],
+   "note": "Editorial slabs."
+  },
+  "ABC Diatype": {
+   "class": "grotesque-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Switzer",
+    "Instrument Sans"
+   ],
+   "note": "Neutral grotesques."
+  },
+  "ABC Favorit": {
+   "class": "grotesque-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Space Grotesk",
+    "Apfel Grotezk"
+   ],
+   "note": "Quirky grotesques."
+  },
+  "ABC Monument Grotesk": {
+   "class": "grotesque-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Schibsted Grotesk",
+    "Switzer"
+   ],
+   "note": "Grotesques."
+  },
+  "ABC Whyte": {
+   "class": "grotesque-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Hanken Grotesk",
+    "Supreme"
+   ],
+   "note": "Grotesques."
+  },
+  "ABC Oracle": {
+   "class": "grotesque-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Switzer",
+    "Karla"
+   ],
+   "note": "Soft grotesques."
+  },
+  "ABC Arizona": {
+   "class": "transitional-serif",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Fraunces",
+    "Gambetta"
+   ],
+   "note": "Flexible serifs."
+  },
+  "PP Neue Montreal": {
+   "class": "neo-grotesque-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Switzer",
+    "Inter Tight"
+   ],
+   "note": "Neutral grotesques."
+  },
+  "PP Editorial New": {
+   "class": "transitional-serif",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Instrument Serif",
+    "Boska"
+   ],
+   "note": "Sharp editorial serifs."
+  },
+  "PP Neue Machina": {
+   "class": "geometric-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Unbounded",
+    "Clash Display"
+   ],
+   "note": "Wide tech display."
+  },
+  "PP Mori": {
+   "class": "grotesque-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "General Sans",
+    "Satoshi"
+   ],
+   "note": "Clean grotesques from Fontshare."
+  },
+  "PP Formula": {
+   "class": "condensed-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Anton",
+    "Barlow Condensed"
+   ],
+   "note": "Condensed display."
+  },
+  "Fedra Sans": {
+   "class": "humanist-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Fira Sans",
+    "Source Sans 3",
+    "Noto Sans Devanagari"
+   ],
+   "note": "Humanist sans; Noto covers the non-Latin members."
+  },
+  "Fedra Serif": {
+   "class": "transitional-serif",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Merriweather",
+    "Source Serif 4"
+   ],
+   "note": "Sturdy text serifs."
+  },
+  "Greta Text": {
+   "class": "transitional-serif",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Source Serif 4",
+    "PT Serif",
+    "Noto Naskh Arabic"
+   ],
+   "note": "Newspaper text; Noto Naskh for Arabic."
+  },
+  "Lava": {
+   "class": "transitional-serif",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Literata",
+    "Noto Serif",
+    "Noto Serif Devanagari"
+   ],
+   "note": "Editorial serif; Noto Serif Indic families for the matched scripts."
+  },
+  "Nara": {
+   "class": "transitional-serif",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Spectral",
+    "Literata"
+   ],
+   "note": "Text serifs."
+  },
+  "Neue Helvetica": {
+   "class": "neo-grotesque-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Instrument Sans",
+    "Inter Tight",
+    "Arimo"
+   ],
+   "note": "No free Helvetica; these share its build. Arimo matches Arial metrics."
+  },
+  "Helvetica Now": {
+   "class": "neo-grotesque-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Instrument Sans",
+    "Inter Tight"
+   ],
+   "note": "Neo-grotesques with a display cut."
+  },
+  "Univers Next": {
+   "class": "neo-grotesque-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Instrument Sans",
+    "Golos Text"
+   ],
+   "note": "No close free Univers; rational neo-grotesques."
+  },
+  "Frutiger": {
+   "class": "humanist-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Source Sans 3",
+    "Hind",
+    "Mukta"
+   ],
+   "note": "Open humanist signage sans."
+  },
+  "Avenir Next": {
+   "class": "geometric-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Nunito Sans",
+    "Figtree"
+   ],
+   "note": "Humanised geometrics."
+  },
+  "Futura Now": {
+   "class": "geometric-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Jost",
+    "League Spartan"
+   ],
+   "note": "Futura models."
+  },
+  "Optima nova": {
+   "class": "glyphic",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Marcellus",
+    "Belleza",
+    "Tenor Sans"
+   ],
+   "note": "Flared sans models; none is a true Optima."
+  },
+  "Gill Sans": {
+   "class": "humanist-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Cabin",
+    "PT Sans"
+   ],
+   "note": "British humanist."
+  },
+  "DIN Next": {
+   "class": "grotesque-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Barlow",
+    "Overpass"
+   ],
+   "note": "Engineered grotesques."
+  },
+  "Times New Roman": {
+   "class": "transitional-serif",
+   "kind": "system",
+   "free_alternatives": [
+    "Tinos",
+    "STIX Two Text"
+   ],
+   "note": "Tinos matches Times New Roman metrics."
+  },
+  "Monotype Baskerville": {
+   "class": "transitional-serif",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Libre Baskerville",
+    "Baskervville"
+   ],
+   "note": "Baskerville models."
+  },
+  "Bembo Book": {
+   "class": "old-style-serif",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Cardo",
+    "Crimson Pro"
+   ],
+   "note": "Cardo is modelled on the Aldine roman Bembo comes from."
+  },
+  "Sabon Next": {
+   "class": "old-style-serif",
+   "kind": "commercial",
+   "free_alternatives": [
+    "EB Garamond",
+    "Crimson Pro"
+   ],
+   "note": "Garamond models."
+  },
+  "Palatino nova": {
+   "class": "old-style-serif",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Crimson Pro",
+    "Cardo"
+   ],
+   "note": "Loose: no free Palatino; calligraphic old-style text."
+  },
+  "Linotype Didot": {
+   "class": "didone",
+   "kind": "commercial",
+   "free_alternatives": [
+    "GFS Didot",
+    "Bodoni Moda",
+    "Playfair Display"
+   ],
+   "note": "Didot models."
+  },
+  "Rockwell": {
+   "class": "slab",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Arvo",
+    "Zilla Slab"
+   ],
+   "note": "Geometric slabs."
+  },
+  "Gotham": {
+   "class": "geometric-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Montserrat",
+    "Figtree",
+    "Red Hat Display"
+   ],
+   "note": "Montserrat shares the signage source but is overused."
+  },
+  "Gotham Rounded": {
+   "class": "rounded-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Nunito",
+    "Quicksand"
+   ],
+   "note": "Rounded geometrics."
+  },
+  "Whitney": {
+   "class": "humanist-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Source Sans 3",
+    "Fira Sans"
+   ],
+   "note": "Compact humanist."
+  },
+  "Ideal Sans": {
+   "class": "humanist-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Alegreya Sans",
+    "Cabin"
+   ],
+   "note": "Calligraphic humanist."
+  },
+  "Mercury Text": {
+   "class": "transitional-serif",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Source Serif 4",
+    "Merriweather"
+   ],
+   "note": "Robust newspaper text."
+  },
+  "Chronicle Text": {
+   "class": "transitional-serif",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Libre Baskerville",
+    "Source Serif 4"
+   ],
+   "note": "Scotch-roman text."
+  },
+  "Hoefler Text": {
+   "class": "old-style-serif",
+   "kind": "commercial",
+   "free_alternatives": [
+    "EB Garamond",
+    "Crimson Pro"
+   ],
+   "note": "Garalde text."
+  },
+  "Sentinel": {
+   "class": "slab",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Zilla Slab",
+    "Bitter"
+   ],
+   "note": "Clarendon slabs."
+  },
+  "Archer": {
+   "class": "slab",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Arvo",
+    "Josefin Slab"
+   ],
+   "note": "Geometric slabs; Josefin Slab keeps the light, domestic feel."
+  },
+  "Operator Mono": {
+   "class": "mono",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Monaspace Radon",
+    "JetBrains Mono"
+   ],
+   "note": "Monaspace Radon has a handwritten italic flavour."
+  },
+  "Kohinoor Devanagari": {
+   "class": "humanist-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Hind",
+    "Mukta"
+   ],
+   "note": "Hind is ITF's free sister design."
+  },
+  "Kohinoor Bangla": {
+   "class": "humanist-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Hind Siliguri",
+    "Anek Bangla"
+   ],
+   "note": "Bengali sans with Latin."
+  },
+  "Kohinoor Telugu": {
+   "class": "humanist-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Hind Guntur",
+    "Anek Telugu"
+   ],
+   "note": "Telugu sans with Latin."
+  },
+  "Kohinoor Gujarati": {
+   "class": "humanist-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Hind Vadodara",
+    "Anek Gujarati"
+   ],
+   "note": "Gujarati sans with Latin."
+  },
+  "Helvetica": {
+   "class": "neo-grotesque-sans",
+   "kind": "system",
+   "free_alternatives": [
+    "Instrument Sans",
+    "Inter Tight",
+    "Arimo"
+   ],
+   "note": "No free Helvetica; these share its build."
+  },
+  "Helvetica Neue": {
+   "class": "neo-grotesque-sans",
+   "kind": "system",
+   "free_alternatives": [
+    "Instrument Sans",
+    "Inter Tight",
+    "Arimo"
+   ],
+   "note": "No free Helvetica; these share its build."
+  },
+  "Neue Haas Grotesk": {
+   "class": "neo-grotesque-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Inter Tight",
+    "Instrument Sans"
+   ],
+   "note": "Tight neo-grotesques."
+  },
+  "Arial": {
+   "class": "neo-grotesque-sans",
+   "kind": "system",
+   "free_alternatives": [
+    "Arimo"
+   ],
+   "note": "Arimo matches Arial metrics."
+  },
+  "Univers": {
+   "class": "neo-grotesque-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Instrument Sans",
+    "Golos Text"
+   ],
+   "note": "No close free Univers."
+  },
+  "Akzidenz-Grotesk": {
+   "class": "grotesque-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Work Sans",
+    "Schibsted Grotesk",
+    "Archivo"
+   ],
+   "note": "Early-grotesque models."
+  },
+  "Franklin Gothic": {
+   "class": "grotesque-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Libre Franklin",
+    "Public Sans"
+   ],
+   "note": "Libre Franklin is a Franklin Gothic interpretation."
+  },
+  "News Gothic": {
+   "class": "grotesque-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "News Cycle"
+   ],
+   "note": "News Cycle is a News Gothic revival."
+  },
+  "Trade Gothic": {
+   "class": "grotesque-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Archivo Narrow",
+    "Pathway Gothic One"
+   ],
+   "note": "Narrow grotesques."
+  },
+  "DIN": {
+   "class": "grotesque-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Barlow",
+    "Overpass"
+   ],
+   "note": "Engineered grotesques."
+  },
+  "Eurostile": {
+   "class": "display",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Michroma",
+    "Saira"
+   ],
+   "note": "Squarish extended sans."
+  },
+  "Microgramma": {
+   "class": "display",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Michroma"
+   ],
+   "note": "Michroma follows Microgramma closely."
+  },
+  "Myriad": {
+   "class": "humanist-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Source Sans 3",
+    "PT Sans"
+   ],
+   "note": "Same Adobe humanist line."
+  },
+  "FF Meta": {
+   "class": "humanist-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Fira Sans"
+   ],
+   "note": "Fira Sans was developed from Meta by Erik Spiekermann's team."
+  },
+  "Johnston": {
+   "class": "humanist-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Cabin"
+   ],
+   "note": "Cabin takes its cue from Johnston."
+  },
+  "Optima": {
+   "class": "glyphic",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Marcellus",
+    "Belleza",
+    "Tenor Sans"
+   ],
+   "note": "Flared sans models."
+  },
+  "Futura": {
+   "class": "geometric-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Jost",
+    "League Spartan"
+   ],
+   "note": "Futura models."
+  },
+  "Avenir": {
+   "class": "geometric-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Nunito Sans",
+    "Figtree",
+    "Mulish"
+   ],
+   "note": "Humanised geometrics."
+  },
+  "Century Gothic": {
+   "class": "geometric-sans",
+   "kind": "system",
+   "free_alternatives": [
+    "Questrial",
+    "Didact Gothic"
+   ],
+   "note": "Avant Garde-style geometrics."
+  },
+  "ITC Avant Garde Gothic": {
+   "class": "geometric-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Questrial",
+    "Didact Gothic"
+   ],
+   "note": "Circular geometrics."
+  },
+  "Circular": {
+   "class": "geometric-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "DM Sans",
+    "Outfit",
+    "Figtree"
+   ],
+   "note": "Friendly geometrics."
+  },
+  "Kabel": {
+   "class": "geometric-sans",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Jost",
+    "Josefin Sans"
+   ],
+   "note": "Loose: 1920s geometrics."
+  },
+  "Segoe UI": {
+   "class": "humanist-sans",
+   "kind": "system",
+   "free_alternatives": [
+    "Noto Sans",
+    "Open Sans"
+   ],
+   "note": "Windows UI humanist."
+  },
+  "Selawik": {
+   "class": "humanist-sans",
+   "kind": "open",
+   "free_alternatives": [
+    "Open Sans",
+    "Noto Sans"
+   ],
+   "note": "Microsoft's open Segoe UI fallback; not in any snapshot here."
+  },
+  "SF Pro": {
+   "class": "neo-grotesque-sans",
+   "kind": "system",
+   "free_alternatives": [
+    "Inter",
+    "Inter Tight"
+   ],
+   "note": "Inter is the usual stand-in and is overused; prefer system-ui for Apple UI."
+  },
+  "SF Mono": {
+   "class": "mono",
+   "kind": "system",
+   "free_alternatives": [
+    "JetBrains Mono",
+    "IBM Plex Mono"
+   ],
+   "note": "Coding monos."
+  },
+  "Menlo": {
+   "class": "mono",
+   "kind": "system",
+   "free_alternatives": [
+    "DejaVu Mono",
+    "JetBrains Mono"
+   ],
+   "note": "Menlo derives from Bitstream Vera Sans Mono, like DejaVu Mono."
+  },
+  "Consolas": {
+   "class": "mono",
+   "kind": "system",
+   "free_alternatives": [
+    "Inconsolata"
+   ],
+   "note": "Inconsolata was inspired by Consolas."
+  },
+  "Courier New": {
+   "class": "mono",
+   "kind": "system",
+   "free_alternatives": [
+    "Courier Prime",
+    "Cousine"
+   ],
+   "note": "Cousine matches Courier New metrics."
+  },
+  "Courier": {
+   "class": "mono",
+   "kind": "system",
+   "free_alternatives": [
+    "Courier Prime",
+    "Cousine"
+   ],
+   "note": "Typewriter monos."
+  },
+  "Verdana": {
+   "class": "humanist-sans",
+   "kind": "system",
+   "free_alternatives": [
+    "DejaVu Sans",
+    "PT Sans"
+   ],
+   "note": "DejaVu derives from Bitstream Vera, a close relative."
+  },
+  "Tahoma": {
+   "class": "humanist-sans",
+   "kind": "system",
+   "free_alternatives": [
+    "DejaVu Sans",
+    "Noto Sans"
+   ],
+   "note": "Compact humanist."
+  },
+  "Calibri": {
+   "class": "humanist-sans",
+   "kind": "system",
+   "free_alternatives": [
+    "Carlito"
+   ],
+   "note": "Carlito matches Calibri metrics."
+  },
+  "Cambria": {
+   "class": "transitional-serif",
+   "kind": "system",
+   "free_alternatives": [
+    "Caladea"
+   ],
+   "note": "Caladea matches Cambria metrics."
+  },
+  "Georgia": {
+   "class": "transitional-serif",
+   "kind": "system",
+   "free_alternatives": [
+    "Gelasio"
+   ],
+   "note": "Gelasio matches Georgia metrics."
+  },
+  "Times": {
+   "class": "transitional-serif",
+   "kind": "system",
+   "free_alternatives": [
+    "Tinos",
+    "STIX Two Text"
+   ],
+   "note": "Times models."
+  },
+  "Garamond": {
+   "class": "old-style-serif",
+   "kind": "commercial",
+   "free_alternatives": [
+    "EB Garamond",
+    "Cormorant Garamond"
+   ],
+   "note": "Garamond models."
+  },
+  "Sabon": {
+   "class": "old-style-serif",
+   "kind": "commercial",
+   "free_alternatives": [
+    "EB Garamond",
+    "Crimson Pro"
+   ],
+   "note": "Garamond models."
+  },
+  "Bembo": {
+   "class": "old-style-serif",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Cardo",
+    "Crimson Pro"
+   ],
+   "note": "Aldine models."
+  },
+  "Centaur": {
+   "class": "old-style-serif",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Cardo"
+   ],
+   "note": "Venetian-Aldine."
+  },
+  "Minion": {
+   "class": "old-style-serif",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Crimson Pro"
+   ],
+   "note": "Crimson follows Minion."
+  },
+  "Caslon": {
+   "class": "old-style-serif",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Libre Caslon Text",
+    "Libre Caslon Display"
+   ],
+   "note": "Caslon models."
+  },
+  "Baskerville": {
+   "class": "transitional-serif",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Libre Baskerville",
+    "Baskervville"
+   ],
+   "note": "Baskerville models."
+  },
+  "Didot": {
+   "class": "didone",
+   "kind": "commercial",
+   "free_alternatives": [
+    "GFS Didot",
+    "Playfair Display",
+    "Bodoni Moda"
+   ],
+   "note": "Didot models."
+  },
+  "Bodoni": {
+   "class": "didone",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Bodoni Moda",
+    "Libre Bodoni"
+   ],
+   "note": "Bodoni models."
+  },
+  "Walbaum": {
+   "class": "didone",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Bodoni Moda",
+    "Old Standard TT"
+   ],
+   "note": "German modern face models."
+  },
+  "Century Schoolbook": {
+   "class": "transitional-serif",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Old Standard TT",
+    "Domine"
+   ],
+   "note": "Loose: no free Century; sturdy 19th-century-flavoured text."
+  },
+  "Palatino": {
+   "class": "old-style-serif",
+   "kind": "system",
+   "free_alternatives": [
+    "Crimson Pro",
+    "Cardo"
+   ],
+   "note": "Loose: no free Palatino."
+  },
+  "Goudy Old Style": {
+   "class": "old-style-serif",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Sorts Mill Goudy",
+    "Goudy Bookletter 1911"
+   ],
+   "note": "Goudy revivals."
+  },
+  "Trajan": {
+   "class": "glyphic",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Cinzel"
+   ],
+   "note": "Roman inscriptional capitals."
+  },
+  "Copperplate Gothic": {
+   "class": "glyphic",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Cinzel",
+    "Marcellus SC"
+   ],
+   "note": "Loose: wide capitals with small serifs."
+  },
+  "Albertus": {
+   "class": "glyphic",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Marcellus"
+   ],
+   "note": "Flared glyphic capitals."
+  },
+  "Friz Quadrata": {
+   "class": "glyphic",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Marcellus",
+    "Cinzel"
+   ],
+   "note": "Glyphic models."
+  },
+  "Lithos": {
+   "class": "glyphic",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Josefin Sans",
+    "Marcellus"
+   ],
+   "note": "Loose: monoline inscriptional capitals."
+  },
+  "Peignot": {
+   "class": "display",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Poiret One"
+   ],
+   "note": "Deco unicase feel."
+  },
+  "Broadway": {
+   "class": "display",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Limelight"
+   ],
+   "note": "Deco display."
+  },
+  "Cooper Black": {
+   "class": "old-style-serif",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Fraunces",
+    "Young Serif"
+   ],
+   "note": "Soft heavy serifs; set Fraunces at its soft, heavy end."
+  },
+  "Recoleta": {
+   "class": "old-style-serif",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Fraunces",
+    "Young Serif"
+   ],
+   "note": "Soft 1970s serifs."
+  },
+  "Brush Script": {
+   "class": "script",
+   "kind": "system",
+   "free_alternatives": [
+    "Kaushan Script",
+    "Yellowtail"
+   ],
+   "note": "Brush scripts."
+  },
+  "Snell Roundhand": {
+   "class": "script",
+   "kind": "system",
+   "free_alternatives": [
+    "Pinyon Script",
+    "Great Vibes"
+   ],
+   "note": "Roundhand scripts."
+  },
+  "Edwardian Script": {
+   "class": "script",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Pinyon Script",
+    "Monsieur La Doulaise"
+   ],
+   "note": "Formal scripts."
+  },
+  "Comic Sans MS": {
+   "class": "script",
+   "kind": "system",
+   "free_alternatives": [
+    "Comic Neue"
+   ],
+   "note": "Comic Neue refines the same idea."
+  },
+  "Old English Text": {
+   "class": "blackletter",
+   "kind": "system",
+   "free_alternatives": [
+    "UnifrakturMaguntia"
+   ],
+   "note": "Textura-style blackletter."
+  },
+  "Berkeley Mono": {
+   "class": "mono",
+   "kind": "commercial",
+   "free_alternatives": [
+    "JetBrains Mono",
+    "IBM Plex Mono"
+   ],
+   "note": "Coding monos."
+  },
+  "Lucida Grande": {
+   "class": "humanist-sans",
+   "kind": "system",
+   "free_alternatives": [
+    "PT Sans",
+    "Noto Sans"
+   ],
+   "note": "Humanist UI sans."
+  },
+  "Clarendon": {
+   "class": "slab",
+   "kind": "commercial",
+   "free_alternatives": [
+    "Sanchez",
+    "Kameron"
+   ],
+   "note": "Bracketed slabs."
+  },
+  "Mangal": {
+   "class": "humanist-sans",
+   "kind": "system",
+   "free_alternatives": [
+    "Noto Sans Devanagari",
+    "Mukta"
+   ],
+   "note": "Windows Devanagari."
+  },
+  "Nirmala UI": {
+   "class": "humanist-sans",
+   "kind": "system",
+   "free_alternatives": [
+    "Noto Sans Devanagari",
+    "Hind"
+   ],
+   "note": "Windows Indic UI."
+  },
+  "Geeza Pro": {
+   "class": "transitional-serif",
+   "kind": "system",
+   "free_alternatives": [
+    "Noto Naskh Arabic",
+    "Amiri"
+   ],
+   "note": "Apple Arabic."
+  },
+  "Hiragino Sans": {
+   "class": "humanist-sans",
+   "kind": "system",
+   "free_alternatives": [
+    "Noto Sans JP",
+    "Zen Kaku Gothic New"
+   ],
+   "note": "Apple Japanese gothic."
+  },
+  "Hiragino Mincho": {
+   "class": "transitional-serif",
+   "kind": "system",
+   "free_alternatives": [
+    "Noto Serif JP",
+    "Shippori Mincho"
+   ],
+   "note": "Apple Japanese mincho."
+  },
+  "PingFang SC": {
+   "class": "humanist-sans",
+   "kind": "system",
+   "free_alternatives": [
+    "Noto Sans SC"
+   ],
+   "note": "Apple Simplified Chinese."
+  },
+  "Microsoft YaHei": {
+   "class": "humanist-sans",
+   "kind": "system",
+   "free_alternatives": [
+    "Noto Sans SC"
+   ],
+   "note": "Windows Simplified Chinese."
+  },
+  "Apple SD Gothic Neo": {
+   "class": "humanist-sans",
+   "kind": "system",
+   "free_alternatives": [
+    "Noto Sans KR",
+    "Nanum Gothic"
+   ],
+   "note": "Apple Korean."
+  },
+  "Thonburi": {
+   "class": "humanist-sans",
+   "kind": "system",
+   "free_alternatives": [
+    "Noto Sans Thai",
+    "Sarabun"
+   ],
+   "note": "Apple Thai."
+  }
+ }
+}
