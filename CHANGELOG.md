@@ -4,6 +4,8 @@ Kosha follows [semantic versioning](https://semver.org). A skill updated upstrea
 
 ## Unreleased
 
+## 2.1.1 (2026-11-28)
+
 - `design-styles`: adds Indian modernist architecture (Chandigarh, Kahn's IIM Ahmedabad, Doshi, Correa, Laurie Baker), for 249 styles; `suggest` now reads domain words (fintech, meditation, museum and more) and favours styles from a place the brief names.
 
 ## 2.1.0 (2026-11-28)
