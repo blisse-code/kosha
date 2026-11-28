@@ -55,26 +55,32 @@ function copy(src, dest, skill) {
 
 for (const s of cat.skills) copy(path.join(ROOT, 'skills', s.name), path.join(OUT, 'skills', s.name), s.name);
 
-// The directory's validator cannot inspect a file over about 1 MB, so the style atlas ships as one file per
-// family (the same families as references/atlas/), and every page that names the single file is pointed at them.
+// The directory's validator refused the single atlas file, then the indian-roots family file at every size tried,
+// so the atlas ships as one file per style, data/styles/<family>/<id>.json, plus a small index; every page that
+// names the single file is pointed at them. The build checks that the parts rebuild the original exactly.
 const stylesSrc = path.join(OUT, 'skills', 'design-styles', 'data', 'styles.json');
 if (fs.existsSync(stylesSrc)) {
   const styles = readJSON(stylesSrc);
   const dir = path.join(OUT, 'skills', 'design-styles', 'data', 'styles');
-  fs.mkdirSync(dir, { recursive: true });
   const families = [...new Set(styles.map((s) => s.family))];
-  // One line per field: a 1-space indent made the largest family 10,944 lines, which the validator refused even at 0.33 MB.
-  const compact = (list) => '[\n' + list.map((s) => ' {\n' + Object.entries(s).map(([k, v]) => `  ${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(',\n') + '\n }').join(',\n') + '\n]\n';
-  for (const f of families) fs.writeFileSync(path.join(dir, `${f}.json`), compact(styles.filter((s) => s.family === f)));
+  const pretty = (s) => '{\n' + Object.entries(s).map(([k, v]) => ` ${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(',\n') + '\n}\n';
+  for (const s of styles) {
+    fs.mkdirSync(path.join(dir, s.family), { recursive: true });
+    fs.writeFileSync(path.join(dir, s.family, `${s.id}.json`), pretty(s));
+  }
+  const index = styles.map((s) => ({ id: s.id, name: s.name, family: s.family, file: `${s.family}/${s.id}.json`, summary: s.summary }));
+  fs.writeFileSync(path.join(dir, 'index.json'), '[\n' + index.map((e) => ' ' + JSON.stringify(e)).join(',\n') + '\n]\n');
+  const rebuilt = index.map((e) => readJSON(path.join(dir, e.file)));
+  if (JSON.stringify(rebuilt) !== JSON.stringify(styles)) { console.error('error KOSHA_E_DIRECTORY: the split style files do not rebuild data/styles.json exactly'); process.exit(1); }
   fs.rmSync(stylesSrc);
-  fs.writeFileSync(path.join(dir, 'README.md'), `# Style data\n\nIn this edition the ${styles.length} styles are split into one JSON file per family, so each file stays small enough to inspect: ${families.map((f) => `\`${f}.json\``).join(', ')}. Each file is a list of style objects in the shape described in \`references/graph.md\`. Together they are the full edition's single \`data/styles.json\`.\n`);
+  fs.writeFileSync(path.join(dir, 'README.md'), `# Style data\n\nIn this edition each of the ${styles.length} styles is its own JSON file, \`<family>/<id>.json\`, in ${families.length} family folders: ${families.map((f) => `\`${f}/\``).join(', ')}. \`index.json\` lists every style with its id, name, family, file and summary, so read it first and open only the styles you need. Each style file has the shape described in \`references/graph.md\`. In the index's order, the files are exactly the full edition's single \`data/styles.json\`.\n`);
   (function rewrite(d) {
     for (const e of fs.readdirSync(d, { withFileTypes: true })) {
       const p = path.join(d, e.name);
       if (e.isDirectory()) { rewrite(p); continue; }
       if (!/\.md$/.test(e.name) || p.startsWith(dir)) continue;
       const t = fs.readFileSync(p, 'utf8');
-      const n = t.replace(/data\/styles\.json/g, 'data/styles/*.json');
+      const n = t.replace(/data\/styles\.json/g, 'data/styles/ (index.json, then <family>/<id>.json)');
       if (n !== t) fs.writeFileSync(p, n);
     }
   })(path.join(OUT, 'skills'));
