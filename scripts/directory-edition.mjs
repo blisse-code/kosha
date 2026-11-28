@@ -1,0 +1,93 @@
+#!/usr/bin/env node
+// Builds the directory edition: the Claude plugin directory accepts only Markdown, text, JSON, YAML and
+// PNG, JPEG, GIF, WebP or ICO images from organizations that are not Verified. This copies the skills with
+// only those files, adds a plugin manifest, icon, licence and README, and checks the result.
+//   node scripts/directory-edition.mjs [out-dir]     (default: dist/directory)
+// The release workflow publishes the result to the `directory` branch, which the directory tracks.
+import fs from 'node:fs';
+import path from 'node:path';
+import { ROOT, readJSON } from '../lib/core.mjs';
+
+const OUT = path.resolve(process.argv[2] || path.join(ROOT, 'dist', 'directory'));
+const ALLOWED = new Set(['.md', '.txt', '.json', '.yaml', '.yml', '.png', '.jpg', '.jpeg', '.gif', '.webp']);
+const BARE = new Set(['LICENSE', 'NOTICE']);
+const BANNED_NAMES = /^(claude\.md|claude\.local\.md|agents\.md|package\.json|package-lock\.json|pnpm-workspace\.yaml|requirements\.txt|yarn\.lock|\.kosha\.json)$/i;
+// Example screenshots and fixtures carry text such as install commands that the directory's scanner flags.
+const SKIP_DIRS = new Set(['tests', 'node_modules', '.git', '.claude', 'fixtures', 'evals']);
+const SKIP_PATHS = new Set(['slop-guard/examples']);
+const RISKY = [
+  [/curl\s[^\n|]*\|\s*(ba|z)?sh/i, 'download piped to a shell'],
+  [/wget\s[^\n|]*\|\s*(ba|z)?sh/i, 'download piped to a shell'],
+  [/\bnpx\s+(-y|--yes)\b/, 'npx auto-install'],
+  [/\buvx\s/, 'uvx run'],
+  [/\$\{?[A-Z_]*(TOKEN|SECRET|API_KEY)\}?/, 'credential variable'],
+  [/\.npmrc|\.netrc|\.aws\/credentials/, 'credential file'],
+];
+
+const cat = readJSON(path.join(ROOT, 'catalog.json'));
+const pkg = readJSON(path.join(ROOT, 'package.json'));
+fs.rmSync(OUT, { recursive: true, force: true });
+fs.mkdirSync(path.join(OUT, '.claude-plugin'), { recursive: true });
+
+const dropped = {};
+function copy(src, dest, skill) {
+  for (const e of fs.readdirSync(src, { withFileTypes: true })) {
+    const s = path.join(src, e.name);
+    const d = path.join(dest, e.name);
+    if (e.isSymbolicLink()) continue;
+    if (e.isDirectory()) {
+      if (SKIP_DIRS.has(e.name) || SKIP_PATHS.has(path.relative(path.join(ROOT, 'skills'), s).split(path.sep).join('/'))) { (dropped[skill] ||= []).push(`${path.relative(path.join(ROOT, 'skills', skill), s)}/`); continue; }
+      copy(s, d, skill);
+      continue;
+    }
+    const ext = path.extname(e.name).toLowerCase();
+    const ok = (ALLOWED.has(ext) || BARE.has(e.name)) && !BANNED_NAMES.test(e.name);
+    const text = ok && !/\.(png|jpe?g|gif|webp)$/.test(ext) ? fs.readFileSync(s, 'utf8') : null;
+    if (!ok || (text && text.startsWith('#!'))) { (dropped[skill] ||= []).push(path.relative(path.join(ROOT, 'skills', skill), s)); continue; }
+    fs.mkdirSync(dest, { recursive: true });
+    fs.copyFileSync(s, d);
+  }
+}
+
+for (const s of cat.skills) copy(path.join(ROOT, 'skills', s.name), path.join(OUT, 'skills', s.name), s.name);
+
+// A skill that lost scripts says so, so the agent knows where the tool lives.
+for (const [skill, files] of Object.entries(dropped)) {
+  const scripts = files.filter((f) => /\.(m?js|cjs|py|sh)$/.test(f));
+  if (!scripts.length) continue;
+  const note = `# About this edition\n\nThis copy of \`${skill}\` comes from the Claude plugin directory edition of Kosha, which ships instructions and data only. The following helper scripts are in the full edition and are not included here:\n\n${scripts.map((f) => `- \`${f}\``).join('\n')}\n\nThe guidance in SKILL.md and the references works without them. To use the scripts, install the full edition of Kosha from its GitHub repository, https://github.com/blisse-code/kosha, or the npm package kosha-skills, following the instructions in that README.\n`;
+  fs.writeFileSync(path.join(OUT, 'skills', skill, 'EDITION.md'), note);
+}
+
+const plugin = readJSON(path.join(ROOT, '.claude-plugin', 'plugin.json'));
+fs.writeFileSync(path.join(OUT, '.claude-plugin', 'plugin.json'), JSON.stringify(plugin, null, 2) + '\n');
+fs.copyFileSync(path.join(ROOT, '.claude-plugin', 'icon.png'), path.join(OUT, '.claude-plugin', 'icon.png'));
+fs.copyFileSync(path.join(ROOT, 'LICENSE'), path.join(OUT, 'LICENSE'));
+fs.copyFileSync(path.join(ROOT, 'NOTICE'), path.join(OUT, 'NOTICE'));
+fs.copyFileSync(path.join(ROOT, 'PRIVACY.md'), path.join(OUT, 'PRIVACY.md'));
+const layers = cat.layers.map((l) => `### ${l.label} (${l.sanskrit})\n\n${l.summary}\n\n${l.skills.map((n) => `- \`${n}\``).join('\n')}`).join('\n\n');
+fs.writeFileSync(path.join(OUT, 'README.md'), `# Kosha (directory edition)\n\nKosha (कोश) is a set of ${cat.skills.length} agent skills for running real design projects with AI, in ${cat.layers.length} layers. This edition, version ${pkg.version}, is built for the Claude plugin directory and holds the skills' instructions, references and data only.\n\nThe full edition, with the helper scripts some skills use (the motion audit, the style graph tool, the slop-guard checker, the harness scaffold), the CLI and the documentation, is at https://github.com/blisse-code/kosha.\n\n${layers}\n\n## Licence\n\nMIT; each skill keeps its own licence file. See NOTICE.\n`);
+
+// Check the edition the way the directory will.
+const problems = [];
+(function scan(dir) {
+  for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+    const p = path.join(dir, e.name);
+    if (e.isDirectory()) { scan(p); continue; }
+    const ext = path.extname(e.name).toLowerCase();
+    if (!(ALLOWED.has(ext) || BARE.has(e.name))) problems.push(`${path.relative(OUT, p)}: file type not allowed`);
+    if (/\.(png|jpe?g|gif|webp)$/.test(ext)) continue;
+    const t = fs.readFileSync(p, 'utf8');
+    if (t.includes('\0')) problems.push(`${path.relative(OUT, p)}: contains NUL bytes`);
+    for (const [re, why] of RISKY) if (re.test(t)) problems.push(`${path.relative(OUT, p)}: ${why} (${t.match(re)[0]})`);
+  }
+})(OUT);
+
+const count = (d) => fs.readdirSync(d, { withFileTypes: true }).reduce((n, e) => n + (e.isDirectory() ? count(path.join(d, e.name)) : 1), 0);
+console.log(`directory edition: ${count(OUT)} files in ${path.relative(ROOT, OUT) || OUT}`);
+for (const [skill, files] of Object.entries(dropped)) console.log(`  ${skill}: left out ${files.length} (${files.slice(0, 4).join(', ')}${files.length > 4 ? ', …' : ''})`);
+if (problems.length) {
+  console.error(`error KOSHA_E_DIRECTORY: ${problems.length} problem(s):\n${problems.map((p) => '  ' + p).join('\n')}`);
+  process.exit(1);
+}
+console.log('directory edition passes the local checks');

@@ -1,5 +1,6 @@
 {
   "name": "kosha",
+  "displayName": "Kosha",
   "version": "2.0.0",
   "description": "15 agent skills for running real design projects with AI, in 5 layers: make, voice, think, judgement, system.",
   "author": {
@@ -8,6 +9,9 @@
   },
   "homepage": "https://github.com/blisse-code/kosha",
   "repository": "https://github.com/blisse-code/kosha",
+  "documentationUrl": "https://github.com/blisse-code/kosha#readme",
+  "supportUrl": "https://github.com/blisse-code/kosha/issues",
+  "privacyPolicyUrl": "https://github.com/blisse-code/kosha/blob/main/PRIVACY.md",
   "license": "MIT",
   "keywords": [
     "agent-skills",

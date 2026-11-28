@@ -64,3 +64,10 @@ test('terminal escape sequences from scanned files are not printed', () => {
   assert.ok(!out.includes('\u001b'), 'escape character reached the output');
   assert.match(out, /MA009/);
 });
+
+test('--brief prints one line per finding', () => {
+  const out = run(path.join(HERE, 'fixtures', 'bad'), '--brief').out.trim().split('\n');
+  const findings = out.filter((l) => /^(HIGH|MEDIUM|LOW)/.test(l));
+  assert.ok(findings.length > 10);
+  assert.ok(findings.every((l) => /:\d+$/.test(l)));
+});

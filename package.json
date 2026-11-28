@@ -15,7 +15,8 @@
     "catalog.json",
     "LICENSE",
     "NOTICE",
-    "CHANGELOG.md"
+    "CHANGELOG.md",
+    "PRIVACY.md"
   ],
   "engines": {
     "node": ">=18.17"

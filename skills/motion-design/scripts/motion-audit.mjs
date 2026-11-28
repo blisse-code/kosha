@@ -35,7 +35,7 @@ const REDUCED = /prefers-reduced-motion|useReducedMotion|reducedMotion|accessibi
 const LAYOUT = /(?<![\w-])(width|height|min-height|max-height|min-width|max-width|top|left|right|bottom|inset|margin(?:-[a-z]+)?|padding(?:-[a-z]+)?|font-size|border-width|grid-template-rows|grid-template-columns)(?![\w-])/g;
 
 function usage(code) {
-  console.log('Usage: node motion-audit.mjs <files or folders...> [--json] [--fail-on high|medium|low] [--list]');
+  console.log('Usage: node motion-audit.mjs <files or folders...> [--json | --brief] [--fail-on high|medium|low] [--list]');
   process.exit(code);
 }
 
@@ -165,7 +165,11 @@ function auditFile({ file, ext }, findings, state) {
   }
   const kind = EXT_CSS.has(ext) ? 'css' : EXT_MARKUP.has(ext) ? 'markup' : 'script';
   const text = stripComments(raw, kind, ext);
-  const add = (rule, index, detail, severity = RULES[rule].severity) => findings.push({ rule, severity, file, line: lineOf(text, index), detail, why: RULES[rule].why, fix: RULES[rule].fix });
+  const add = (rule, index, detail, severity = RULES[rule].severity) => {
+    const line = lineOf(text, index);
+    if (findings.some((f) => f.rule === rule && f.file === file && f.line === line)) return;
+    findings.push({ rule, severity, file, line, detail, why: RULES[rule].why, fix: RULES[rule].fix });
+  };
   if (REDUCED.test(text)) state.reduced = true;
 
   for (const { css, offset } of cssRegions(text, ext)) {
@@ -260,6 +264,7 @@ function main() {
     return;
   }
   const json = args.includes('--json');
+  const brief = args.includes('--brief');
   const fi = args.indexOf('--fail-on');
   const failOn = fi > -1 ? args[fi + 1] : 'high';
   if (!SEV[failOn]) usage(2);
@@ -283,7 +288,7 @@ function main() {
   } else {
     // Text from scanned files may carry terminal escape sequences; strip control characters before printing.
     const safe = (t) => String(t).replace(/[\x00-\x08\x0b-\x1f\x7f\x9b]/g, '');
-    for (const f of findings) console.log(`${f.severity.toUpperCase().padEnd(7)}${f.rule.padEnd(38)}${safe(f.file)}:${f.line}\n       ${safe(f.detail)}\n       ${f.why}\n       Fix: ${f.fix}\n`);
+    for (const f of findings) console.log(brief ? `${f.severity.toUpperCase().padEnd(7)}${f.rule.padEnd(38)}${safe(f.file)}:${f.line}` : `${f.severity.toUpperCase().padEnd(7)}${f.rule.padEnd(38)}${safe(f.file)}:${f.line}\n       ${safe(f.detail)}\n       ${f.why}\n       Fix: ${f.fix}\n`);
     console.log(`motion-audit: ${files.length} file(s), ${findings.length} finding(s): ${counts.high} high, ${counts.medium} medium, ${counts.low} low. Static checks only; review the motion moving, with reduced motion on, before calling it done.`);
   }
   if (state.readError || process.exitCode === 2) process.exitCode = 2;
