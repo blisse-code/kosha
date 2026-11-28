@@ -1,7 +1,7 @@
 {
   "name": "kosha",
   "displayName": "Kosha",
-  "version": "2.1.1",
+  "version": "2.2.0",
   "description": "19 agent skills for running real design projects with AI, in 5 layers: make, voice, think, judgement, system.",
   "author": {
     "name": "Chiranjeet Banerjee",

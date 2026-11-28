@@ -4,6 +4,8 @@ Kosha follows [semantic versioning](https://semver.org). A skill updated upstrea
 
 ## Unreleased
 
+## 2.2.0 (2026-11-28)
+
 - New: `color-palette`. Builds full role palettes, light and dark, from a style, a brand or a few colours:
   - OKLCH ramps that keep a brand colour exactly;
   - WCAG 2.2 checks, with APCA as guidance;
