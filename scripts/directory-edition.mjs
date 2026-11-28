@@ -13,6 +13,8 @@ const ALLOWED = new Set(['.md', '.txt', '.json', '.yaml', '.yml', '.png', '.jpg'
 const BARE = new Set(['LICENSE', 'NOTICE']);
 // A 2 MB JSON file was refused as uninspectable; a 0.73 MB one passed. Stay under 1 MB.
 const MAX_BYTES = 1_000_000;
+// Files of 10,944 lines were refused too (10,673 passed). Keep well under that.
+const MAX_LINES = 5_000;
 const BANNED_NAMES = /^(claude\.md|claude\.local\.md|agents\.md|package\.json|package-lock\.json|pnpm-workspace\.yaml|requirements\.txt|yarn\.lock|\.kosha\.json)$/i;
 // Example screenshots and fixtures carry text such as install commands that the directory's scanner flags.
 const SKIP_DIRS = new Set(['tests', 'node_modules', '.git', '.claude', 'fixtures', 'evals']);
@@ -61,7 +63,9 @@ if (fs.existsSync(stylesSrc)) {
   const dir = path.join(OUT, 'skills', 'design-styles', 'data', 'styles');
   fs.mkdirSync(dir, { recursive: true });
   const families = [...new Set(styles.map((s) => s.family))];
-  for (const f of families) fs.writeFileSync(path.join(dir, `${f}.json`), JSON.stringify(styles.filter((s) => s.family === f), null, 1) + '\n');
+  // One line per field: a 1-space indent made the largest family 10,944 lines, which the validator refused even at 0.33 MB.
+  const compact = (list) => '[\n' + list.map((s) => ' {\n' + Object.entries(s).map(([k, v]) => `  ${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(',\n') + '\n }').join(',\n') + '\n]\n';
+  for (const f of families) fs.writeFileSync(path.join(dir, `${f}.json`), compact(styles.filter((s) => s.family === f)));
   fs.rmSync(stylesSrc);
   fs.writeFileSync(path.join(dir, 'README.md'), `# Style data\n\nIn this edition the ${styles.length} styles are split into one JSON file per family, so each file stays small enough to inspect: ${families.map((f) => `\`${f}.json\``).join(', ')}. Each file is a list of style objects in the shape described in \`references/graph.md\`. Together they are the full edition's single \`data/styles.json\`.\n`);
   (function rewrite(d) {
@@ -101,6 +105,7 @@ const problems = [];
     if (e.isDirectory()) { scan(p); continue; }
     const ext = path.extname(e.name).toLowerCase();
     if (!(ALLOWED.has(ext) || BARE.has(e.name))) problems.push(`${path.relative(OUT, p)}: file type not allowed`);
+    if (/\.(json|md|txt|ya?ml)$/.test(ext)) { const lines = fs.readFileSync(p, 'utf8').split('\n').length; if (lines > MAX_LINES) problems.push(`${path.relative(OUT, p)}: ${lines} lines, over the ${MAX_LINES} lines kept to`); }
     if (fs.statSync(p).size > MAX_BYTES) problems.push(`${path.relative(OUT, p)}: ${(fs.statSync(p).size / 1e6).toFixed(2)} MB, over the ${MAX_BYTES / 1e6} MB the validator inspects`);
     if (/\.(png|jpe?g|gif|webp)$/.test(ext)) continue;
     const t = fs.readFileSync(p, 'utf8');
