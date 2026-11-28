@@ -4,6 +4,8 @@ Kosha follows [semantic versioning](https://semver.org). A skill updated upstrea
 
 ## Unreleased
 
+## 2.2.1 (2026-11-28)
+
 - Fix: the palette, type-pair, brand-read, brand-weave and ds tools printed nothing when run through a symlinked folder (common for skills folders, and for macOS temp folders). They now compare real paths. A test runs every CLI through a symlink.
 
 ## 2.2.0 (2026-11-28)

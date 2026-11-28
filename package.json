@@ -1,6 +1,6 @@
 {
   "name": "kosha-skills",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "description": "Kosha (कोश): agent skills for running real design projects with AI. Motion design, slides, logos, image direction, storytelling, research, design and code standards, quality gates and harness building, for Claude Code, Codex and any agent that reads SKILL.md.",
   "type": "module",
   "bin": {
