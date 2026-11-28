@@ -69,7 +69,22 @@ function targets(opts) {
   const base = opts.project ? process.cwd() : os.homedir();
   const all = { claude: path.join(base, '.claude', 'skills'), agents: path.join(base, '.agents', 'skills') };
   const picked = opts.agent === 'all' ? ['claude', 'agents'] : [opts.agent];
-  return picked.map((label) => ({ label, dir: all[label] }));
+  return picked.map((label) => {
+    const dir = all[label];
+    const linked = [path.dirname(dir), dir].find((p) => {
+      try {
+        return fs.lstatSync(p).isSymbolicLink();
+      } catch {
+        return false;
+      }
+    });
+    return { label, dir, linked };
+  });
+}
+
+// A target folder that is itself a link would make kosha write into wherever it points.
+function guardTarget(t, opts) {
+  if (t.linked && !opts.force) throw new KoshaError('KOSHA_E_TARGET_PARENT_LINK', `${tilde(t.linked)} is a link to ${fs.readlinkSync(t.linked)}, so kosha would write there.`, 'Add --force if that is where you want skills to go, or use --dir with the real folder.');
 }
 
 const tilde = (p) => (p.startsWith(os.homedir() + path.sep) ? '~' + p.slice(os.homedir().length) : p);
@@ -136,24 +151,53 @@ function install(skill, dir, cat, opts) {
 
   fs.mkdirSync(dir, { recursive: true });
   const staged = path.join(dir, `.${skill.name}.kosha-staged-${process.pid}`);
-  fs.rmSync(staged, { recursive: true, force: true });
-  fs.cpSync(path.join(SKILLS_DIR, skill.name), staged, { recursive: true });
-  for (const [rel, text] of Object.entries(skill.dotfiles || {})) {
-    const file = path.join(staged, ...rel.split('/'));
-    if (!fs.existsSync(file)) { fs.mkdirSync(path.dirname(file), { recursive: true }); fs.writeFileSync(file, text); }
-  }
-  const marker = { name: skill.name, layer: skill.layer, hash: skill.hash, kosha: cat.kosha, source: skill.source ? { repo: skill.source.repo, commit: skill.source.commit } : null, installedAt: new Date().toISOString() };
-  fs.writeFileSync(path.join(staged, MARKER), JSON.stringify(marker, null, 2) + '\n');
-
+  const parked = path.join(dir, `.${skill.name}.kosha-old-${process.pid}`);
   let backup = null;
-  if (now.kind === 'link') fs.unlinkSync(dest);
-  else if (now.kind === 'foreign') { backup = `${dest}.backup-${stamp()}`; fs.renameSync(dest, backup); }
-  else if (now.kind === 'kosha') fs.rmSync(dest, { recursive: true, force: true });
-  fs.renameSync(staged, dest);
+  try {
+    fs.rmSync(staged, { recursive: true, force: true });
+    fs.cpSync(path.join(SKILLS_DIR, skill.name), staged, { recursive: true });
+    for (const [rel, text] of Object.entries(skill.dotfiles || {})) {
+      const file = path.join(staged, ...rel.split('/'));
+      if (!fs.existsSync(file)) { fs.mkdirSync(path.dirname(file), { recursive: true }); fs.writeFileSync(file, text); }
+    }
+    const marker = { name: skill.name, layer: skill.layer, hash: skill.hash, kosha: cat.kosha, source: skill.source ? { repo: skill.source.repo, commit: skill.source.commit } : null, installedAt: new Date().toISOString() };
+    fs.writeFileSync(path.join(staged, MARKER), JSON.stringify(marker, null, 2) + '\n');
+    if (now.kind === 'none') fs.renameSync(staged, dest);
+    else if (now.kind === 'link') {
+      fs.unlinkSync(dest);
+      try {
+        fs.renameSync(staged, dest);
+      } catch (err) {
+        fs.symlinkSync(now.target, dest, 'dir');
+        throw err;
+      }
+    } else {
+      fs.renameSync(dest, parked);
+      try {
+        fs.renameSync(staged, dest);
+      } catch (err) {
+        fs.renameSync(parked, dest);
+        throw err;
+      }
+      if (now.kind === 'foreign') {
+        backup = path.join(path.dirname(dir), '.kosha-backups', `${skill.name}-${stamp()}`);
+        fs.mkdirSync(path.dirname(backup), { recursive: true });
+        fs.renameSync(parked, backup);
+      } else fs.rmSync(parked, { recursive: true, force: true });
+    }
+  } catch (err) {
+    if (err instanceof KoshaError) throw err;
+    throw new KoshaError('KOSHA_E_WRITE', `Could not write ${where}.`, `${err.code ? err.code + ': ' : ''}${err.message}. Whatever was there before is still in place.`);
+  } finally {
+    fs.rmSync(staged, { recursive: true, force: true });
+  }
   return { status: verb, where, backup: backup && tilde(backup) };
 }
 
+const NAME = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+
 function uninstall(name, dir, opts) {
+  if (!NAME.test(name)) throw new KoshaError('KOSHA_E_UNKNOWN_SKILL', `"${name}" is not a skill name.`, 'Skill names are lower case words joined by hyphens. See what is installed with `kosha status`.');
   const dest = path.join(dir, name);
   const now = inspect(dest);
   const where = tilde(dest);
@@ -167,7 +211,7 @@ function uninstall(name, dir, opts) {
 
 function installed(dir) {
   if (!fs.existsSync(dir)) return [];
-  return fs.readdirSync(dir).sort().map((n) => ({ n, s: inspect(path.join(dir, n)) })).filter((x) => x.s.kind === 'kosha').map((x) => ({ name: x.n, ...x.s }));
+  return fs.readdirSync(dir).filter((n) => !n.startsWith('.')).sort().map((n) => ({ n, s: inspect(path.join(dir, n)) })).filter((x) => x.s.kind === 'kosha').map((x) => ({ name: x.n, ...x.s }));
 }
 
 function stateOf(skill, entry) {
@@ -176,9 +220,16 @@ function stateOf(skill, entry) {
   return entry.marker.hash === skill?.hash ? 'current' : 'update available';
 }
 
-function runEach(names, tgts, fn) {
+function runEach(names, tgts, fn, opts) {
   let failed = 0;
   for (const t of tgts) {
+    try {
+      if (!opts.dryRun) guardTarget(t, opts);
+    } catch (err) {
+      console.log(`${red('✗')} ${tilde(t.dir)}  ${red(err.code)}\n  ${err.message}\n  ${dim(err.detail)}`);
+      failed += names.length;
+      continue;
+    }
     for (const name of names) {
       try {
         const r = fn(name, t.dir);
@@ -228,7 +279,7 @@ const commands = {
   },
   add(opts, cat) {
     const names = resolveNames(cat, opts);
-    const failed = runEach(names, targets(opts), (n, dir) => install(cat.skills.find((s) => s.name === n), dir, cat, opts));
+    const failed = runEach(names, targets(opts), (n, dir) => install(cat.skills.find((s) => s.name === n), dir, cat, opts), opts);
     if (!failed && !opts.dryRun) console.log(dim('\nStart a new agent session to load the skills.'));
     return failed;
   },
@@ -241,17 +292,17 @@ const commands = {
       seen += present.length;
       const gone = present.filter((n) => !cat.skills.some((s) => s.name === n));
       for (const n of gone) console.log(`${yellow('!')} ${n.padEnd(48)} ${'no longer in kosha'.padEnd(17)} ${dim('remove it with: kosha remove ' + n)}`);
-      failed += runEach(present.filter((n) => !gone.includes(n)), [t], (n, dir) => install(cat.skills.find((s) => s.name === n), dir, cat, opts));
+      failed += runEach(present.filter((n) => !gone.includes(n)), [t], (n, dir) => install(cat.skills.find((s) => s.name === n), dir, cat, opts), opts);
     }
     if (!seen) console.log(`Nothing kosha installed was found in ${tgts.map((t) => tilde(t.dir)).join(', ')}.`);
     return failed;
   },
   remove(opts, cat) {
     const tgts = targets(opts);
-    if (opts.all) return runEach([...new Set(tgts.flatMap((t) => installed(t.dir).map((e) => e.name)))], tgts, (n, dir) => uninstall(n, dir, opts));
+    if (opts.all) return runEach([...new Set(tgts.flatMap((t) => installed(t.dir).map((e) => e.name)))], tgts, (n, dir) => uninstall(n, dir, opts), opts);
     const asked = opts._.slice(1);
     if (!asked.length) throw new KoshaError('KOSHA_E_USAGE', 'Name the skills to remove, or use --all.', 'See what is installed with `kosha status`.');
-    return runEach(asked, tgts, (n, dir) => uninstall(n, dir, opts));
+    return runEach(asked, tgts, (n, dir) => uninstall(n, dir, opts), opts);
   },
   status(opts, cat) {
     const rows = targets(opts).map((t) => ({ target: tilde(t.dir), skills: installed(t.dir).map((e) => ({ name: e.name, state: cat.skills.some((s) => s.name === e.name) ? stateOf(cat.skills.find((s) => s.name === e.name), e) : 'no longer in kosha', installedFrom: e.marker.kosha })) }));

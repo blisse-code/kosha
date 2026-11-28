@@ -12,6 +12,7 @@ const i = process.argv.indexOf('--notes');
 
 if (i > -1) {
   const v = process.argv[i + 1];
+  if (!v || !/^\d+\.\d+\.\d+/.test(v)) { console.error('error KOSHA_E_USAGE: --notes needs a version, such as --notes 1.2.0.'); process.exit(2); }
   const m = text.match(new RegExp(`^## ${v.replace(/\./g, '\\.')} .*\\n([\\s\\S]*?)(?=^## |(?![\\s\\S]))`, 'm'));
   if (!m) { console.error(`error KOSHA_E_NO_NOTES: CHANGELOG.md has no section for ${v}.`); process.exit(1); }
   process.stdout.write(m[1].trim() + '\n');

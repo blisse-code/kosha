@@ -14,6 +14,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -25,8 +27,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [ -z "$(git status --porcelain)" ]; then
-            echo "Every skill matches its upstream commit."
+          if [ -z "$(git status --porcelain -- skills)" ]; then
+            echo "No skill content changed upstream."
             exit 0
           fi
           changed="$(git status --porcelain -- skills | awk '{print $2}' | cut -d/ -f2 | sort -u | paste -sd, - | sed 's/,/, /g')"
@@ -36,7 +38,7 @@ jobs:
           git checkout -B "$branch"
           git add -A
           git commit -m "Sync upstream skills: $changed"
-          git push --force origin "$branch"
+          git push --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$branch"
           body="Upstream changed for: $changed. The skills, kosha.lock.json and every generated file were rebuilt, and check, tests and slop-guard passed in [this run]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID). After merging, add a line under Unreleased in CHANGELOG.md and release a patch: npm version patch && git push --follow-tags."
           if gh pr view "$branch" --json state -q .state 2>/dev/null | grep -q OPEN; then
             gh pr edit "$branch" --title "Sync upstream skills: $changed" --body "$body"

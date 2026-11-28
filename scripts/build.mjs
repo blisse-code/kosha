@@ -48,10 +48,16 @@ function catalog() {
       problem('KOSHA_E_NO_SKILL_MD', `skills/${s.name}/SKILL.md is missing.${s.source ? ' Run npm run sync -- ' + s.name + '.' : ''}`);
       continue;
     }
-    const fm = frontmatter(fs.readFileSync(md, 'utf8'));
+    let fm;
+    try {
+      fm = frontmatter(fs.readFileSync(md, 'utf8'));
+    } catch (err) {
+      problem(err.code || 'KOSHA_E_FRONTMATTER', `skills/${s.name}/SKILL.md: ${err.message}`);
+      continue;
+    }
     if (!fm) { problem('KOSHA_E_NO_FRONTMATTER', `skills/${s.name}/SKILL.md has no front matter.`); continue; }
     if (fm.name !== s.name) problem('KOSHA_E_NAME_MISMATCH', `skills/${s.name}/SKILL.md says its name is "${fm.name}". The folder, kosha.json and the front matter must agree.`);
-    if (!fm.description || fm.description.length < 40) problem('KOSHA_E_NO_DESCRIPTION', `skills/${s.name}/SKILL.md needs a description that says what it does and when to use it.`);
+    if (typeof fm.description !== 'string' || fm.description.length < 40) problem('KOSHA_E_NO_DESCRIPTION', `skills/${s.name}/SKILL.md needs a description that says what it does and when to use it.`);
     const licence = licenceOf(dir, fm);
     if (!licence) problem('KOSHA_E_NO_LICENCE', `skills/${s.name} has no licence file and no license in its front matter.`);
     if (s.source && !lock.skills[s.name]) problem('KOSHA_E_NOT_SYNCED', `${s.name} has a source but no pinned commit. Run npm run sync -- ${s.name}.`);
@@ -151,7 +157,9 @@ function main() {
   if (problems.length) return report();
 
   if (CHECK) {
-    const stale = outputs.filter(([f, c]) => !fs.existsSync(f) || fs.readFileSync(f, 'utf8') !== c).map(([f]) => path.relative(ROOT, f));
+    const made = new Set(outputs.map(([f]) => f));
+    for (const f of fs.readdirSync(path.join(ROOT, 'docs')).filter((n) => n.endsWith('.svg'))) if (!made.has(path.join(ROOT, 'docs', f))) outputs.push([path.join(ROOT, 'docs', f), null]);
+    const stale = outputs.filter(([f, c]) => c === null || !fs.existsSync(f) || fs.readFileSync(f, 'utf8') !== c).map(([f]) => path.relative(ROOT, f));
     if (stale.length) {
       console.error(`error KOSHA_E_STALE: ${stale.length} generated file(s) are out of date:\n${stale.map((s) => '  ' + s).join('\n')}\n  Run npm run build and commit the result.`);
       process.exit(1);
@@ -159,6 +167,7 @@ function main() {
     console.log(`check passed: ${cat.skills.length} skills, ${outputs.length} generated files up to date`);
     return;
   }
+  for (const f of fs.readdirSync(path.join(ROOT, 'docs')).filter((n) => n.endsWith('.svg'))) if (!outputs.some(([o]) => o === path.join(ROOT, 'docs', f))) fs.rmSync(path.join(ROOT, 'docs', f));
   const changed = outputs.filter(([f, c]) => writeIfChanged(f, c)).map(([f]) => path.relative(ROOT, f));
   console.log(changed.length ? `wrote ${changed.join(', ')}` : 'nothing to change');
   console.log(`${cat.skills.length} skills in ${cat.layers.length} layers`);

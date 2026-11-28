@@ -9,6 +9,7 @@ import { frontmatter, hashDir } from '../lib/core.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const BIN = path.join(ROOT, 'bin', 'kosha.mjs');
+const LINK = process.platform === 'win32' ? 'junction' : 'dir';
 const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalog.json'), 'utf8'));
 
 function sandbox() {
@@ -17,6 +18,7 @@ function sandbox() {
     const r = spawnSync(process.execPath, [BIN, ...args], { cwd: home, env: { ...process.env, HOME: home, USERPROFILE: home, NO_COLOR: '1' }, encoding: 'utf8' });
     return { code: r.status, out: r.stdout, err: r.stderr };
   };
+  run.home = home;
   return { home, run, skills: path.join(home, '.claude', 'skills') };
 }
 
@@ -94,7 +96,7 @@ test('a symbolic link is left alone, and --force never writes through it', () =>
   fs.mkdirSync(mine);
   fs.writeFileSync(path.join(mine, 'SKILL.md'), 'mine');
   fs.mkdirSync(skills, { recursive: true });
-  fs.symlinkSync(mine, path.join(skills, 'slop-guard'));
+  fs.symlinkSync(mine, path.join(skills, 'slop-guard'), LINK);
   const r = run('add', 'slop-guard');
   assert.equal(r.code, 1);
   assert.match(r.out, /KOSHA_E_TARGET_IS_LINK/);
@@ -113,9 +115,11 @@ test('a folder kosha did not install is kept, and --force backs it up first', ()
   assert.equal(r.code, 1);
   assert.match(r.out, /KOSHA_E_NOT_KOSHA/);
   assert.equal(run('add', 'bespoke', '--force').code, 0);
-  const backup = fs.readdirSync(skills).find((n) => n.startsWith('bespoke.backup-'));
+  assert.deepEqual(fs.readdirSync(skills), ['bespoke']);
+  const backups = path.join(path.dirname(skills), '.kosha-backups');
+  const backup = fs.readdirSync(backups).find((n) => n.startsWith('bespoke-'));
   assert.ok(backup);
-  assert.equal(fs.readFileSync(path.join(skills, backup, 'notes.md'), 'utf8'), 'keep me');
+  assert.equal(fs.readFileSync(path.join(backups, backup, 'notes.md'), 'utf8'), 'keep me');
 });
 
 test('local edits are protected from update and remove', () => {
@@ -234,4 +238,40 @@ test('an install from the packed tarball matches the catalogue hash', () => {
   assert.equal(r.status, 0, r.stdout + r.stderr);
   for (const s of catalog.skills) assert.equal(hashDir(path.join(home, '.claude', 'skills', s.name)), s.hash, s.name);
   assert.ok(fs.existsSync(path.join(home, '.claude', 'skills', 'harness-atelier', 'assets', 'harness-template', '.gitignore')));
+});
+
+test('hashes do not depend on the locale', () => {
+  const { run } = sandbox();
+  run('add', '--all');
+  const r = spawnSync(process.execPath, [BIN, 'status'], { cwd: os.tmpdir(), env: { ...process.env, HOME: run.home, LC_ALL: 'cs_CZ.UTF-8', LANG: 'cs_CZ.UTF-8', NO_COLOR: '1' }, encoding: 'utf8' });
+  assert.doesNotMatch(r.stdout, /edited|update available/);
+});
+
+test('a skills folder that is a link is refused without --force', () => {
+  const { run, home } = sandbox();
+  const real = path.join(home, 'real-skills');
+  fs.mkdirSync(real);
+  fs.mkdirSync(path.join(home, '.claude'));
+  fs.symlinkSync(real, path.join(home, '.claude', 'skills'), LINK);
+  const r = run('add', 'bespoke');
+  assert.equal(r.code, 1);
+  assert.match(r.out, /KOSHA_E_TARGET_PARENT_LINK/);
+  assert.deepEqual(fs.readdirSync(real), []);
+  assert.equal(run('add', 'bespoke', '--force').code, 0);
+  assert.ok(fs.existsSync(path.join(real, 'bespoke', 'SKILL.md')));
+});
+
+test('remove refuses anything that is not a skill name', () => {
+  const { run, home } = sandbox();
+  fs.mkdirSync(path.join(home, '.claude', 'skills'), { recursive: true });
+  fs.mkdirSync(path.join(home, '.claude', 'x'));
+  const r = run('remove', '../x');
+  assert.equal(r.code, 1);
+  assert.match(r.out, /not a skill name/);
+  assert.ok(fs.existsSync(path.join(home, '.claude', 'x')));
+});
+
+test('a description continued on the next lines is read in full', () => {
+  assert.equal(frontmatter('---\nname: a\ndescription:\n  first line\n  second line\n---\n').description, 'first line second line');
+  assert.equal(frontmatter('---\nname: a\ndescription: starts here\n  and goes on\n---\n').description, 'starts here and goes on');
 });

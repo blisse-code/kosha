@@ -134,7 +134,8 @@ Kosha leaves alone anything it did not make:
 | It finds | Without `--force` | With `--force` |
 | --- | --- | --- |
 | A symbolic link, such as one to your own working copy | Leaves it and says where it points | Replaces the link with a copy. The folder it pointed to is never touched |
-| A folder of that name that kosha did not install | Leaves it | Moves it to `<name>.backup-<time>`, then installs |
+| A skills folder that is itself a link | Writes nothing there | Writes into the folder the link points to |
+| A folder of that name that kosha did not install | Leaves it | Moves it to `.kosha-backups/<name>-<time>` beside the skills folder, where no agent loads it, then installs |
 | A kosha skill you edited after installing | Leaves your edits | Overwrites them |
 | Anything without a `.kosha.json` marker, on `remove` | Leaves it | Leaves it |
 
@@ -148,6 +149,8 @@ Every failure prints a stable code with a plain description and what to do next,
 | `KOSHA_E_NOT_KOSHA` | The destination exists and kosha did not install it |
 | `KOSHA_E_LOCAL_CHANGES` | The installed skill was edited after kosha put it there |
 | `KOSHA_E_TARGET_IS_FILE` | A plain file sits where the skill folder would go |
+| `KOSHA_E_TARGET_PARENT_LINK` | The skills folder, or the folder above it, is a link |
+| `KOSHA_E_WRITE` | The system refused a write; whatever was there before is still in place |
 | `KOSHA_E_USAGE` | An unknown command or option, or a missing value |
 
 ## Commands
@@ -192,7 +195,7 @@ Where skills go, for `add`, `update`, `remove`, `status` and `list`:
    `path` is the folder inside the repo that holds `SKILL.md`. Add `"exclude": ["README.md"]` for files the skill does not need. For a skill that lives only in kosha, leave out `source` and put the folder in `skills/my-skill/` yourself.
 2. **`npm run sync -- my-skill`** copies the folder from GitHub, pins the commit in `kosha.lock.json`, and copies the repo's licence into the folder when the skill sits deeper in the repo.
 3. **`npm run build`** writes `catalog.json`, the skill tables and source list in this README, `NOTICE`, the Claude Code plugin manifest and every picture on this page. The layers picture redraws itself with the new skill.
-4. **Open a pull request.** CI runs `npm run check`, which fails when any generated file is out of date, the tests on Node 18, 20 and 22, `claude plugin validate`, and slop-guard over this README.
+4. **Open a pull request.** CI runs `npm run check`, which fails when any generated file is out of date, the tests on Node 18, 20 and 22 on Linux, macOS and Windows, `claude plugin validate`, and slop-guard over this README.
 
 The build refuses a skill when its folder name, `kosha.json` entry and `SKILL.md` front matter disagree on the name, when the description is missing, when there is no licence, or when the folder holds a symbolic link. It also refuses a folder in `skills/` that `kosha.json` does not list, and a layer with no skills.
 

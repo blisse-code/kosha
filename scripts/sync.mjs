@@ -21,8 +21,13 @@ const ALWAYS_SKIP = new Set(['.git', '.github', '.claude-plugin', 'node_modules'
 const workDir = fs.mkdtempSync(path.join(os.tmpdir(), 'kosha-sync-'));
 const clones = new Map();
 
-function fail(err) {
+function report(err) {
   console.error(`error ${err.code}: ${err.message}${err.detail ? `\n  ${err.detail}` : ''}`);
+  process.exitCode = 1;
+}
+
+function fail(err) {
+  report(err);
   process.exit(1);
 }
 
@@ -79,7 +84,7 @@ try {
   writeIfChanged(lockFile, JSON.stringify(sorted, null, 2) + '\n');
   console.log('Next: npm run build');
 } catch (err) {
-  fail(err instanceof KoshaError ? err : new KoshaError('KOSHA_E_SYNC', 'Sync stopped.', err.message));
+  report(err instanceof KoshaError ? err : new KoshaError('KOSHA_E_SYNC', 'Sync stopped.', err.message));
 } finally {
   fs.rmSync(workDir, { recursive: true, force: true });
 }

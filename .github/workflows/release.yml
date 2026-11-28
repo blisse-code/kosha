@@ -46,7 +46,11 @@ jobs:
           if npm view "kosha-skills@$version" version >/dev/null 2>&1; then
             echo "kosha-skills@$version is already on npm."
           elif [ -z "$NODE_AUTH_TOKEN" ]; then
-            echo "::warning::NPM_TOKEN is not set, so npm publish was skipped. Add it under Settings, Secrets and variables, Actions."
+            echo "::error::NPM_TOKEN is not set, so kosha-skills@$version was not published. Add it under Settings, Secrets and variables, Actions, then re-run this job."
+            exit 1
           else
-            npm publish --provenance --access public
+            case "$version" in
+              *-*) npm publish --provenance --access public --tag next ;;
+              *) npm publish --provenance --access public ;;
+            esac
           fi
