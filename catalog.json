@@ -37,8 +37,9 @@
       "sanskrit": "manomaya",
       "devanagari": "मनोमय",
       "gloss": "the mind that arranges it",
-      "summary": "Research that holds up, and design reasoning before any screen.",
+      "summary": "Research that holds up, design reasoning before any screen, and an atlas of styles to choose and blend from.",
       "skills": [
+        "design-styles",
         "research-standard",
         "design-standard"
       ]
@@ -213,6 +214,19 @@
       "files": 2,
       "bytes": 6034,
       "hash": "5df116bc24f13824",
+      "dotfiles": {}
+    },
+    {
+      "name": "design-styles",
+      "layer": "think",
+      "description": "Choose, blend and apply visual styles with taste, for any design or creative work, from a sourced knowledge graph of 200+ styles across history, movements, digital UI, lifestyle aesthetics, world craft traditions and Indian roots (Mughal and Rajput miniature, Madhubani, Warli, Gond, Kalamkari, Ajrakh, Indo-Saracenic, Indian modernism and more). Use whenever someone asks for a look, a direction, a moodboard, an art direction, a visual identity, a UI style, an image or video prompt, or says \"make it feel like...\", \"what style fits this?\", \"mix X with Y\", \"it looks generic\", \"give me three directions\", or names any style (Bauhaus, Art Deco, Memphis, Japandi, glassmorphism, neo-brutalism, cottagecore, vaporwave, Swiss, wabi-sabi and so on). Turns a purpose into an anchor style, an accent and a seasoning, translates the blend into type, colour, layout, texture, imagery and motion decisions, and critiques it for clichés, accessibility and respectful use of cultural traditions. Ships a read-only graph tool, scripts/style-graph.mjs, with no dependencies.",
+      "version": null,
+      "license": "MIT",
+      "holder": "2026 Chiranjeet Banerjee (Blisse Code)",
+      "source": null,
+      "files": 21,
+      "bytes": 3530338,
+      "hash": "1bbdb62e173f9327",
       "dotfiles": {}
     },
     {

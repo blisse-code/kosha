@@ -144,7 +144,7 @@ function plugin(cat) {
   };
 }
 
-function main() {
+async function main() {
   const cat = catalog();
   if (problems.length) return report();
   const outputs = [];
@@ -156,7 +156,7 @@ function main() {
   outputs.push([path.join(ROOT, '.claude-plugin', 'plugin.json'), JSON.stringify(pl.plugin, null, 2) + '\n']);
   outputs.push([path.join(ROOT, '.claude-plugin', 'marketplace.json'), JSON.stringify(pl.market, null, 2) + '\n']);
   try {
-    for (const [name, svg] of diagrams(cat)) outputs.push([path.join(ROOT, 'docs', name), svg]);
+    for (const [name, svg] of await diagrams(cat)) outputs.push([path.join(ROOT, 'docs', name), svg]);
   } catch (err) {
     if (err instanceof KoshaError) problem(err.code, `${err.message} ${err.detail || ''}`.trim());
     else throw err;
@@ -185,4 +185,4 @@ function report() {
   process.exit(1);
 }
 
-main();
+await main();

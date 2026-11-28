@@ -23,7 +23,7 @@
       "sanskrit": "manomaya",
       "devanagari": "मनोमय",
       "gloss": "the mind that arranges it",
-      "summary": "Research that holds up, and design reasoning before any screen."
+      "summary": "Research that holds up, design reasoning before any screen, and an atlas of styles to choose and blend from."
     },
     {
       "id": "judgement",
@@ -53,6 +53,7 @@
     { "name": "project-storytelling", "layer": "voice" },
     { "name": "headline-craft", "layer": "voice" },
     { "name": "writing-standard", "layer": "voice" },
+    { "name": "design-styles", "layer": "think" },
     { "name": "research-standard", "layer": "think" },
     { "name": "design-standard", "layer": "think" },
     { "name": "slop-guard", "layer": "judgement", "source": { "repo": "blisse-code/slop-guard", "path": ".", "ref": "main", "exclude": ["README.md", "package.json", "docs"] } },

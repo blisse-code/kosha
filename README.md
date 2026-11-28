@@ -2,14 +2,14 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/hero-dark.svg">
-  <img src="docs/hero-light.svg" width="100%" alt="Kosha, कोश: a treasury, and a sheath that holds. 15 agent skills in 5 nested layers drawn as rings that touch at the base: make, voice, think, judgement, system.">
+  <img src="docs/hero-light.svg" width="100%" alt="Kosha, कोश: a treasury, and a sheath that holds. 16 agent skills in 5 nested layers drawn as rings that touch at the base: make, voice, think, judgement, system.">
 </picture>
 </p>
 <!-- kosha:hero:end -->
 
 # Kosha: agent skills for running real design projects with AI
 
-Kosha (कोश, *kośa*) is Sanskrit for a treasury, and for a sheath that holds something inside it. This one holds <!-- kosha:count:start -->15 skills in 5 layers<!-- kosha:count:end --> that Claude Code, Codex and other AI agents use while doing project work: motion design, slides, logo marks, image direction, project storytelling, research, design reasoning, writing, quality gates and the harness that runs it all. Each skill is a folder with a `SKILL.md` the agent reads and follows, written to a senior practitioner's standard and checked before it ships.
+Kosha (कोश, *kośa*) is Sanskrit for a treasury, and for a sheath that holds something inside it. This one holds <!-- kosha:count:start -->16 skills in 5 layers<!-- kosha:count:end --> that Claude Code, Codex and other AI agents use while doing project work: design styles, motion design, slides, logo marks, image direction, project storytelling, research, design reasoning, writing, quality gates and the harness that runs it all. Each skill is a folder with a `SKILL.md` the agent reads and follows, written to a senior practitioner's standard and checked before it ships.
 
 ```sh
 npx kosha-skills add --all
@@ -21,8 +21,24 @@ That copies every skill into `~/.claude/skills`. Start a new Claude Code session
 [![npm](https://img.shields.io/npm/v/kosha-skills?color=8a5b12&label=npm)](https://www.npmjs.com/package/kosha-skills)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-5b5448)](LICENSE)
 
+<p align="center">
+  <a href="docs/motion-audit.gif"><img src="docs/motion-audit-poster.png" width="100%" alt="A terminal: npx kosha-skills add motion-design, then the motion audit finds 20 problems in a sample site (missing reduced-motion support, a flash risk, layout animation and more). After the fixes the same audit reports 0 findings. Select to watch the 20-second run."></a>
+  <br><sub>Select the image to watch the 20-second run: install, audit, fix, audit again.</sub>
+</p>
+
+## A project, run with Kosha
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/harness-dark.svg">
+  <img src="docs/harness-light.svg" width="100%" alt="A brief (landing page, pitch deck and launch film for a fintech app for first-time investors in India) flows through four steps inside a harness-atelier loop. Think: design-styles picks a Swiss anchor with an Indian signage accent, research-standard checks evidence. Make: motion-design and presentation-design. Voice: project-storytelling and writing-standard. Judgement: slop-guard and coding-standard. Three outputs ship with slop-guard, motion-audit and accessibility checks passing.">
+</picture>
+
+Skills load only when the work calls for them, so every skill can sit installed while the agent pulls in two or three at a time. In a harness built with `harness-atelier`, the same skills run inside a loop of plan, make, check and ship, with slop-guard and the motion audit as the gate before anything goes out.
+
+- [A project, run with Kosha](#a-project-run-with-kosha)
 - [Install](#install)
 - [The five layers](#the-five-layers)
+- [Featured: design-styles](#featured-design-styles)
 - [Featured: motion-design](#featured-motion-design)
 - [How it works](#how-it-works)
 - [Commands](#commands)
@@ -58,7 +74,7 @@ Pick one way per machine. The plugin route keeps its own copy under Claude Code'
 <!-- kosha:terminal:start -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/terminal-dark.svg">
-  <img src="docs/terminal-light.svg" width="100%" alt="The output of npx kosha-skills list: 15 skills grouped under Make, Voice, Think, Judgement, System, each with the first sentence of its description.">
+  <img src="docs/terminal-light.svg" width="100%" alt="The output of npx kosha-skills list: 16 skills grouped under Make, Voice, Think, Judgement, System, each with the first sentence of its description.">
 </picture>
 <!-- kosha:terminal:end -->
 
@@ -69,7 +85,7 @@ The Taittiriya Upanishad describes a person as five sheaths, each one inside the
 <!-- kosha:layers:start -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/layers-dark.svg">
-  <img src="docs/layers-light.svg" width="100%" alt="5 nested panels, one per layer, each listing its skills. Make holds motion-design, presentation-design, geometric-logo-blueprint, cinematic-image-craft, emotional-prompt-craft, creative-standard. Voice holds bespoke, project-storytelling, headline-craft, writing-standard. Think holds research-standard, design-standard. Judgement holds slop-guard, coding-standard. System holds harness-atelier.">
+  <img src="docs/layers-light.svg" width="100%" alt="5 nested panels, one per layer, each listing its skills. Make holds motion-design, presentation-design, geometric-logo-blueprint, cinematic-image-craft, emotional-prompt-craft, creative-standard. Voice holds bespoke, project-storytelling, headline-craft, writing-standard. Think holds design-styles, research-standard, design-standard. Judgement holds slop-guard, coding-standard. System holds harness-atelier.">
 </picture>
 <!-- kosha:layers:end -->
 
@@ -100,10 +116,11 @@ Keeps writing in a real person's voice.
 
 #### Think · *manomaya*
 
-Research that holds up, and design reasoning before any screen.
+Research that holds up, design reasoning before any screen, and an atlas of styles to choose and blend from.
 
 | Skill | What it does |
 | --- | --- |
+| [`design-styles`](skills/design-styles/SKILL.md) | Choose, blend and apply visual styles with taste, for any design or creative work, from a sourced knowledge graph of 200+ styles across history, movements, digital UI, lifestyle aesthetics, world craft traditions and Indian roots (Mughal and Rajput miniature, Madhubani, Warli, Gond, Kalamkari, Ajrakh, Indo-Saracenic, Indian modernism and more). |
 | [`research-standard`](skills/research-standard/SKILL.md) | Enforce a senior-practitioner bar for analytical rigor on any research, analysis, or insight-gathering task. |
 | [`design-standard`](skills/design-standard/SKILL.md) | Enforce a senior-practitioner bar for design judgment on any UX, UI, product design, or design-strategy task. |
 
@@ -124,6 +141,27 @@ Builds the harness the other layers run inside.
 | --- | --- |
 | [`harness-atelier`](skills/harness-atelier/SKILL.md) | Build a complete, working AI harness for a designer or design team from scratch. |
 <!-- kosha:skills:end -->
+
+## Featured: design-styles
+
+`design-styles` gives an agent the taste to choose a visual style for a purpose, blend styles with control, and make work in them without pastiche.
+
+- **An atlas of 248 styles in eight families:** historic, modern movements, postwar and postmodern, digital and interface, lifestyle and internet aesthetics, world traditions, techniques and type, and 44 Indian traditions (Mughal, Rajput and Pahari miniature, Madhubani, Warli, Gond, Kalamkari, Ajrakh, Pichwai, Indo-Saracenic, Indian modernism, truck art, NID-era identities and more).
+- **Each style as a recipe:** its origin (places, people, institutions, works to study), principles, signature moves, how to make it step by step, what it never does, starting colours with contrast checked, typefaces with free alternatives, proportions, prompt terms, clichés, accessibility risks, a note on respectful use, and at least two authoritative sources.
+- **A knowledge graph:** influences, kinship, contrasts and good blends, each blend with what each style supplies, the treatment and a ratio.
+- **A method:** read the brief, shortlist by purpose, mood and seven position axes, choose an anchor, an accent and a seasoning, translate the blend into type, colour, layout, imagery, motion and copy, then critique it against a taste rubric and a cultural-respect check.
+- **A tool:** `scripts/style-graph.mjs` searches the atlas, shows a style, finds the chain between two styles, scores a blend and prints the anchor's recipe, and shortlists styles for a brief. No dependencies.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/blend-dark.svg">
+  <img src="docs/blend-light.svg" width="100%" alt="A blend drawn from the atlas: Swiss International as anchor (70%, structure) with its white, black, red, grey and blue swatches and Archivo; Indian hand-painted signage as accent (20%, surface) with yellow, black, red, green and blue enamel colours and Yatra One; Kolam as seasoning (10%) with its swatches and Tiro Tamil. The graph tool scores the blend 54 out of 100, with structure from Swiss and surface from signage.">
+</picture>
+
+```sh
+npx kosha-skills add design-styles
+node ~/.claude/skills/design-styles/scripts/style-graph.mjs suggest --for "fintech app for first-time investors" --mood trustworthy,clear --axes ornament=2
+node ~/.claude/skills/design-styles/scripts/style-graph.mjs blend swiss-international madhubani
+```
 
 ## Featured: motion-design
 
@@ -268,6 +306,7 @@ Each skill keeps its own repo, and that is where its work happens. Kosha copies 
 | `project-storytelling` | kept in kosha | - | MIT |
 | `headline-craft` | kept in kosha | - | MIT |
 | `writing-standard` | kept in kosha | - | MIT |
+| `design-styles` | kept in kosha | - | MIT |
 | `research-standard` | kept in kosha | - | MIT |
 | `design-standard` | kept in kosha | - | MIT |
 | `slop-guard` | [blisse-code/slop-guard](https://github.com/blisse-code/slop-guard) | `6c7fd42` | Apache-2.0 |
