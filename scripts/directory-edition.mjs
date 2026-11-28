@@ -11,6 +11,8 @@ import { ROOT, readJSON } from '../lib/core.mjs';
 const OUT = path.resolve(process.argv[2] || path.join(ROOT, 'dist', 'directory'));
 const ALLOWED = new Set(['.md', '.txt', '.json', '.yaml', '.yml', '.png', '.jpg', '.jpeg', '.gif', '.webp']);
 const BARE = new Set(['LICENSE', 'NOTICE']);
+// A 2 MB JSON file was refused as uninspectable; a 0.73 MB one passed. Stay under 1 MB.
+const MAX_BYTES = 1_000_000;
 const BANNED_NAMES = /^(claude\.md|claude\.local\.md|agents\.md|package\.json|package-lock\.json|pnpm-workspace\.yaml|requirements\.txt|yarn\.lock|\.kosha\.json)$/i;
 // Example screenshots and fixtures carry text such as install commands that the directory's scanner flags.
 const SKIP_DIRS = new Set(['tests', 'node_modules', '.git', '.claude', 'fixtures', 'evals']);
@@ -51,6 +53,29 @@ function copy(src, dest, skill) {
 
 for (const s of cat.skills) copy(path.join(ROOT, 'skills', s.name), path.join(OUT, 'skills', s.name), s.name);
 
+// The directory's validator cannot inspect a file over about 1 MB, so the style atlas ships as one file per
+// family (the same families as references/atlas/), and every page that names the single file is pointed at them.
+const stylesSrc = path.join(OUT, 'skills', 'design-styles', 'data', 'styles.json');
+if (fs.existsSync(stylesSrc)) {
+  const styles = readJSON(stylesSrc);
+  const dir = path.join(OUT, 'skills', 'design-styles', 'data', 'styles');
+  fs.mkdirSync(dir, { recursive: true });
+  const families = [...new Set(styles.map((s) => s.family))];
+  for (const f of families) fs.writeFileSync(path.join(dir, `${f}.json`), JSON.stringify(styles.filter((s) => s.family === f), null, 1) + '\n');
+  fs.rmSync(stylesSrc);
+  fs.writeFileSync(path.join(dir, 'README.md'), `# Style data\n\nIn this edition the ${styles.length} styles are split into one JSON file per family, so each file stays small enough to inspect: ${families.map((f) => `\`${f}.json\``).join(', ')}. Each file is a list of style objects in the shape described in \`references/graph.md\`. Together they are the full edition's single \`data/styles.json\`.\n`);
+  (function rewrite(d) {
+    for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+      const p = path.join(d, e.name);
+      if (e.isDirectory()) { rewrite(p); continue; }
+      if (!/\.md$/.test(e.name) || p.startsWith(dir)) continue;
+      const t = fs.readFileSync(p, 'utf8');
+      const n = t.replace(/data\/styles\.json/g, 'data/styles/*.json');
+      if (n !== t) fs.writeFileSync(p, n);
+    }
+  })(path.join(OUT, 'skills'));
+}
+
 // A skill that lost scripts says so, so the agent knows where the tool lives.
 for (const [skill, files] of Object.entries(dropped)) {
   const scripts = files.filter((f) => /\.(m?js|cjs|py|sh)$/.test(f));
@@ -76,6 +101,7 @@ const problems = [];
     if (e.isDirectory()) { scan(p); continue; }
     const ext = path.extname(e.name).toLowerCase();
     if (!(ALLOWED.has(ext) || BARE.has(e.name))) problems.push(`${path.relative(OUT, p)}: file type not allowed`);
+    if (fs.statSync(p).size > MAX_BYTES) problems.push(`${path.relative(OUT, p)}: ${(fs.statSync(p).size / 1e6).toFixed(2)} MB, over the ${MAX_BYTES / 1e6} MB the validator inspects`);
     if (/\.(png|jpe?g|gif|webp)$/.test(ext)) continue;
     const t = fs.readFileSync(p, 'utf8');
     if (t.includes('\0')) problems.push(`${path.relative(OUT, p)}: contains NUL bytes`);
