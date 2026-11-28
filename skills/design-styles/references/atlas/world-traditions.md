@@ -1274,14 +1274,14 @@ Sources: [Ottoman illumination (Wikipedia)](https://en.wikipedia.org/wiki/Ottoma
 <a id="chinese-blue-and-white"></a>
 ### Chinese blue-and-white porcelain
 
-`chinese-blue-and-white` · craft-tradition · 1320 – now (Mastered at Jingdezhen in the 14th c. (Yuan); Ming peak; global export 16th-18th c.; imitated as Delftware, Willow pattern) · also qinghua, underglaze cobalt porcelain, Jingdezhen blue and white
+`chinese-blue-and-white` · craft-tradition · 1320 – now (Mastered at Jingdezhen in the 14th c. (Yuan); Ming peak; global trade 16th-18th c.; imitated as Delftware, Willow pattern) · also qinghua, underglaze cobalt porcelain, Jingdezhen blue and white
 
 White porcelain painted with cobalt under a clear glaze, perfected at Jingdezhen in the fourteenth century using imported cobalt and partly for Islamic markets. It became one of the most traded objects in history, spawning imitations from Delft to Iznik to Puebla.
 
 **Places:** Jingdezhen, Jiangxi, China  
 **People:** imperial kiln potters and painters  
-**Institutions:** Ming imperial kilns at Jingdezhen; Dutch and English East India Companies (export)  
-**Works to study:** Yuan dynasty fish plates and lotus stem bowls (The Met); Xuande-period dragon jars; Kraak export ware
+**Institutions:** Ming imperial kilns at Jingdezhen; Dutch and English East India Companies (overseas trade)  
+**Works to study:** Yuan dynasty fish plates and lotus stem bowls (The Met); Xuande-period dragon jars; Kraak ware made for overseas trade
 
 **Principles:** One colour on white; Brushed line and wash in cobalt; Bands and borders frame a central scene; Fit motif to the vessel's form; Clear glaze gives depth.
 
@@ -1310,7 +1310,7 @@ White porcelain painted with cobalt under a clear glaze, perfected at Jingdezhen
 **Mood:** elegant, cool, classic, precious  
 **Best for:** tableware and tea; heritage and museum branding; fashion prints; restaurant identity  
 **Avoid for:** brands wanting warmth or energy; generic 'Oriental' theming  
-**Prompt terms:** Ming blue and white porcelain, underglaze cobalt, Jingdezhen, lotus scroll band, dragon jar, Kraak export plate, glossy white porcelain  
+**Prompt terms:** Ming blue and white porcelain, underglaze cobalt, Jingdezhen, lotus scroll band, dragon jar, Kraak trade plate, glossy white porcelain  
 **Clichés to avoid:** willow pattern clip-art; random Chinese characters as decoration; dragon motifs as generic 'China'  
 **Accessibility:** Blue-on-white offers strong contrast; fine line detail blurs at small sizes.  
 **Cultural note:** Chinese imperial and dragon motifs had rank meanings; avoid fake reign marks and caricature 'chinoiserie'.  
