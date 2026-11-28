@@ -86,6 +86,62 @@ if (fs.existsSync(stylesSrc)) {
   })(path.join(OUT, 'skills'));
 }
 
+// The validator also gave up on the 284 KB indian-roots atlas page, so each family page over ATLAS_PART bytes
+// ships as parts (<family>-1.md, <family>-2.md, …) split between style entries, and every link is pointed at the
+// part that holds its anchor. The build checks that the parts hold every line of the original page.
+const ATLAS_PART = 100_000;
+const atlasDir = path.join(OUT, 'skills', 'design-styles', 'references', 'atlas');
+if (fs.existsSync(atlasDir)) {
+  const where = {}; // "family.md#anchor" or "family.md" -> part file
+  for (const name of fs.readdirSync(atlasDir).filter((n) => n.endsWith('.md') && n !== 'index.md')) {
+    const page = fs.readFileSync(path.join(atlasDir, name), 'utf8');
+    if (Buffer.byteLength(page) <= ATLAS_PART) continue;
+    const cut = page.indexOf('<a id="');
+    const head = page.slice(0, cut);
+    const entries = page.slice(cut).split(/(?=<a id=")/);
+    const parts = [];
+    for (const e of entries) {
+      const last = parts[parts.length - 1];
+      if (last && Buffer.byteLength(last.join('')) + Buffer.byteLength(e) <= ATLAS_PART) last.push(e); else parts.push([e]);
+    }
+    const base = name.replace(/\.md$/, '');
+    parts.forEach((p, i) => {
+      const file = `${base}-${i + 1}.md`;
+      const nav = `Part ${i + 1} of ${parts.length}.${i ? ` Previous: [part ${i}](${base}-${i}.md).` : ''}${i < parts.length - 1 ? ` Next: [part ${i + 2}](${base}-${i + 2}.md).` : ''}\n\n`;
+      fs.writeFileSync(path.join(atlasDir, file), head + nav + p.join(''));
+      for (const e of p) where[`${name}#${e.match(/^<a id="([^"]+)"/)[1]}`] = file;
+    });
+    where[name] = `${base}-1.md`;
+    const joined = parts.flat().join('');
+    if (head + joined !== page) { console.error(`error KOSHA_E_DIRECTORY: the parts of ${name} do not hold the whole page`); process.exit(1); }
+    fs.rmSync(path.join(atlasDir, name));
+  }
+  if (Object.keys(where).length) {
+    (function relink(d) {
+      for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+        const p = path.join(d, e.name);
+        if (e.isDirectory()) { relink(p); continue; }
+        if (!e.name.endsWith('.md')) continue;
+        const t = fs.readFileSync(p, 'utf8');
+        const n = t
+          .replace(/\]\(([a-z-]+\.md)(#[^)\s]+)?\)/g, (m, f, h) => { const to = h ? where[f + h] : where[f]; return to ? `](${to}${h || ''})` : m; })
+          .replace('`references/atlas/<family>.md` | Full entries for one family', '`references/atlas/<family>.md` or `<family>-<n>.md` | Full entries for one family (large families are split into numbered parts)');
+        if (n !== t) fs.writeFileSync(p, n);
+      }
+    })(path.join(OUT, 'skills'));
+    const missing = [];
+    (function check(d) {
+      for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+        const p = path.join(d, e.name);
+        if (e.isDirectory()) { check(p); continue; }
+        if (!e.name.endsWith('.md')) continue;
+        for (const m of fs.readFileSync(p, 'utf8').matchAll(/\]\(([a-z0-9-]+\.md)(?:#[^)\s]+)?\)/g)) if (!fs.existsSync(path.join(path.dirname(p), m[1]))) missing.push(`${path.relative(OUT, p)} -> ${m[1]}`);
+      }
+    })(path.join(OUT, 'skills', 'design-styles'));
+    if (missing.length) { console.error(`error KOSHA_E_DIRECTORY: ${missing.length} broken atlas link(s):\n  ${[...new Set(missing)].slice(0, 10).join('\n  ')}`); process.exit(1); }
+  }
+}
+
 // A skill that lost scripts says so, so the agent knows where the tool lives.
 for (const [skill, files] of Object.entries(dropped)) {
   const scripts = files.filter((f) => /\.(m?js|cjs|py|sh)$/.test(f));
