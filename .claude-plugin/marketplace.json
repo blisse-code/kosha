@@ -1,0 +1,15 @@
+{
+  "name": "kosha",
+  "description": "12 agent skills for designers and design leaders, in five layers: make, voice, proof, judgement and the system that holds them.",
+  "owner": {
+    "name": "Blisse Code",
+    "url": "https://github.com/blisse-code"
+  },
+  "plugins": [
+    {
+      "name": "kosha",
+      "source": "./",
+      "description": "12 agent skills for designers and design leaders, in five layers: make, voice, proof, judgement and the system that holds them."
+    }
+  ]
+}

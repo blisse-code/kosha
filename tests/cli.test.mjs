@@ -1,0 +1,237 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import { spawnSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+import { frontmatter, hashDir } from '../lib/core.mjs';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const BIN = path.join(ROOT, 'bin', 'kosha.mjs');
+const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalog.json'), 'utf8'));
+
+function sandbox() {
+  const home = fs.mkdtempSync(path.join(os.tmpdir(), 'kosha-test-'));
+  const run = (...args) => {
+    const r = spawnSync(process.execPath, [BIN, ...args], { cwd: home, env: { ...process.env, HOME: home, USERPROFILE: home, NO_COLOR: '1' }, encoding: 'utf8' });
+    return { code: r.status, out: r.stdout, err: r.stderr };
+  };
+  return { home, run, skills: path.join(home, '.claude', 'skills') };
+}
+
+test('help and version need no catalogue lookups to succeed', () => {
+  const { run } = sandbox();
+  assert.equal(run('--version').out.trim(), JSON.parse(fs.readFileSync(path.join(ROOT, 'package.json'), 'utf8')).version);
+  const h = run('help');
+  assert.equal(h.code, 0);
+  assert.match(h.out, /kosha add <skill\.\.\.>/);
+});
+
+test('list shows every skill under its layer', () => {
+  const { run } = sandbox();
+  const r = run('list');
+  assert.equal(r.code, 0);
+  for (const s of catalog.skills) assert.match(r.out, new RegExp(`\\b${s.name}\\b`));
+  for (const l of catalog.layers) assert.match(r.out, new RegExp(`^${l.label} `, 'm'));
+});
+
+test('list --json is valid and carries an install state', () => {
+  const { run } = sandbox();
+  const layers = JSON.parse(run('list', '--json').out);
+  assert.equal(layers.flatMap((l) => l.skills).length, catalog.skills.length);
+  assert.ok(layers.flatMap((l) => l.skills).every((s) => s.state === 'available'));
+});
+
+test('add copies a skill and writes the marker with the catalogue hash', () => {
+  const { run, skills } = sandbox();
+  const r = run('add', 'slop-guard');
+  assert.equal(r.code, 0, r.err);
+  const dest = path.join(skills, 'slop-guard');
+  assert.ok(fs.existsSync(path.join(dest, 'SKILL.md')));
+  const marker = JSON.parse(fs.readFileSync(path.join(dest, '.kosha.json'), 'utf8'));
+  const entry = catalog.skills.find((s) => s.name === 'slop-guard');
+  assert.equal(marker.hash, entry.hash);
+  assert.equal(hashDir(dest), entry.hash);
+  assert.ok(!fs.lstatSync(dest).isSymbolicLink());
+});
+
+test('adding again reports current and changes nothing', () => {
+  const { run, skills } = sandbox();
+  run('add', 'bespoke');
+  const before = fs.readFileSync(path.join(skills, 'bespoke', '.kosha.json'), 'utf8');
+  const r = run('add', 'bespoke');
+  assert.equal(r.code, 0);
+  assert.match(r.out, /current/);
+  assert.equal(fs.readFileSync(path.join(skills, 'bespoke', '.kosha.json'), 'utf8'), before);
+});
+
+test('add --layer installs exactly that layer', () => {
+  const { run, skills } = sandbox();
+  assert.equal(run('add', '--layer', 'proof').code, 0);
+  const want = catalog.layers.find((l) => l.id === 'proof').skills.sort();
+  assert.deepEqual(fs.readdirSync(skills).sort(), want);
+});
+
+test('add --all --agent all fills both folders', () => {
+  const { run, home } = sandbox();
+  assert.equal(run('add', '--all', '--agent', 'all').code, 0);
+  for (const d of ['.claude', '.agents']) assert.equal(fs.readdirSync(path.join(home, d, 'skills')).length, catalog.skills.length);
+});
+
+test('--project and --dir choose the folder', () => {
+  const { run, home } = sandbox();
+  assert.equal(run('add', 'bespoke', '--project', '--agent', 'agents').code, 0);
+  assert.ok(fs.existsSync(path.join(home, '.agents', 'skills', 'bespoke', 'SKILL.md')));
+  const custom = path.join(home, 'elsewhere');
+  assert.equal(run('add', 'bespoke', '--dir', custom).code, 0);
+  assert.ok(fs.existsSync(path.join(custom, 'bespoke', 'SKILL.md')));
+});
+
+test('a symbolic link is left alone, and --force never writes through it', () => {
+  const { run, home, skills } = sandbox();
+  const mine = path.join(home, 'my-working-copy');
+  fs.mkdirSync(mine);
+  fs.writeFileSync(path.join(mine, 'SKILL.md'), 'mine');
+  fs.mkdirSync(skills, { recursive: true });
+  fs.symlinkSync(mine, path.join(skills, 'slop-guard'));
+  const r = run('add', 'slop-guard');
+  assert.equal(r.code, 1);
+  assert.match(r.out, /KOSHA_E_TARGET_IS_LINK/);
+  assert.ok(fs.lstatSync(path.join(skills, 'slop-guard')).isSymbolicLink());
+  assert.equal(run('add', 'slop-guard', '--force').code, 0);
+  assert.ok(!fs.lstatSync(path.join(skills, 'slop-guard')).isSymbolicLink());
+  assert.deepEqual(fs.readdirSync(mine), ['SKILL.md']);
+  assert.equal(fs.readFileSync(path.join(mine, 'SKILL.md'), 'utf8'), 'mine');
+});
+
+test('a folder kosha did not install is kept, and --force backs it up first', () => {
+  const { run, skills } = sandbox();
+  fs.mkdirSync(path.join(skills, 'bespoke'), { recursive: true });
+  fs.writeFileSync(path.join(skills, 'bespoke', 'notes.md'), 'keep me');
+  const r = run('add', 'bespoke');
+  assert.equal(r.code, 1);
+  assert.match(r.out, /KOSHA_E_NOT_KOSHA/);
+  assert.equal(run('add', 'bespoke', '--force').code, 0);
+  const backup = fs.readdirSync(skills).find((n) => n.startsWith('bespoke.backup-'));
+  assert.ok(backup);
+  assert.equal(fs.readFileSync(path.join(skills, backup, 'notes.md'), 'utf8'), 'keep me');
+});
+
+test('local edits are protected from update and remove', () => {
+  const { run, skills } = sandbox();
+  run('add', 'bespoke');
+  fs.appendFileSync(path.join(skills, 'bespoke', 'SKILL.md'), '\nmy note\n');
+  assert.match(run('status').out, /edited/);
+  const u = run('update', 'bespoke');
+  assert.equal(u.code, 1);
+  assert.match(u.out, /KOSHA_E_LOCAL_CHANGES/);
+  assert.match(fs.readFileSync(path.join(skills, 'bespoke', 'SKILL.md'), 'utf8'), /my note/);
+  assert.equal(run('remove', 'bespoke').code, 1);
+  assert.equal(run('update', 'bespoke', '--force').code, 0);
+  assert.doesNotMatch(fs.readFileSync(path.join(skills, 'bespoke', 'SKILL.md'), 'utf8'), /my note/);
+});
+
+test('update reinstalls a skill whose catalogue hash changed', () => {
+  const { run, skills } = sandbox();
+  run('add', 'bespoke');
+  const dest = path.join(skills, 'bespoke');
+  const markerFile = path.join(dest, '.kosha.json');
+  fs.appendFileSync(path.join(dest, 'SKILL.md'), '\nthe older wording\n');
+  const m = JSON.parse(fs.readFileSync(markerFile, 'utf8'));
+  m.hash = hashDir(dest);
+  fs.writeFileSync(markerFile, JSON.stringify(m));
+  assert.match(run('status').out, /update available/);
+  const r = run('update');
+  assert.equal(r.code, 0, r.out);
+  assert.match(r.out, /updated/);
+  assert.equal(JSON.parse(fs.readFileSync(markerFile, 'utf8')).hash, catalog.skills.find((s) => s.name === 'bespoke').hash);
+  assert.doesNotMatch(fs.readFileSync(path.join(dest, 'SKILL.md'), 'utf8'), /older wording/);
+});
+
+test('remove deletes only what kosha installed', () => {
+  const { run, skills } = sandbox();
+  run('add', 'bespoke', 'slop-guard');
+  fs.mkdirSync(path.join(skills, 'not-ours'));
+  assert.equal(run('remove', '--all').code, 0);
+  assert.deepEqual(fs.readdirSync(skills), ['not-ours']);
+});
+
+test('dry run changes nothing', () => {
+  const { run, skills } = sandbox();
+  const r = run('add', '--all', '--dry-run');
+  assert.equal(r.code, 0);
+  assert.match(r.out, /would be added/);
+  assert.ok(!fs.existsSync(skills));
+});
+
+test('errors carry a code, a description and a next step', () => {
+  const { run } = sandbox();
+  const unknown = run('add', 'slopguard');
+  assert.equal(unknown.code, 1);
+  assert.match(unknown.err, /KOSHA_E_UNKNOWN_SKILL/);
+  assert.match(unknown.err, /Did you mean slop-guard/);
+  const usage = run('add', '--agent', 'vim');
+  assert.equal(usage.code, 2);
+  assert.match(usage.err, /KOSHA_E_USAGE/);
+  assert.match(run('nope').err, /Unknown command/);
+  assert.match(run('add', '--layer', 'nope').err, /KOSHA_E_UNKNOWN_LAYER/);
+  const json = run('info', 'nope', '--json');
+  assert.equal(JSON.parse(json.err).error.code, 'KOSHA_E_UNKNOWN_SKILL');
+});
+
+test('info prints the source commit and licence', () => {
+  const { run } = sandbox();
+  const r = run('info', 'harness-atelier');
+  assert.equal(r.code, 0);
+  assert.match(r.out, /github\.com\/blisse-code\/harness-atelier @ [0-9a-f]{7}/);
+  assert.match(r.out, /licence\s+MIT/);
+});
+
+test('front matter parser reads plain, quoted, folded and nested values', () => {
+  assert.deepEqual(frontmatter('---\nname: a\ndescription: "b: c"\n---\n'), { name: 'a', description: 'b: c' });
+  assert.equal(frontmatter('---\nname: a\ndescription: >\n  one\n  two\n---\n').description, 'one two');
+  assert.equal(frontmatter('---\nname: a\nmetadata:\n  version: 2.4.0\n---\n').metadata.version, '2.4.0');
+  assert.equal(frontmatter('no front matter'), null);
+});
+
+test('every catalogue entry matches its folder on disk', () => {
+  for (const s of catalog.skills) {
+    const dir = path.join(ROOT, 'skills', s.name);
+    assert.equal(hashDir(dir), s.hash, `${s.name} changed after the last build`);
+    assert.equal(frontmatter(fs.readFileSync(path.join(dir, 'SKILL.md'), 'utf8')).name, s.name);
+  }
+});
+
+test('the npm package holds every skill file, or the catalogue carries it', () => {
+  const r = spawnSync('npm', ['pack', '--dry-run', '--json'], { cwd: ROOT, encoding: 'utf8', shell: process.platform === 'win32' });
+  assert.equal(r.status, 0, r.stderr);
+  const packed = new Set(JSON.parse(r.stdout)[0].files.map((f) => f.path));
+  for (const s of catalog.skills) {
+    const dir = path.join(ROOT, 'skills', s.name);
+    const missing = [];
+    (function walk(d) {
+      for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+        const p = path.join(d, e.name);
+        if (e.isDirectory()) walk(p);
+        else if (e.name !== '.DS_Store' && !packed.has(path.relative(ROOT, p).split(path.sep).join('/')) && !(path.relative(dir, p).split(path.sep).join('/') in s.dotfiles)) missing.push(p);
+      }
+    })(dir);
+    assert.deepEqual(missing, [], `${s.name}: files npm would drop`);
+  }
+});
+
+test('an install from the packed tarball matches the catalogue hash', () => {
+  const work = fs.mkdtempSync(path.join(os.tmpdir(), 'kosha-pack-'));
+  const pack = spawnSync('npm', ['pack', '--pack-destination', work, '--silent'], { cwd: ROOT, encoding: 'utf8', shell: process.platform === 'win32' });
+  assert.equal(pack.status, 0, pack.stderr);
+  const tgz = path.join(work, pack.stdout.trim().split('\n').pop());
+  const x = spawnSync('tar', ['-xzf', tgz, '-C', work]);
+  assert.equal(x.status, 0);
+  const home = path.join(work, 'home');
+  fs.mkdirSync(home);
+  const r = spawnSync(process.execPath, [path.join(work, 'package', 'bin', 'kosha.mjs'), 'add', '--all'], { env: { ...process.env, HOME: home, USERPROFILE: home, NO_COLOR: '1' }, encoding: 'utf8' });
+  assert.equal(r.status, 0, r.stdout + r.stderr);
+  for (const s of catalog.skills) assert.equal(hashDir(path.join(home, '.claude', 'skills', s.name)), s.hash, s.name);
+  assert.ok(fs.existsSync(path.join(home, '.claude', 'skills', 'harness-atelier', 'assets', 'harness-template', '.gitignore')));
+});

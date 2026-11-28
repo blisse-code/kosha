@@ -1,0 +1,54 @@
+{
+  "name": "kosha-skills",
+  "version": "1.0.0",
+  "description": "Kosha (कोश, a treasury): agent skills for designers and design leaders, in five layers. Install them into Claude Code, Codex or any agent with one command.",
+  "type": "module",
+  "bin": {
+    "kosha": "bin/kosha.mjs",
+    "kosha-skills": "bin/kosha.mjs"
+  },
+  "files": [
+    "bin",
+    "lib/core.mjs",
+    "lib/format.mjs",
+    "skills",
+    "catalog.json",
+    "LICENSE",
+    "NOTICE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "sync": "node scripts/sync.mjs",
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check",
+    "fonts": "node scripts/fonts.mjs",
+    "test": "node --test tests/cli.test.mjs",
+    "slop": "node skills/slop-guard/check-slop.mjs README.md CONTRIBUTING.md CHANGELOG.md --context doc --genre docs",
+    "preversion": "npm run check && npm test",
+    "version": "node scripts/build.mjs && node scripts/changelog.mjs && git add -A catalog.json README.md NOTICE .claude-plugin docs CHANGELOG.md",
+    "prepublishOnly": "npm run check && npm test"
+  },
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "codex",
+    "design",
+    "design-leadership",
+    "ai-design",
+    "skills"
+  ],
+  "author": "Chiranjeet Banerjee (https://github.com/blisse-code)",
+  "license": "MIT",
+  "homepage": "https://github.com/blisse-code/kosha#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blisse-code/kosha.git"
+  },
+  "bugs": {
+    "url": "https://github.com/blisse-code/kosha/issues"
+  }
+}

@@ -1,0 +1,22 @@
+Kosha
+Copyright (c) 2026 Chiranjeet Banerjee (Blisse Code). The packaging, CLI and scripts are under the MIT licence in LICENSE.
+
+Each folder under skills/ keeps its own licence file. The skills and their licences:
+
+- skills/presentation-design: MIT, copyright (c) 2026 Blisse Code, from https://github.com/blisse-code/presentation-design-skill
+- skills/geometric-logo-blueprint: MIT, copyright (c) 2026 Chiranjeet Banerjee, from https://github.com/blisse-code/geometric-logo-blueprint
+- skills/linkedin-cover-copartner: MIT, copyright (c) 2026 Chiranjeet Banerjee, from https://github.com/blisse-code/awesome-linkedin-cover-design-skill
+- skills/bespoke: MIT, copyright (c) 2026 Chiranjeet Banerjee, from https://github.com/blisse-code/bespoke
+- skills/leadership-storytelling: MIT, copyright (c) 2026 Blisse Code, from https://github.com/blisse-code/leadership-career-skills
+- skills/bespoke-cover-letter: MIT, copyright (c) 2026 Blisse Code, from https://github.com/blisse-code/leadership-career-skills
+- skills/leadership-resume-architect: MIT, copyright (c) 2026 Blisse Code, from https://github.com/blisse-code/leadership-career-skills
+- skills/tailored-resume-generator: MIT, copyright (c) 2026 Blisse Code, from https://github.com/blisse-code/leadership-career-skills
+- skills/ux-leadership-case-study: MIT, copyright (c) 2026 Blisse Code, from https://github.com/blisse-code/leadership-career-skills
+- skills/principal-head-experience-ai-portfolio-architect: MIT, copyright (c) 2026 Blisse Code, from https://github.com/blisse-code/leadership-career-skills
+- skills/slop-guard: Apache-2.0, from https://github.com/blisse-code/slop-guard
+- skills/harness-atelier: MIT, copyright (c) 2026 Blisse Code, from https://github.com/blisse-code/harness-atelier
+
+skills/slop-guard carries its own NOTICE with the credits for the sources its rules draw on.
+
+The diagrams in docs/ embed subsets of Tiro Devanagari Sanskrit (Tiro Typeworks) and JetBrains Mono (JetBrains),
+both under the SIL Open Font License 1.1, included in docs/fonts/.

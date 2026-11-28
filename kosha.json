@@ -1,0 +1,59 @@
+{
+  "$comment": "The one file a maintainer edits. Layers run from the outside in. Each skill names its layer and where it comes from. After a change: npm run sync (for upstream skills), then npm run build.",
+  "layers": [
+    {
+      "id": "make",
+      "label": "Make",
+      "sanskrit": "annamaya",
+      "devanagari": "अन्नमय",
+      "gloss": "the outer sheath, the thing itself",
+      "summary": "For the artefact people see: slides, logo marks, profile covers."
+    },
+    {
+      "id": "voice",
+      "label": "Voice",
+      "sanskrit": "prāṇamaya",
+      "devanagari": "प्राणमय",
+      "gloss": "the breath that moves through it",
+      "summary": "Keeps writing in a real person's voice."
+    },
+    {
+      "id": "proof",
+      "label": "Proof",
+      "sanskrit": "manomaya",
+      "devanagari": "मनोमय",
+      "gloss": "the mind that arranges it",
+      "summary": "Turns a career into evidence: resumes, case studies, portfolios."
+    },
+    {
+      "id": "judgement",
+      "label": "Judgement",
+      "sanskrit": "vijñānamaya",
+      "devanagari": "विज्ञानमय",
+      "gloss": "the discernment that tests it",
+      "summary": "Checks AI-made work before anyone else sees it."
+    },
+    {
+      "id": "system",
+      "label": "System",
+      "sanskrit": "ānandamaya",
+      "devanagari": "आनन्दमय",
+      "gloss": "the centre that holds it all",
+      "summary": "Builds the harness the other layers run inside."
+    }
+  ],
+  "skills": [
+    { "name": "presentation-design", "layer": "make", "source": { "repo": "blisse-code/presentation-design-skill", "path": "skill", "ref": "main" } },
+    { "name": "geometric-logo-blueprint", "layer": "make", "source": { "repo": "blisse-code/geometric-logo-blueprint", "path": "geometric-logo-blueprint", "ref": "main" } },
+    { "name": "linkedin-cover-copartner", "layer": "make", "source": { "repo": "blisse-code/awesome-linkedin-cover-design-skill", "path": "linkedin-cover-copartner", "ref": "main" } },
+    { "name": "bespoke", "layer": "voice", "source": { "repo": "blisse-code/bespoke", "path": ".", "ref": "main", "exclude": ["README.md", "AGENTS.md", "scripts/validate_package.py"] } },
+    { "name": "leadership-storytelling", "layer": "voice", "source": { "repo": "blisse-code/leadership-career-skills", "path": "plugins/leadership-career-skills/skills/leadership-storytelling", "ref": "main" } },
+    { "name": "bespoke-cover-letter", "layer": "voice", "source": { "repo": "blisse-code/leadership-career-skills", "path": "plugins/leadership-career-skills/skills/bespoke-cover-letter", "ref": "main" } },
+    { "name": "leadership-resume-architect", "layer": "proof", "source": { "repo": "blisse-code/leadership-career-skills", "path": "plugins/leadership-career-skills/skills/leadership-resume-architect", "ref": "main" } },
+    { "name": "tailored-resume-generator", "layer": "proof", "source": { "repo": "blisse-code/leadership-career-skills", "path": "plugins/leadership-career-skills/skills/tailored-resume-generator", "ref": "main" } },
+    { "name": "ux-leadership-case-study", "layer": "proof", "source": { "repo": "blisse-code/leadership-career-skills", "path": "plugins/leadership-career-skills/skills/ux-leadership-case-study", "ref": "main" } },
+    { "name": "principal-head-experience-ai-portfolio-architect", "layer": "proof", "source": { "repo": "blisse-code/leadership-career-skills", "path": "plugins/leadership-career-skills/skills/principal-head-experience-ai-portfolio-architect", "ref": "main" } },
+    { "name": "slop-guard", "layer": "judgement", "source": { "repo": "blisse-code/slop-guard", "path": ".", "ref": "main", "exclude": ["README.md", "package.json", "docs"] } },
+    { "name": "harness-atelier", "layer": "system", "source": { "repo": "blisse-code/harness-atelier", "path": "skills/harness-atelier", "ref": "main" } }
+  ]
+}

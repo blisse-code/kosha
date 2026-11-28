@@ -1,0 +1,45 @@
+name: Sync upstream skills
+
+on:
+  schedule:
+    - cron: '0 3 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm run sync
+      - run: npm run build
+      - name: Checks, run here because pull requests opened by this workflow do not start CI on their own
+        run: npm run check && npm test && npm run slop
+      - name: Open or update a pull request when something changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Every skill matches its upstream commit."
+            exit 0
+          fi
+          changed="$(git status --porcelain -- skills | awk '{print $2}' | cut -d/ -f2 | sort -u | paste -sd, - | sed 's/,/, /g')"
+          branch="sync/upstream"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$branch"
+          git add -A
+          git commit -m "Sync upstream skills: $changed"
+          git push --force origin "$branch"
+          body="Upstream changed for: $changed. The skills, kosha.lock.json and every generated file were rebuilt, and check, tests and slop-guard passed in [this run]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID). After merging, add a line under Unreleased in CHANGELOG.md and release a patch: npm version patch && git push --follow-tags."
+          if gh pr view "$branch" --json state -q .state 2>/dev/null | grep -q OPEN; then
+            gh pr edit "$branch" --title "Sync upstream skills: $changed" --body "$body"
+          else
+            gh pr create --head "$branch" --title "Sync upstream skills: $changed" --body "$body"
+          fi
