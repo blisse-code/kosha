@@ -7,9 +7,7 @@
 
 # Kosha
 
-Kosha (कोश, *kośa*) is Sanskrit for a treasury, and for a sheath that holds something inside it. This one holds <!-- kosha:count:start -->
-12 skills in 5 layers
-<!-- kosha:count:end --> for designers and design leaders who work with AI agents. Each skill is a folder with a `SKILL.md` that Claude Code, Codex and other agents read and follow.
+Kosha (कोश, *kośa*) is Sanskrit for a treasury, and for a sheath that holds something inside it. This one holds <!-- kosha:count:start -->12 skills in 5 layers<!-- kosha:count:end --> for designers and design leaders who work with AI agents. Each skill is a folder with a `SKILL.md` that Claude Code, Codex and other agents read and follow.
 
 ```sh
 npx kosha-skills add --all

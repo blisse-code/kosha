@@ -86,10 +86,10 @@ function catalog() {
   return { kosha: version, layers, skills };
 }
 
-function replaceBlock(text, id, body) {
+function replaceBlock(text, id, body, { inline = false } = {}) {
   const re = new RegExp(`(<!-- kosha:${id}:start -->)[\\s\\S]*?(<!-- kosha:${id}:end -->)`);
   if (!re.test(text)) { problem('KOSHA_E_README_MARKER', `README.md is missing the <!-- kosha:${id}:start --> and :end --> markers.`); return text; }
-  return text.replace(re, `$1\n${body}\n$2`);
+  return text.replace(re, inline ? `$1${body}$2` : `$1\n${body}\n$2`);
 }
 
 const short = (s) => (s.match(/^(.+?[.!?])(\s|$)/) || [, s])[1];
@@ -99,7 +99,7 @@ function readme(cat) {
   const file = path.join(ROOT, 'README.md');
   let text = fs.readFileSync(file, 'utf8');
   const total = `${cat.skills.length} skills in ${cat.layers.length} layers`;
-  text = replaceBlock(text, 'count', total);
+  text = replaceBlock(text, 'count', total, { inline: true });
   const tables = cat.layers.map((l) => {
     const rows = l.skills.map((n) => cat.skills.find((s) => s.name === n)).map((s) => `| [\`${s.name}\`](skills/${s.name}/SKILL.md) | ${md(short(s.description))} |`);
     return `#### ${l.label} · *${l.sanskrit}*\n\n${l.summary}\n\n| Skill | What it does |\n| --- | --- |\n${rows.join('\n')}`;
