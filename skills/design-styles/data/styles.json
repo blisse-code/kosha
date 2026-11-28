@@ -54459,7 +54459,7 @@
   "recipe": [
    "Choose the vessel or format and divide it into horizontal bands: rim, shoulder, body, foot.",
    "Draw the main motif (lotus scroll, dragon, landscape) for the body band.",
-   "Fill borders with repeat patterns: lotus panels, waves, key fret.",
+   "Fill borders with repeat patterns: lotus panels, waves, meander (Greek-key) fret.",
    "Paint in cobalt: outline first, then fill with washes; let darker heaped spots appear.",
    "In digital, use one blue in several tints on warm white, slight underglaze blur at edges.",
    "Add a reign mark in a double ring on the base if appropriate."
@@ -54502,7 +54502,7 @@
     {
      "name": "seal script reign marks",
      "role": "lettering",
-     "note": "Six-character marks in kaishu or zhuanshu in blue."
+     "note": "Reign marks of six characters, written in kaishu or zhuanshu in blue."
     },
     {
      "name": "Noto Serif SC",

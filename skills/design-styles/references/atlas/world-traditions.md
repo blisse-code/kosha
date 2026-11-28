@@ -1291,7 +1291,7 @@ White porcelain painted with cobalt under a clear glaze, perfected at Jingdezhen
 
 1. Choose the vessel or format and divide it into horizontal bands: rim, shoulder, body, foot.
 2. Draw the main motif (lotus scroll, dragon, landscape) for the body band.
-3. Fill borders with repeat patterns: lotus panels, waves, key fret.
+3. Fill borders with repeat patterns: lotus panels, waves, meander (Greek-key) fret.
 4. Paint in cobalt: outline first, then fill with washes; let darker heaped spots appear.
 5. In digital, use one blue in several tints on warm white, slight underglaze blur at edges.
 6. Add a reign mark in a double ring on the base if appropriate.
@@ -1299,7 +1299,7 @@ White porcelain painted with cobalt under a clear glaze, perfected at Jingdezhen
 **It never:** any second colour; blue printed transfer look presented as Chinese (that is willow pattern); random characters as decoration; hard vector edges with no brush.
 
 **Starting colours:** `#f7f6f1` ground (porcelain white) · `#1d2f6f` ink (cobalt dark) · `#3b5ba5` secondary (cobalt mid) · `#a9bde0` secondary (cobalt pale wash) · `#0e1a40` accent (heaped-and-piled dark spot)  
-**Typefaces:** seal script reign marks for lettering, Six-character marks in kaishu or zhuanshu in blue.; Noto Serif SC for body (free: Noto Serif SC), Song-style for Chinese text.; Spectral for body (free: Spectral), Calm Latin serif for captions.  
+**Typefaces:** seal script reign marks for lettering, Reign marks of six characters, written in kaishu or zhuanshu in blue.; Noto Serif SC for body (free: Noto Serif SC), Song-style for Chinese text.; Spectral for body (free: Spectral), Calm Latin serif for captions.  
 **Proportions and system:** bands: rim and foot about 1/10 each, body about 1/2 of height; single hue in 3-4 tints; motifs mirrored around the vessel axis
 
 | Palette | Type | Composition | Texture and material | Motifs | Motion |
