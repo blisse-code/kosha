@@ -96,7 +96,7 @@
         "repo": "blisse-code/presentation-design-skill",
         "path": "skill",
         "ref": "main",
-        "commit": "53224b199cbe14ea179fd8a4f1f87c73f5f81f90"
+        "commit": "4e598ecfd221ff41e62027556e5fe34de8f8e1ff"
       },
       "files": 2,
       "bytes": 19250,
@@ -114,7 +114,7 @@
         "repo": "blisse-code/geometric-logo-blueprint",
         "path": "geometric-logo-blueprint",
         "ref": "main",
-        "commit": "e6b16bf30e166dbca9c20a966baa4bde57424b9c"
+        "commit": "0c585ed3357ac1d8dafeaf4f9e260bcc9c3769be"
       },
       "files": 4,
       "bytes": 30173,
@@ -171,7 +171,7 @@
         "repo": "blisse-code/bespoke",
         "path": ".",
         "ref": "main",
-        "commit": "92edcd70b121d13d52fbf6ed2cc1b813205e86ed"
+        "commit": "c7f36e1d0d332200d04329ee4672a4b1860d19b0"
       },
       "files": 8,
       "bytes": 78062,
@@ -295,7 +295,7 @@
         "repo": "blisse-code/slop-guard",
         "path": ".",
         "ref": "main",
-        "commit": "6c7fd426e59275bd71aa18027b5455f23909ccfb"
+        "commit": "6e5d6db5a7dd09e4487e25c5f46babfbd346bb9a"
       },
       "files": 66,
       "bytes": 1760373,
@@ -341,11 +341,11 @@
         "repo": "blisse-code/harness-atelier",
         "path": "skills/harness-atelier",
         "ref": "main",
-        "commit": "910a5fa71bae75498976ad849bd33ca73fbcb886"
+        "commit": "7f5bbee3257aeff8afa37f09481d478f7f180376"
       },
-      "files": 70,
-      "bytes": 237324,
-      "hash": "88f93e742a6a09e8",
+      "files": 76,
+      "bytes": 295883,
+      "hash": "fb6d2d38e329525d",
       "dotfiles": {
         "assets/harness-template/.gitignore": ".DS_Store\n__pycache__/\n*.pyc\nnode_modules/\n.harness/.cache/\ndashboard/data.js\n.harness/confidential.local.txt\n"
       }

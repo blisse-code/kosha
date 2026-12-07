@@ -333,12 +333,12 @@ Each skill keeps its own repo, and that is where its work happens. Kosha copies 
 | Skill | Upstream | Commit | Licence |
 | --- | --- | --- | --- |
 | `motion-design` | kept in kosha | - | MIT |
-| `presentation-design` | [blisse-code/presentation-design-skill](https://github.com/blisse-code/presentation-design-skill) | `53224b1` | MIT |
-| `geometric-logo-blueprint` | [blisse-code/geometric-logo-blueprint](https://github.com/blisse-code/geometric-logo-blueprint) | `e6b16bf` | MIT |
+| `presentation-design` | [blisse-code/presentation-design-skill](https://github.com/blisse-code/presentation-design-skill) | `4e598ec` | MIT |
+| `geometric-logo-blueprint` | [blisse-code/geometric-logo-blueprint](https://github.com/blisse-code/geometric-logo-blueprint) | `0c585ed` | MIT |
 | `cinematic-image-craft` | kept in kosha | - | MIT |
 | `emotional-prompt-craft` | kept in kosha | - | MIT |
 | `creative-standard` | kept in kosha | - | MIT |
-| `bespoke` | [blisse-code/bespoke](https://github.com/blisse-code/bespoke) | `92edcd7` | MIT |
+| `bespoke` | [blisse-code/bespoke](https://github.com/blisse-code/bespoke) | `c7f36e1` | MIT |
 | `project-storytelling` | kept in kosha | - | MIT |
 | `headline-craft` | kept in kosha | - | MIT |
 | `writing-standard` | kept in kosha | - | MIT |
@@ -347,10 +347,10 @@ Each skill keeps its own repo, and that is where its work happens. Kosha copies 
 | `type-pairing` | kept in kosha | - | MIT |
 | `research-standard` | kept in kosha | - | MIT |
 | `design-standard` | kept in kosha | - | MIT |
-| `slop-guard` | [blisse-code/slop-guard](https://github.com/blisse-code/slop-guard) | `6c7fd42` | Apache-2.0 |
+| `slop-guard` | [blisse-code/slop-guard](https://github.com/blisse-code/slop-guard) | `6e5d6db` | Apache-2.0 |
 | `coding-standard` | kept in kosha | - | MIT |
 | `design-system` | kept in kosha | - | MIT |
-| `harness-atelier` | [blisse-code/harness-atelier](https://github.com/blisse-code/harness-atelier) | `910a5fa` | MIT |
+| `harness-atelier` | [blisse-code/harness-atelier](https://github.com/blisse-code/harness-atelier) | `7f5bbee` | MIT |
 <!-- kosha:provenance:end -->
 
 ## Licence
