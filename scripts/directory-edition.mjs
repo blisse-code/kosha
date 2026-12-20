@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Builds the directory edition: the Claude plugin directory accepts only Markdown, text, JSON, YAML and
 // PNG, JPEG, GIF, WebP or ICO images from organizations that are not Verified. This copies the skills with
-// only those files, adds a plugin manifest, icon, licence and README, and checks the result.
+// only those files, adds a plugin manifest, licence and README, and checks the result.
 //   node scripts/directory-edition.mjs [out-dir]     (default: dist/directory)
 // The release workflow publishes the result to the `directory` branch, which the directory tracks.
 import fs from 'node:fs';
@@ -367,7 +367,8 @@ const plugin = readJSON(path.join(ROOT, '.claude-plugin', 'plugin.json'));
 // when the submission was made, so the directory edition leaves them out. The full edition keeps them.
 for (const k of ['privacyPolicyUrl', 'supportUrl', 'termsOfServiceUrl']) delete plugin[k];
 fs.writeFileSync(path.join(OUT, '.claude-plugin', 'plugin.json'), JSON.stringify(plugin, null, 2) + '\n');
-fs.copyFileSync(path.join(ROOT, '.claude-plugin', 'icon.png'), path.join(OUT, '.claude-plugin', 'icon.png'));
+// No images: for a new plugin from an organisation that is not Verified, the directory refuses images it can't check,
+// the icon included once any text names an image file (AUTO_REFUSED). The listing's icon is uploaded separately.
 fs.copyFileSync(path.join(ROOT, 'LICENSE'), path.join(OUT, 'LICENSE'));
 fs.copyFileSync(path.join(ROOT, 'NOTICE'), path.join(OUT, 'NOTICE'));
 fs.copyFileSync(path.join(ROOT, 'PRIVACY.md'), path.join(OUT, 'PRIVACY.md'));
@@ -382,6 +383,7 @@ const problems = [];
     if (e.isDirectory()) { scan(p); continue; }
     const ext = path.extname(e.name).toLowerCase();
     if (!(ALLOWED.has(ext) || BARE.has(e.name))) problems.push(`${path.relative(OUT, p)}: file type not allowed`);
+    if (/\.(png|jpe?g|gif|webp|ico|svg|woff2?|ttf|otf)$/.test(ext)) problems.push(`${path.relative(OUT, p)}: images and fonts are refused for a new plugin`);
     if (/\.(json|md|txt|ya?ml)$/.test(ext)) { const lines = fs.readFileSync(p, 'utf8').split('\n').length; if (lines > MAX_LINES) problems.push(`${path.relative(OUT, p)}: ${lines} lines, over the ${MAX_LINES} lines kept to`); }
     if (fs.statSync(p).size > MAX_BYTES) problems.push(`${path.relative(OUT, p)}: ${(fs.statSync(p).size / 1e6).toFixed(2)} MB, over the ${MAX_BYTES / 1e6} MB the validator inspects`);
     if (/\.(png|jpe?g|gif|webp)$/.test(ext)) continue;
