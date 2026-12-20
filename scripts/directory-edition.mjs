@@ -295,6 +295,52 @@ for (const [skill, files] of Object.entries(dropped)) {
   const para = `The helper scripts are in the full edition only, too:\n\n${scripts.map((f) => `- \`${f}\``).join('\n')}\n\nThe guidance in SKILL.md works without them. If the user wants them, tell them the full edition of Kosha is described at ${REPO}. Do not install anything yourself.\n`;
   edition[skill] = edition[skill] ? `${edition[skill]}\n${para}` : `# About this edition\n\nThis copy of \`${skill}\` comes from the Claude plugin directory edition of Kosha, which ships instructions and data only.\n\n${para}`;
 }
+// The directory refuses, as needing a person's approval (AUTO_REFUSED), a plugin that makes lasting changes to the
+// user's machine. harness-atelier's build phases write hooks into .claude/settings.json, run git init, install a
+// pre-commit hook and start unattended loops, so in this edition it plans the harness and stops there: interview, map,
+// and a plan and config written where the user says. Building it is the full edition's job, which the user installs.
+// Every anchor is checked, so an upstream change to the skill fails the build instead of shipping unreviewed steps.
+(function harnessPlanOnly() {
+  const md = path.join(OUT, 'skills', 'harness-atelier', 'SKILL.md');
+  if (!fs.existsSync(md)) return;
+  let t = fs.readFileSync(md, 'utf8');
+  const need = (cond, what) => { if (!cond) { console.error(`error KOSHA_E_DIRECTORY: harness-atelier changed upstream (${what}); review the plan-only edit`); process.exit(1); } };
+  const d = t.match(/^description: (.*)$/m);
+  need(d && d[1].includes('Use whenever'), 'description');
+  const use = d[1].slice(d[1].indexOf('Use whenever')).replace(/^"|"$/g, '');
+  t = t.replace(d[0], 'description: ' + JSON.stringify(`Plan a complete AI harness for a designer or design team: interview them about how they actually work, map the harness (pipeline, owners, guides and sensors, approvals, confidentiality) and write the plan and its config where they say. This directory edition plans only; it never edits settings files, installs hooks, runs git or starts background loops. ${use}`));
+  const unattended = 'If nobody is there to answer (a scheduled or unattended run), save the map beside the config, say in one line that you proceeded without sign-off, and carry on.';
+  need(t.includes(unattended), 'Phase 2 unattended line');
+  t = t.replace(unattended, 'Wait for that yes before writing anything.');
+  // Sentences before Phase 3 that run or build things: drop or reword them.
+  const lines = t.split('\n');
+  const drop = [/^\*\*Growing later\.\*\*/, /^\*Names before 2\.0:\*/, /^- \*\*Don't claim it works until you've run it\.\*\*/];
+  for (const re of drop) { const i = lines.findIndex((l) => re.test(l)); need(i >= 0, `line ${re}`); lines.splice(i, 1); }
+  t = lines.join('\n');
+  const builds = 'and leaves a system that runs: files, hooks, checks and a dashboard, verified before you call it done.';
+  need(t.includes(builds), 'intro line');
+  t = t.replace(builds, 'and, in this directory edition, stops at a plan the person signs off: the parts below, mapped to their work, with a config the full edition builds from.');
+  const protect = ', and pass it to the scaffold as `--protect`.';
+  need(t.includes(protect), 'protect rule');
+  t = t.replace(protect, ', and list it in the config as protected.');
+  const p3 = t.indexOf('\n### Phase 3: Generate');
+  const fit = t.indexOf('\n## Fitting the context');
+  const files = t.indexOf('\n## Files in this skill');
+  need(p3 > 0 && fit > p3 && files > fit, 'phase and section headings');
+  const handover = `
+### Phase 3: Hand over the plan (directory edition)
+
+This edition stops at the plan. Building the harness writes hooks into Claude Code settings, sets up git and its hooks, and can start loops that run without a session open; those are changes to the person's machine, so they belong to the full edition, which the person installs and runs themselves.
+
+1. Ask where to save the plan, and wait for the answer. Write only there, and only new files: \`harness-map.md\` (the map from Phase 2 with the person's corrections) and \`harness.config.json\` (the interview answers, shaped as \`references/interview.md\` describes, unknowns left empty).
+2. Do not edit any settings file, do not run \`git\` or install git hooks, do not run scripts, and do not schedule or start anything.
+3. Tell the person, in a short list, what building it would add: the files and folders, the hooks and where they would go, the git pre-commit check, and any Automation loop with its schedule and cost. Then say that the full edition of Kosha, described at ${REPO}, builds and verifies it from this config.
+`;
+  t = t.slice(0, p3) + handover + t.slice(fit, files) + '\n';
+  for (const bad of ['scaffold.py', 'git init', '.claude/settings.json', 'verify_harness.py', 'evals/run.py', 'add_part.py']) need(!t.includes(bad), `left ${bad}`);
+  fs.writeFileSync(md, t);
+})();
+
 // The directory refuses a skill that installs the publisher's own skill pack (DP_TAG_BOUNCE), so shipped Markdown
 // never carries an install line; the full edition's README, outside this edition, says how to get it.
 (function stripInstall(d) {
