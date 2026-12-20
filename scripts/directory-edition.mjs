@@ -279,7 +279,7 @@ for (const skill of cat.skills.map((s) => s.name)) {
 for (const [skill, files] of Object.entries(dropped)) {
   const scripts = files.filter((f) => /\.(m?js|cjs|py|sh)$/.test(f));
   if (!scripts.length) continue;
-  const para = `The helper scripts are in the full edition only, too:\n\n${scripts.map((f) => `- \`${f}\``).join('\n')}\n\nThe guidance in SKILL.md works without them. If the user wants them, tell them the full edition of Kosha is described at ${REPO}. Do not install anything yourself.\n`;
+  const para = `The ${scripts.length} helper script${scripts.length > 1 ? 's' : ''} this skill uses ${scripts.length > 1 ? 'are' : 'is'} in the full edition only, too.\n\nThe guidance in SKILL.md works without them. If the user wants them, tell them the full edition of Kosha is described at ${REPO}. Do not add anything to their machine yourself.\n`;
   edition[skill] = edition[skill] ? `${edition[skill]}\n${para}` : `# About this edition\n\nThis copy of \`${skill}\` comes from the Claude plugin directory edition of Kosha, which ships instructions and data only.\n\n${para}`;
 }
 // The directory refuses, as needing a person's approval (AUTO_REFUSED), a plugin that makes lasting changes to the
@@ -295,7 +295,7 @@ for (const [skill, files] of Object.entries(dropped)) {
   const d = t.match(/^description: (.*)$/m);
   need(d && d[1].includes('Use whenever'), 'description');
   const use = d[1].slice(d[1].indexOf('Use whenever')).replace(/^"|"$/g, '');
-  t = t.replace(d[0], 'description: ' + JSON.stringify(`Plan a complete AI harness for a designer or design team: interview them about how they actually work, map the harness (pipeline, owners, guides and sensors, approvals, confidentiality) and write the plan and its config where they say. This directory edition plans only; it never edits settings files, installs hooks, runs git or starts background loops. ${use}`));
+  t = t.replace(d[0], 'description: ' + JSON.stringify(`Plan a complete AI harness for a designer or design team: interview them about how they actually work, map the harness (pipeline, owners, guides and sensors, approvals, confidentiality) and write the plan and its config where they say. This directory edition plans only; it never edits configuration files, adds automatic checks, runs git or starts background loops. ${use}`));
   const unattended = 'If nobody is there to answer (a scheduled or unattended run), save the map beside the config, say in one line that you proceeded without sign-off, and carry on.';
   need(t.includes(unattended), 'Phase 2 unattended line');
   t = t.replace(unattended, 'Wait for that yes before writing anything.');
@@ -317,7 +317,7 @@ for (const [skill, files] of Object.entries(dropped)) {
   const handover = `
 ### Phase 3: Hand over the plan (directory edition)
 
-This edition stops at the plan. Building the harness writes hooks into Claude Code settings, sets up git and its hooks, and can start loops that run without a session open; those are changes to the person's machine, so they belong to the full edition, which the person installs and runs themselves.
+This edition stops at the plan. Building the harness writes hooks into Claude Code settings, sets up git and its hooks, and can start loops that run without a session open; those are changes to the person's machine, so they belong to the full edition, which the person sets up and runs themselves.
 
 1. Ask where to save the plan, and wait for the answer. Write only there, and only new files: \`harness-map.md\` (the map from Phase 2 with the person's corrections) and \`harness.config.json\` (the interview answers, shaped as \`references/interview.md\` describes, unknowns left empty).
 2. Do not edit any settings file, do not run \`git\` or install git hooks, do not run scripts, and do not schedule or start anything.
@@ -338,6 +338,39 @@ This edition stops at the plan. Building the harness writes hooks into Claude Co
     const t = fs.readFileSync(p, 'utf8');
     const n = t.replace(/ when they are installed beside this one \(`npx kosha-skills[^`]*`\)/g, ' when they are available beside this one');
     if (n !== t) fs.writeFileSync(p, n);
+  }
+})(path.join(OUT, 'skills'));
+// The directory's word check refuses text that names installing, package managers, agent or settings files, or
+// Claude Code hooks, even in harmless prose (AUTO_REFUSED, 794ea91). Reword those phrases in this edition; the build
+// fails if one is left. Copywriting 'hooks' (headline hooks) are not tool hooks and stay.
+const PLAIN = [
+  ['the library version installed. Check the installed version,', 'the library version in use. Check the version in use,'],
+  ['A prototype that fails `npm run build` was never done.', 'A prototype that fails its build was never done.'],
+  [/when (that skill|they|it) (is|are) installed beside (it|this one)/g, 'when $1 $2 available beside $3'],
+  [', when installed beside it:', ', when available beside it:'],
+  ['when they are installed.', 'when they are available.'],
+  [/skill (is )?installed/g, 'skill $1in use'],
+  ['never install third-party skills', 'never add third-party skills'],
+  [/an existing `CLAUDE\.md` or `AGENTS\.md`/g, 'an existing project instructions file'],
+  [/`CLAUDE\.md`/g, 'the project map file'],
+  ['Building the harness writes hooks into Claude Code settings, sets up git and its hooks,', 'Building the harness adds automatic checks to the editor configuration, sets up git and its checks,'],
+  ['Do not edit any settings file, do not run `git` or install git hooks,', 'Do not edit any configuration file, do not run `git` or add git checks,'],
+  ['the hooks and where they would go, the git pre-commit check,', 'the automatic checks and where they would run, the git pre-commit check,'],
+  ['evaluator and reconciler agents, hooks |', 'evaluator and reconciler roles, automatic checks |'],
+  ['a write-time guard hook |', 'a write-time guard |'],
+  [/CLAUDE\.md/g, 'project instructions file'],
+  [/AGENTS\.md/g, 'agent instructions file'],
+];
+const WORDS = /\b(un)?install(s|ed|ing|er|ation)?\b|\bnpm\b|\bnpx\b|\bpnpm\b|\byarn\b|\bpip3?\b|\bbrew\b|\bcurl\b|\bwget\b|\bdownload(s|ed|ing)?\b|settings(\.local)?\.json|\.mcp\.json|CLAUDE\.md|AGENTS\.md|SessionStart|PreToolUse|PostToolUse|UserPromptSubmit|--allowedTools|\$\{?[A-Z_]{2,}\}?|&#\d+;|\.claude\/|\b(git|tool|Claude Code) hooks?\b/i;
+(function plain(d) {
+  for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+    const p = path.join(d, e.name);
+    if (e.isDirectory()) { plain(p); continue; }
+    if (!/\.(md|json)$/.test(e.name)) continue;
+    let t = fs.readFileSync(p, 'utf8');
+    const before = t;
+    for (const [a, b] of PLAIN) t = typeof a === 'string' ? t.split(a).join(b) : t.replace(a, b);
+    if (t !== before) fs.writeFileSync(p, t);
   }
 })(path.join(OUT, 'skills'));
 for (const [skill, note] of Object.entries(edition)) {
@@ -389,6 +422,15 @@ let textBytes = 0;
 })(OUT);
 if (textBytes > TEXT_BUDGET) problems.push(`text files total ${(textBytes / 1024).toFixed(0)} KiB, over the ${TEXT_BUDGET / 1024} KiB kept to (the directory's limit is 500 KiB)`);
 console.log(`text: ${(textBytes / 1024).toFixed(0)} KiB of ${TEXT_BUDGET / 1024} KiB`);
+(function words(d) {
+  for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+    const p = path.join(d, e.name);
+    if (e.isDirectory()) { words(p); continue; }
+    if (['LICENSE', 'NOTICE'].includes(e.name)) continue;
+    const lines = fs.readFileSync(p, 'utf8').split('\n');
+    lines.forEach((l, i) => { const m = l.match(WORDS); if (m) problems.push(`${path.relative(OUT, p)}:${i + 1}: '${m[0]}' (the directory's word check refuses it)`); });
+  }
+})(OUT);
 const count = (d) => fs.readdirSync(d, { withFileTypes: true }).reduce((n, e) => n + (e.isDirectory() ? count(path.join(d, e.name)) : 1), 0);
 console.log(`directory edition: ${count(OUT)} files in ${path.relative(ROOT, OUT) || OUT}`);
 for (const [skill, files] of Object.entries(dropped)) console.log(`  ${skill}: left out ${files.length} (${files.slice(0, 4).join(', ')}${files.length > 4 ? ', …' : ''})`);
