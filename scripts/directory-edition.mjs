@@ -220,22 +220,100 @@ if (fs.existsSync(rulesMd) && Buffer.byteLength(fs.readFileSync(rulesMd, 'utf8')
   fs.writeFileSync(rulesMd, `${head}\nIn this edition the rules are on one page per context:\n\n${links.join('\n')}\n`);
 }
 
-// A skill that lost scripts says so, so the agent knows where the tool lives.
+// Lite edition. The directory accepts at most 500 KiB of text (every file but images) from organizations that are
+// not Verified, so this edition carries every skill's instructions and a sample of the large data; the full data stays
+// in the GitHub repository and the npm package, which this build never changes. Each skill keeps SKILL.md, its licence
+// files and the files listed in LITE (all files when LITE says 'all'); samplers write small data files from the full
+// sources. Whatever is left out is listed in the skill's EDITION.md, which SKILL.md points to.
+const TEXT_BUDGET = 480 * 1024;
+const REPO = 'https://github.com/blisse-code/kosha';
+// A showcase across eras and regions; the build fails if one of these ids leaves the atlas.
+const STYLE_SAMPLE = ['swiss-international', 'memphis', 'glassmorphism', 'pattachitra', 'wabi-sabi'];
+const LITE = {
+  'geometric-logo-blueprint': 'all', 'presentation-design': 'all', 'project-storytelling': 'all', 'headline-craft': 'all',
+  'research-standard': 'all', 'design-standard': 'all', 'writing-standard': 'all', 'creative-standard': 'all', 'coding-standard': 'all',
+  'motion-design': ['references/patterns.md', 'references/timing-and-easing.md', 'references/accessibility.md'],
+  'cinematic-image-craft': ['references/composition-mastery.md', 'references/lighting-novelty.md', 'templates/transform-template.md'],
+  'emotional-prompt-craft': ['references/emotion-foundation.md', 'templates/transform-template.md'],
+  'bespoke': [],
+  'harness-atelier': ['references/principles.md', 'references/interview.md'],
+  'color-palette': ['references/method.md', 'references/contrast.md', 'references/dark-mode.md', 'references/color-vision.md', 'references/brand-colours.md'],
+  'design-system': ['references/tokens.md', 'references/components.md', 'references/accessibility.md', 'references/governance.md', 'references/documentation.md'],
+  'design-styles': ['references/method.md', 'references/graph.md', 'references/taste.md', 'references/translation.md', 'references/cultural-respect.md', 'references/brand-intake.md'],
+  'type-pairing': ['references/pairing.md', 'references/classification.md', 'references/scale.md', 'data/classes.json'],
+  'slop-guard': ['RULES.md', 'RULES-copy.md', 'RULES-image.md'],
+};
+const KEEP_ALWAYS = new Set(['SKILL.md', 'LICENSE', 'NOTICE', 'EDITION.md']);
+const sampled = {};
+const edition = {};
+const SAMPLERS = {
+  'design-styles': (dir) => {
+    const all = readJSON(path.join(ROOT, 'skills', 'design-styles', 'data', 'styles.json'));
+    const families = [...new Set(all.map((s) => s.family))];
+    const pick = STYLE_SAMPLE.map((id) => all.find((s) => s.id === id) || (console.error(`error KOSHA_E_DIRECTORY: sample style ${id} is not in the atlas`), process.exit(1)));
+    fs.mkdirSync(path.join(dir, 'data'), { recursive: true });
+    fs.writeFileSync(path.join(dir, 'data', 'styles-sample.json'), '[\n' + pick.map((s) => ' ' + JSON.stringify(s)).join(',\n') + '\n]\n');
+    fs.writeFileSync(path.join(dir, 'data', 'style-names.json'), '{\n' + families.map((f) => ` ${JSON.stringify(f)}: ${JSON.stringify(all.filter((s) => s.family === f).map((s) => s.name))}`).join(',\n') + '\n}\n');
+    sampled['design-styles'] = `\`data/styles-sample.json\` holds ${pick.length} of the ${all.length} styles in full, across eras and regions: ${pick.map((s) => s.name).join(', ')}. \`data/style-names.json\` names all ${all.length}, grouped by their ${families.length} families, so you can show what the full atlas covers; only the sampled styles have their full record here. Wherever this skill names \`data/styles.json\`, the style index or the atlas pages, use the sample in this edition and say the full atlas is in the full edition.`;
+    return ['data/styles-sample.json', 'data/style-names.json'];
+  },
+  'type-pairing': () => {
+    sampled['type-pairing'] = '`data/classes.json` (the hand-assigned class of about 600 free families) is included. The typeface library, the curated commercial faces and the free-relative map are in the full edition only: pair from the classes, the pairing rules and your own knowledge of the faces, and say that the full edition checks scripts, weights and licences against its library.';
+    return [];
+  },
+};
+for (const skill of cat.skills.map((s) => s.name)) {
+  const rule = LITE[skill];
+  if (!rule) { console.error(`error KOSHA_E_DIRECTORY: ${skill} has no lite rule; add it to LITE`); process.exit(1); }
+  if (rule === 'all') continue;
+  const dir = path.join(OUT, 'skills', skill);
+  const keep = new Set([...KEEP_ALWAYS, ...rule, ...(SAMPLERS[skill] ? SAMPLERS[skill](dir) : [])]);
+  const left = [];
+  (function prune(d) {
+    for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+      const p = path.join(d, e.name);
+      const rel = path.relative(dir, p).split(path.sep).join('/');
+      if (e.isDirectory()) { prune(p); if (!fs.readdirSync(p).length) fs.rmdirSync(p); continue; }
+      if (keep.has(rel)) continue;
+      left.push(rel);
+      fs.rmSync(p);
+    }
+  })(dir);
+  for (const want of rule) if (!fs.existsSync(path.join(dir, want))) { console.error(`error KOSHA_E_DIRECTORY: lite rule for ${skill} names ${want}, which the skill does not have`); process.exit(1); }
+  const groups = {};
+  for (const f of left) (groups[f.includes('/') ? f.split('/')[0] + '/' : 'top level'] ||= []).push(f);
+  const list = Object.entries(groups).map(([g, fs_]) => g !== 'top level' && fs_.length > 8 ? `- \`${g}\`: ${fs_.length} files` : fs_.map((f) => `- \`${f}\``).join('\n')).join('\n');
+  const note = `# About this edition\n\nThis is the lite copy of \`${skill}\` from the Claude plugin directory edition of Kosha. It keeps the whole method in SKILL.md${rule.length ? ' and the references most used with it' : ''}; the directory limits how much text a plugin can carry, so these files are in the full edition only:\n\n${list}\n\n${sampled[skill] ? sampled[skill] + '\n\n' : ''}When SKILL.md tells you to read one of those files, work from SKILL.md and the files here, and tell the user that the full edition has more depth for this step. The full edition of Kosha, with every file, is at ${REPO}.\n`;
+  edition[skill] = note;
+}
+
+// A skill that lost scripts says so, so the agent knows where the tool lives; SKILL.md points to EDITION.md.
 for (const [skill, files] of Object.entries(dropped)) {
   const scripts = files.filter((f) => /\.(m?js|cjs|py|sh)$/.test(f));
   if (!scripts.length) continue;
-  const note = `# About this edition\n\nThis copy of \`${skill}\` comes from the Claude plugin directory edition of Kosha, which ships instructions and data only. The following helper scripts are in the full edition and are not included here:\n\n${scripts.map((f) => `- \`${f}\``).join('\n')}\n\nThe guidance in SKILL.md and the references works without them. To use the scripts, install the full edition of Kosha from its GitHub repository, https://github.com/blisse-code/kosha, or the npm package kosha-skills, following the instructions in that README.\n`;
-  fs.writeFileSync(path.join(OUT, 'skills', skill, 'EDITION.md'), note);
+  const para = `The helper scripts are in the full edition only, too:\n\n${scripts.map((f) => `- \`${f}\``).join('\n')}\n\nThe guidance in SKILL.md works without them. To use them, install the full edition of Kosha from ${REPO} or the npm package kosha-skills, following that README.\n`;
+  edition[skill] = edition[skill] ? `${edition[skill]}\n${para}` : `# About this edition\n\nThis copy of \`${skill}\` comes from the Claude plugin directory edition of Kosha, which ships instructions and data only.\n\n${para}`;
+}
+for (const [skill, note] of Object.entries(edition)) {
+  const dir = path.join(OUT, 'skills', skill);
+  fs.writeFileSync(path.join(dir, 'EDITION.md'), note);
+  const md = path.join(dir, 'SKILL.md');
+  const t = fs.readFileSync(md, 'utf8');
+  const end = t.startsWith('---') ? t.indexOf('\n---', 3) + 4 : 0;
+  fs.writeFileSync(md, `${t.slice(0, end)}\n\n> Directory edition of Kosha: some files this skill names are in the full edition only. Read \`EDITION.md\` first for what is here and how to work without the rest.\n${t.slice(end)}`);
 }
 
 const plugin = readJSON(path.join(ROOT, '.claude-plugin', 'plugin.json'));
+// Listing-only fields Claude Code does not read raise 'Unrecognized field' warnings, and the listing read its links once,
+// when the submission was made, so the directory edition leaves them out. The full edition keeps them.
+for (const k of ['privacyPolicyUrl', 'supportUrl', 'termsOfServiceUrl']) delete plugin[k];
 fs.writeFileSync(path.join(OUT, '.claude-plugin', 'plugin.json'), JSON.stringify(plugin, null, 2) + '\n');
 fs.copyFileSync(path.join(ROOT, '.claude-plugin', 'icon.png'), path.join(OUT, '.claude-plugin', 'icon.png'));
 fs.copyFileSync(path.join(ROOT, 'LICENSE'), path.join(OUT, 'LICENSE'));
 fs.copyFileSync(path.join(ROOT, 'NOTICE'), path.join(OUT, 'NOTICE'));
 fs.copyFileSync(path.join(ROOT, 'PRIVACY.md'), path.join(OUT, 'PRIVACY.md'));
 const layers = cat.layers.map((l) => `### ${l.label} (${l.sanskrit})\n\n${l.summary}\n\n${l.skills.map((n) => `- \`${n}\``).join('\n')}`).join('\n\n');
-fs.writeFileSync(path.join(OUT, 'README.md'), `# Kosha (directory edition)\n\nKosha (कोश) is a set of ${cat.skills.length} agent skills for running real design projects with AI, in ${cat.layers.length} layers. This edition, version ${pkg.version}, is built for the Claude plugin directory and holds the skills' instructions, references and data only.\n\nThe full edition, with the helper scripts some skills use (the motion audit, the style graph tool, the slop-guard checker, the harness scaffold), the CLI and the documentation, is at https://github.com/blisse-code/kosha.\n\n${layers}\n\n## Licence\n\nMIT; each skill keeps its own licence file. See NOTICE.\n`);
+fs.writeFileSync(path.join(OUT, 'README.md'), `# Kosha (directory edition)\n\nKosha (कोश) is a set of ${cat.skills.length} agent skills for running real design projects with AI, in ${cat.layers.length} layers. This edition, version ${pkg.version}, is the lite edition built for the Claude plugin directory: every skill's full method, with samples of the large data. Each skill's EDITION.md says what it leaves out.\n\nThe full edition is at https://github.com/blisse-code/kosha: the 272-style atlas, the typeface library of free and commercial families, every slop-guard rule with its checker, the design-system component library, all references, the helper scripts (the motion audit, the style graph tool, the harness scaffold), the CLI and the documentation.\n\n${layers}\n\n## Licence\n\nMIT; each skill keeps its own licence file. See NOTICE.\n`);
 
 // Check the edition the way the directory will.
 const problems = [];
@@ -254,6 +332,15 @@ const problems = [];
   }
 })(OUT);
 
+let textBytes = 0;
+(function size(d) {
+  for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+    const p = path.join(d, e.name);
+    if (e.isDirectory()) size(p); else if (!/\.(png|jpe?g|gif|webp|ico)$/i.test(e.name)) textBytes += fs.statSync(p).size;
+  }
+})(OUT);
+if (textBytes > TEXT_BUDGET) problems.push(`text files total ${(textBytes / 1024).toFixed(0)} KiB, over the ${TEXT_BUDGET / 1024} KiB kept to (the directory's limit is 500 KiB)`);
+console.log(`text: ${(textBytes / 1024).toFixed(0)} KiB of ${TEXT_BUDGET / 1024} KiB`);
 const count = (d) => fs.readdirSync(d, { withFileTypes: true }).reduce((n, e) => n + (e.isDirectory() ? count(path.join(d, e.name)) : 1), 0);
 console.log(`directory edition: ${count(OUT)} files in ${path.relative(ROOT, OUT) || OUT}`);
 for (const [skill, files] of Object.entries(dropped)) console.log(`  ${skill}: left out ${files.length} (${files.slice(0, 4).join(', ')}${files.length > 4 ? ', …' : ''})`);
