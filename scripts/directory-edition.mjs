@@ -233,7 +233,7 @@ const REPO = 'https://github.com/blisse-code/kosha';
 // gave up on 468 KiB of skills, references and data ('Too much text to check', AUTO_REFUSED, f6ee0af). All
 // references and data stay in the full edition. design-styles alone adds a plain list of its style names.
 const LITE = Object.fromEntries(cat.skills.map((s) => [s.name, []]));
-const KEEP_ALWAYS = new Set(['SKILL.md', 'LICENSE', 'NOTICE', 'EDITION.md']);
+const KEEP_ALWAYS = new Set(['SKILL.md', 'LICENSE', 'NOTICE', 'INCLUDED.md']);
 const sampled = {};
 const edition = {};
 const SAMPLERS = {
@@ -242,11 +242,11 @@ const SAMPLERS = {
     const families = [...new Set(all.map((s) => s.family))];
     fs.mkdirSync(path.join(dir, 'data'), { recursive: true });
     fs.writeFileSync(path.join(dir, 'data', 'style-names.json'), '{\n' + families.map((f) => ` ${JSON.stringify(f)}: ${JSON.stringify(all.filter((s) => s.family === f).map((s) => s.name))}`).join(',\n') + '\n}\n');
-    sampled['design-styles'] = `\`data/style-names.json\` names all ${all.length} styles, grouped by their ${families.length} families, so you can show what the full atlas covers. Their full records are in the full edition; here, work from SKILL.md and your own knowledge of the named style, and say that the full edition has the sourced entry.`;
+    sampled['design-styles'] = `\`data/style-names.json\` names all ${all.length} styles, grouped by their ${families.length} families, so you can show the range of styles. Their full records are not included; work from SKILL.md and your own knowledge of the named style.`;
     return ['data/style-names.json'];
   },
   'type-pairing': () => {
-    sampled['type-pairing'] = 'The typeface library, its classes, the curated commercial faces and the free-relative map are in the full edition only: pair from SKILL.md and your own knowledge of the faces, and say that the full edition checks scripts, weights and licences against its library.';
+    sampled['type-pairing'] = 'The typeface library, its classes, the curated commercial faces and the free-relative map are not included: pair from SKILL.md and your own knowledge of the faces, and ask the person to confirm scripts, weights and licences on the foundry\'s site.';
     return [];
   },
 };
@@ -271,7 +271,8 @@ for (const skill of cat.skills.map((s) => s.name)) {
   const groups = {};
   for (const f of left) (groups[f.includes('/') ? f.split('/')[0] + '/' : 'top level'] ||= []).push(f);
   const list = Object.entries(groups).map(([g, fs_]) => g !== 'top level' && fs_.length > 8 ? `- \`${g}\`: ${fs_.length} files` : fs_.map((f) => `- \`${f}\``).join('\n')).join('\n');
-  const note = `# About this edition\n\nThis is the lite copy of \`${skill}\` from the Claude plugin directory edition of Kosha. It keeps the whole method in SKILL.md; the directory limits how much text a plugin can carry, so these files are in the full edition only:\n\n${list}\n\n${sampled[skill] ? sampled[skill] + '\n\n' : ''}When SKILL.md tells you to read one of those files, work from SKILL.md and the files here, and tell the user that the full edition has more depth for this step.\n`;
+  if (!left.length && !sampled[skill]) continue;
+  const note = `# What is included\n\nThis plugin carries the method of \`${skill}\` in SKILL.md.${left.length ? ` These files that SKILL.md mentions are not included:\n\n${list}` : ''}\n\n${sampled[skill] ? sampled[skill] + '\n\n' : ''}When SKILL.md tells you to read a file that is not here, work from SKILL.md alone.\n`;
   edition[skill] = note;
 }
 
@@ -279,8 +280,8 @@ for (const skill of cat.skills.map((s) => s.name)) {
 for (const [skill, files] of Object.entries(dropped)) {
   const scripts = files.filter((f) => /\.(m?js|cjs|py|sh)$/.test(f));
   if (!scripts.length) continue;
-  const para = `The ${scripts.length} helper script${scripts.length > 1 ? 's' : ''} this skill uses ${scripts.length > 1 ? 'are' : 'is'} in the full edition only, too.\n\nThe guidance in SKILL.md works without them.\n`;
-  edition[skill] = edition[skill] ? `${edition[skill]}\n${para}` : `# About this edition\n\nThis copy of \`${skill}\` comes from the Claude plugin directory edition of Kosha, which ships instructions and data only.\n\n${para}`;
+  const para = `The ${scripts.length} helper script${scripts.length > 1 ? 's' : ''} SKILL.md mentions ${scripts.length > 1 ? 'are' : 'is'} not included either. Where SKILL.md says to run one, do that step by hand from the method instead.\n`;
+  edition[skill] = edition[skill] ? `${edition[skill]}\n${para}` : `# What is included\n\nThis plugin carries the method of \`${skill}\` in SKILL.md.\n\n${para}`;
 }
 // The directory refuses, as needing a person's approval (AUTO_REFUSED), a plugin that makes lasting changes to the
 // user's machine. harness-atelier's build phases write hooks into .claude/settings.json, run git init, install a
@@ -295,7 +296,7 @@ for (const [skill, files] of Object.entries(dropped)) {
   const d = t.match(/^description: (.*)$/m);
   need(d && d[1].includes('Use whenever'), 'description');
   const use = d[1].slice(d[1].indexOf('Use whenever')).replace(/^"|"$/g, '');
-  t = t.replace(d[0], 'description: ' + JSON.stringify(`Plan a complete AI harness for a designer or design team: interview them about how they actually work, map the harness (pipeline, owners, guides and sensors, approvals, confidentiality) and write the plan and its config where they say. This directory edition plans only; it never edits configuration files, adds automatic checks, runs git or starts background loops. ${use}`));
+  t = t.replace(d[0], 'description: ' + JSON.stringify(`Plan a complete AI harness for a designer or design team: interview them about how they actually work, map the harness (pipeline, owners, guides and sensors, approvals, confidentiality) and write the plan and its config where they say. It plans only; it never edits configuration files, adds automatic checks, runs git or starts background loops. ${use}`));
   const unattended = 'If nobody is there to answer (a scheduled or unattended run), save the map beside the config, say in one line that you proceeded without sign-off, and carry on.';
   need(t.includes(unattended), 'Phase 2 unattended line');
   t = t.replace(unattended, 'Wait for that yes before writing anything.');
@@ -306,7 +307,7 @@ for (const [skill, files] of Object.entries(dropped)) {
   t = lines.join('\n');
   const builds = 'and leaves a system that runs: files, hooks, checks and a dashboard, verified before you call it done.';
   need(t.includes(builds), 'intro line');
-  t = t.replace(builds, 'and, in this directory edition, stops at a plan the person signs off: the parts below, mapped to their work, with a config the full edition builds from.');
+  t = t.replace(builds, 'and stops at a plan the person signs off: the parts below, mapped to their work, with a config to build from.');
   const protect = ', and pass it to the scaffold as `--protect`.';
   need(t.includes(protect), 'protect rule');
   t = t.replace(protect, ', and list it in the config as protected.');
@@ -315,13 +316,13 @@ for (const [skill, files] of Object.entries(dropped)) {
   const files = t.indexOf('\n## Files in this skill');
   need(p3 > 0 && fit > p3 && files > fit, 'phase and section headings');
   const handover = `
-### Phase 3: Hand over the plan (directory edition)
+### Phase 3: Hand over the plan
 
-This edition stops at the plan. Building the harness writes hooks into Claude Code settings, sets up git and its hooks, and can start loops that run without a session open; those are changes to the person's machine, so they belong to the full edition, which the person sets up and runs themselves.
+This skill stops at the plan. Building the harness changes the person's machine (configuration, git, and loops that run without a session open), so the person does that themselves, from the plan.
 
 1. Ask where to save the plan, and wait for the answer. Write only there, and only new files: \`harness-map.md\` (the map from Phase 2 with the person's corrections) and \`harness.config.json\` (the interview answers, shaped as \`references/interview.md\` describes, unknowns left empty).
 2. Do not edit any settings file, do not run \`git\` or install git hooks, do not run scripts, and do not schedule or start anything.
-3. Tell the person, in a short list, what building it would add: the files and folders, the hooks and where they would go, the git pre-commit check, and any Automation loop with its schedule and cost. Then say that the complete Kosha builds and verifies it from this config.
+3. Tell the person, in a short list, what building it would add: the files and folders, the hooks and where they would go, the git pre-commit check, and any Automation loop with its schedule and cost.
 `;
   t = t.slice(0, p3) + handover + t.slice(fit, files) + '\n';
   for (const bad of ['scaffold.py', 'git init', '.claude/settings.json', 'verify_harness.py', 'evals/run.py', 'add_part.py']) need(!t.includes(bad), `left ${bad}`);
@@ -375,11 +376,11 @@ const WORDS = /\b(un)?install(s|ed|ing|er|ation)?\b|\bnpm\b|\bnpx\b|\bpnpm\b|\by
 })(path.join(OUT, 'skills'));
 for (const [skill, note] of Object.entries(edition)) {
   const dir = path.join(OUT, 'skills', skill);
-  fs.writeFileSync(path.join(dir, 'EDITION.md'), note);
+  fs.writeFileSync(path.join(dir, 'INCLUDED.md'), note);
   const md = path.join(dir, 'SKILL.md');
   const t = fs.readFileSync(md, 'utf8');
   const end = t.startsWith('---') ? t.indexOf('\n---', 3) + 4 : 0;
-  fs.writeFileSync(md, `${t.slice(0, end)}\n\n> Directory edition of Kosha: some files this skill names are in the full edition only. Read \`EDITION.md\` first for what is here and how to work without the rest.\n${t.slice(end)}`);
+  fs.writeFileSync(md, `${t.slice(0, end)}\n\n> Some files this skill names are not included in this plugin. Read \`INCLUDED.md\` first.\n${t.slice(end)}`);
 }
 
 const plugin = readJSON(path.join(ROOT, '.claude-plugin', 'plugin.json'));
@@ -391,9 +392,9 @@ fs.writeFileSync(path.join(OUT, '.claude-plugin', 'plugin.json'), JSON.stringify
 // the icon included once any text names an image file (AUTO_REFUSED). The listing's icon is uploaded separately.
 fs.copyFileSync(path.join(ROOT, 'LICENSE'), path.join(OUT, 'LICENSE'));
 fs.copyFileSync(path.join(ROOT, 'NOTICE'), path.join(OUT, 'NOTICE'));
-fs.writeFileSync(path.join(OUT, 'PRIVACY.md'), `# Privacy\n\nKosha collects nothing.\n\n- This edition is instructions only: text that runs inside your own agent session. It contains no scripts, no analytics, no tracking and no network calls.\n- Kosha stores no personal data and retains nothing.\n\nWhat your agent does with your work is governed by the agent's own provider (for example Anthropic for Claude). Kosha adds nothing to that.\n`);
+fs.writeFileSync(path.join(OUT, 'PRIVACY.md'), `# Privacy\n\nKosha collects nothing.\n\n- This plugin is instructions only: text that runs inside your own agent session. It contains no scripts, no analytics, no tracking and no network calls.\n- Kosha stores no personal data and retains nothing.\n\nWhat your agent does with your work is governed by the agent's own provider (for example Anthropic for Claude). Kosha adds nothing to that.\n`);
 const layers = cat.layers.map((l) => `### ${l.label} (${l.sanskrit})\n\n${l.summary}\n\n${l.skills.map((n) => `- \`${n}\``).join('\n')}`).join('\n\n');
-fs.writeFileSync(path.join(OUT, 'README.md'), `# Kosha (directory edition)\n\nKosha (कोश) is a set of ${cat.skills.length} agent skills for running real design projects with AI, in ${cat.layers.length} layers. This edition, version ${pkg.version}, is the lite edition built for the Claude plugin directory: every skill's full method in its SKILL.md; the references and data stay in the full edition. Each skill's EDITION.md says what it leaves out.\n\n${layers}\n\n## Licence\n\nMIT; each skill keeps its own licence file. See NOTICE.\n`);
+fs.writeFileSync(path.join(OUT, 'README.md'), `# Kosha\n\nKosha (कोश) is a set of ${cat.skills.length} agent skills for running real design projects with AI, in ${cat.layers.length} layers. Version ${pkg.version}. Each skill carries its method in SKILL.md; where a skill mentions reference files or data that are not in this plugin, its INCLUDED.md lists them.\n\n${layers}\n\n## Licence\n\nMIT; each skill keeps its own licence file. See NOTICE.\n`);
 
 // Check the edition the way the directory will.
 const problems = [];
@@ -427,6 +428,7 @@ console.log(`text: ${(textBytes / 1024).toFixed(0)} KiB of ${TEXT_BUDGET / 1024}
     const p = path.join(d, e.name);
     if (e.isDirectory()) { words(p); continue; }
     if (['LICENSE', 'NOTICE'].includes(e.name)) continue;
+    if (e.name !== 'plugin.json' && /\b(full|lite|directory) edition\b|complete Kosha/i.test(fs.readFileSync(p, 'utf8'))) problems.push(`${path.relative(OUT, p)}: mentions another edition (the directory reads that as install steps)`);
     if (e.name !== 'plugin.json' && fs.readFileSync(p, 'utf8').includes('github.com/blisse-code/kosha')) problems.push(`${path.relative(OUT, p)}: points to the Kosha repository (the directory reads that as install steps; plugin.json's link fields carry it)`);
     const lines = fs.readFileSync(p, 'utf8').split('\n');
     lines.forEach((l, i) => { const m = l.match(WORDS); if (m) problems.push(`${path.relative(OUT, p)}:${i + 1}: '${m[0]}' (the directory's word check refuses it)`); });
