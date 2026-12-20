@@ -304,6 +304,9 @@ for (const [skill, note] of Object.entries(edition)) {
 }
 
 const plugin = readJSON(path.join(ROOT, '.claude-plugin', 'plugin.json'));
+// Listing-only fields Claude Code does not read raise 'Unrecognized field' warnings, and the listing read its links once,
+// when the submission was made, so the directory edition leaves them out. The full edition keeps them.
+for (const k of ['privacyPolicyUrl', 'supportUrl', 'termsOfServiceUrl']) delete plugin[k];
 fs.writeFileSync(path.join(OUT, '.claude-plugin', 'plugin.json'), JSON.stringify(plugin, null, 2) + '\n');
 fs.copyFileSync(path.join(ROOT, '.claude-plugin', 'icon.png'), path.join(OUT, '.claude-plugin', 'icon.png'));
 fs.copyFileSync(path.join(ROOT, 'LICENSE'), path.join(OUT, 'LICENSE'));
