@@ -26,6 +26,7 @@ const RISKY = [
   [/\buvx\s/, 'uvx run'],
   [/\$\{?[A-Z_]*(TOKEN|SECRET|API_KEY)\}?/, 'credential variable'],
   [/\.npmrc|\.netrc|\.aws\/credentials/, 'credential file'],
+  [/\bnpx\s+kosha|npm\s+(i|install)\s+[^\n]*kosha|install the full edition/i, 'installs the Kosha pack (the directory refuses this)'],
 ];
 
 const cat = readJSON(path.join(ROOT, 'catalog.json'));
@@ -291,9 +292,21 @@ for (const skill of cat.skills.map((s) => s.name)) {
 for (const [skill, files] of Object.entries(dropped)) {
   const scripts = files.filter((f) => /\.(m?js|cjs|py|sh)$/.test(f));
   if (!scripts.length) continue;
-  const para = `The helper scripts are in the full edition only, too:\n\n${scripts.map((f) => `- \`${f}\``).join('\n')}\n\nThe guidance in SKILL.md works without them. To use them, install the full edition of Kosha from ${REPO} or the npm package kosha-skills, following that README.\n`;
+  const para = `The helper scripts are in the full edition only, too:\n\n${scripts.map((f) => `- \`${f}\``).join('\n')}\n\nThe guidance in SKILL.md works without them. If the user wants them, tell them the full edition of Kosha is described at ${REPO}. Do not install anything yourself.\n`;
   edition[skill] = edition[skill] ? `${edition[skill]}\n${para}` : `# About this edition\n\nThis copy of \`${skill}\` comes from the Claude plugin directory edition of Kosha, which ships instructions and data only.\n\n${para}`;
 }
+// The directory refuses a skill that installs the publisher's own skill pack (DP_TAG_BOUNCE), so shipped Markdown
+// never carries an install line; the full edition's README, outside this edition, says how to get it.
+(function stripInstall(d) {
+  for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+    const p = path.join(d, e.name);
+    if (e.isDirectory()) { stripInstall(p); continue; }
+    if (!e.name.endsWith('.md')) continue;
+    const t = fs.readFileSync(p, 'utf8');
+    const n = t.replace(/ when they are installed beside this one \(`npx kosha-skills[^`]*`\)/g, ' when they are available beside this one');
+    if (n !== t) fs.writeFileSync(p, n);
+  }
+})(path.join(OUT, 'skills'));
 for (const [skill, note] of Object.entries(edition)) {
   const dir = path.join(OUT, 'skills', skill);
   fs.writeFileSync(path.join(dir, 'EDITION.md'), note);
