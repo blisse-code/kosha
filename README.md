@@ -350,7 +350,7 @@ Each skill keeps its own repo, and that is where its work happens. Kosha copies 
 | `slop-guard` | [blisse-code/slop-guard](https://github.com/blisse-code/slop-guard) | `6e5d6db` | Apache-2.0 |
 | `coding-standard` | kept in kosha | - | MIT |
 | `design-system` | kept in kosha | - | MIT |
-| `harness-atelier` | [blisse-code/harness-atelier](https://github.com/blisse-code/harness-atelier) | `32ab011` | MIT |
+| `harness-atelier` | [blisse-code/harness-atelier](https://github.com/blisse-code/harness-atelier) | `d1d073e` | MIT |
 <!-- kosha:provenance:end -->
 
 ## Licence

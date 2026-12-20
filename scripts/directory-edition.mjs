@@ -55,32 +55,53 @@ function copy(src, dest, skill) {
 
 for (const s of cat.skills) copy(path.join(ROOT, 'skills', s.name), path.join(OUT, 'skills', s.name), s.name);
 
-// The directory's validator refused the single atlas file, then the indian-roots family file at every size tried,
-// so the atlas ships as one file per style, data/styles/<family>/<id>.json, plus a small index; every page that
-// names the single file is pointed at them. The build checks that the parts rebuild the original exactly.
+// The directory's validator refused the single atlas file, then the indian-roots family file at every size tried.
+// One file per style (272 files) passed the validator, but the policy review then gave up on that many files
+// ("Review didn't finish"). So the atlas ships as family parts, data/styles/<family>-<n>.json, each a JSON array
+// under STYLE_PART bytes, plus a small index; every page that names the single file is pointed at them. The build
+// checks that the parts rebuild the original exactly.
+const STYLE_PART = 60_000;
 const stylesSrc = path.join(OUT, 'skills', 'design-styles', 'data', 'styles.json');
 if (fs.existsSync(stylesSrc)) {
   const styles = readJSON(stylesSrc);
   const dir = path.join(OUT, 'skills', 'design-styles', 'data', 'styles');
+  fs.mkdirSync(dir, { recursive: true });
   const families = [...new Set(styles.map((s) => s.family))];
-  const pretty = (s) => '{\n' + Object.entries(s).map(([k, v]) => ` ${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(',\n') + '\n}\n';
-  for (const s of styles) {
-    fs.mkdirSync(path.join(dir, s.family), { recursive: true });
-    fs.writeFileSync(path.join(dir, s.family, `${s.id}.json`), pretty(s));
+  const line = (s) => ' ' + JSON.stringify(s);
+  const fileOf = new Map();
+  let parts = 0;
+  for (const f of families) {
+    const chunks = [[]];
+    let size = 0;
+    for (const s of styles.filter((x) => x.family === f)) {
+      const n = Buffer.byteLength(line(s)) + 2;
+      if (size + n > STYLE_PART && chunks.at(-1).length) { chunks.push([]); size = 0; }
+      chunks.at(-1).push(s); size += n;
+    }
+    chunks.forEach((c, i) => {
+      const file = `${f}-${i + 1}.json`;
+      fs.writeFileSync(path.join(dir, file), '[\n' + c.map(line).join(',\n') + '\n]\n');
+      for (const s of c) fileOf.set(s.id, file);
+      parts++;
+    });
   }
-  const index = styles.map((s) => ({ id: s.id, name: s.name, family: s.family, file: `${s.family}/${s.id}.json`, summary: s.summary }));
+  const index = styles.map((s) => ({ id: s.id, name: s.name, family: s.family, file: fileOf.get(s.id), summary: s.summary }));
   fs.writeFileSync(path.join(dir, 'index.json'), '[\n' + index.map((e) => ' ' + JSON.stringify(e)).join(',\n') + '\n]\n');
-  const rebuilt = index.map((e) => readJSON(path.join(dir, e.file)));
-  if (JSON.stringify(rebuilt) !== JSON.stringify(styles)) { console.error('error KOSHA_E_DIRECTORY: the split style files do not rebuild data/styles.json exactly'); process.exit(1); }
+  const cache = new Map();
+  const rebuilt = index.map((e) => {
+    if (!cache.has(e.file)) cache.set(e.file, readJSON(path.join(dir, e.file)));
+    return cache.get(e.file).find((s) => s.id === e.id);
+  });
+  if (JSON.stringify(rebuilt) !== JSON.stringify(styles)) { console.error('error KOSHA_E_DIRECTORY: the style parts do not rebuild data/styles.json exactly'); process.exit(1); }
   fs.rmSync(stylesSrc);
-  fs.writeFileSync(path.join(dir, 'README.md'), `# Style data\n\nIn this edition each of the ${styles.length} styles is its own JSON file, \`<family>/<id>.json\`, in ${families.length} family folders: ${families.map((f) => `\`${f}/\``).join(', ')}. \`index.json\` lists every style with its id, name, family, file and summary, so read it first and open only the styles you need. Each style file has the shape described in \`references/graph.md\`. In the index's order, the files are exactly the full edition's single \`data/styles.json\`.\n`);
+  fs.writeFileSync(path.join(dir, 'README.md'), `# Style data\n\nIn this edition the ${styles.length} styles ship in ${parts} files, \`<family>-<n>.json\`, each a JSON array of styles from one family: ${families.map((f) => `\`${f}\``).join(', ')}. \`index.json\` lists every style with its id, name, family, file and summary, so read it first and open only the files you need. Each style has the shape described in \`references/graph.md\`. In the index's order, the styles are exactly the full edition's single \`data/styles.json\`.\n`);
   (function rewrite(d) {
     for (const e of fs.readdirSync(d, { withFileTypes: true })) {
       const p = path.join(d, e.name);
       if (e.isDirectory()) { rewrite(p); continue; }
       if (!/\.md$/.test(e.name) || p.startsWith(dir)) continue;
       const t = fs.readFileSync(p, 'utf8');
-      const n = t.replace(/data\/styles\.json/g, 'data/styles/ (index.json, then <family>/<id>.json)');
+      const n = t.replace(/data\/styles\.json/g, 'data/styles/ (index.json, then the <family>-<n>.json file it names)');
       if (n !== t) fs.writeFileSync(p, n);
     }
   })(path.join(OUT, 'skills'));

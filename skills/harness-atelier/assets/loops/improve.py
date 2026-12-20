@@ -105,7 +105,7 @@ def improve(candidates=1, runs=3, pr=True, scorer=score, propose=None):
     base = cache["scores"]
     results = []
     for k in range(candidates):
-        cid = "improve-%s-%d" % (datetime.now().strftime("%Y%m%d-%H%M%S"), k + 1)
+        cid = "improve-%s-%d" % (datetime.now().strftime("%Y%m%d-%H%M%S-%f"), k + 1)  # two runs in one second must not share a branch
         wt = os.path.join(ROOT, ".harness", ".cache", "meta", cid)
         code, out = sh(["git", "worktree", "add", "-q", "-b", "improve/" + cid, wt, "origin/main"], ROOT)
         if code:
@@ -115,7 +115,8 @@ def improve(candidates=1, runs=3, pr=True, scorer=score, propose=None):
         said = (propose or proposer)(wt)
         os.remove(os.path.join(wt, ".harness", "improve", "brief.md"))
         sh(["git", "add", "-A", "--", *STAGE], wt)
-        sh(["git", "commit", "-q", "-m", "harness candidate %s" % cid], wt)
+        sh(["git", "-c", "user.name=Harness Atelier", "-c", "user.email=harness-atelier@users.noreply.github.com",
+            "commit", "-q", "-m", "harness candidate %s" % cid], wt)
         files = touched(wt)
         diff = sh(["git", "diff", "origin/main...HEAD"], wt)[1]
         bad = [f for f in files if f.startswith(FORBIDDEN)]

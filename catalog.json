@@ -341,11 +341,11 @@
         "repo": "blisse-code/harness-atelier",
         "path": "skills/harness-atelier",
         "ref": "main",
-        "commit": "32ab01117f6b806ceea28a4000b2bb0d705a1669"
+        "commit": "d1d073ebbd6fcaad521efc74064851efe3817b2d"
       },
-      "files": 116,
-      "bytes": 630662,
-      "hash": "ef750f5d7cbf93ed",
+      "files": 119,
+      "bytes": 648231,
+      "hash": "e844da1a034d053c",
       "dotfiles": {
         "assets/harness-template/.gitignore": ".DS_Store\n__pycache__/\n*.pyc\nnode_modules/\n.harness/.cache/\ndashboard/data.js\n.harness/confidential.local.txt\n"
       }
